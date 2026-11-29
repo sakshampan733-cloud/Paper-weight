@@ -723,6 +723,34 @@ test('1.12 — Charts tab: every chart once, in lecture order; a title jumps to 
   assertEq(j, 'notes', 'title should jump to the notes');
 });
 
+/* ─────────────────────────── 1.13: exam prep — links, ticks, Claude's additions ─────────────────────────── */
+
+test('1.13 — a link in the notes jumps to its card, also from inside the map', async ()=>{
+  const cw=await loadApp();
+  ev(cw, `applyImportPayload(${JSON.stringify(chFile('ln1',[{type:'note',title:'Target',html:'<p>here</p>'}]))});
+    applyImportPayload({subject:'s1',unit:'Unit 0: Exam prep',chapter:{id:'zz-ch00',name:'Prep',lectures:[{title:'L',cards:[{type:'note',title:'From',html:'<p><a data-goto="ln1-l0-0">go</a> <a data-goto="nope-l0-0">missing</a></p>'}]}]}});
+    const c=findChapter('zz-ch00'); cur.sub=c.sub; openChapter(c,'notes',true);`);
+  const r=evJSON(cw, `document.querySelector('#main a[data-goto="ln1-l0-0"]').click(); return {ch:cur.ch.id, found:!!document.querySelector('[data-cid="ln1-l0-0"]')};`);
+  assertEq(r.ch, 'ln1', 'link should open the target chapter'); assert(r.found, 'target card not on the page');
+  const m=evJSON(cw, `const c=findChapter('zz-ch00'); openChapter(c,'notes',true); document.querySelector('#main a[data-goto="nope-l0-0"]').click(); return cur.ch.id;`);
+  assertEq(m, 'zz-ch00', 'a link to a card that is not on this device stays put');
+  const no=evJSON(cw, `return [findChapter('zz-ch00').no, findChapter('ln1').no];`);
+  assertEq(no[0], 0, 'exam-prep chapter (ch00) is not numbered'); assert(no[1]>0, 'other chapters keep their numbers');
+});
+
+test('1.13 — plan tick boxes remember their state; Claude\'s additions can be hidden', async ()=>{
+  const cw=await loadApp();
+  ev(cw, `applyImportPayload(${JSON.stringify(chFile('tk1',[{type:'note',title:'Plan',html:'<label class="pwchk"><input type="checkbox" data-chk="t-1"><span>do it</span></label><div class="pwx pwx-plain"><b>In plain words</b>x</div>'}]))});
+    const c=findChapter('tk1'); cur.sub=c.sub; openChapter(c,'notes',true);`);
+  const r=evJSON(cw, `const i=document.querySelector('#main input[data-chk="t-1"]'); i.click(); renderMain();
+    return {saved:!!state.chk['t-1'], again:document.querySelector('#main input[data-chk="t-1"]').checked, stored:JSON.parse(localStorage.getItem('sem5v2')).chk['t-1']};`);
+  assert(r.saved && r.again && r.stored, 'tick not remembered: '+JSON.stringify(r));
+  const h=evJSON(cw, `openChapter('settings','notes',true); document.querySelector('#main [data-pwx="off"]').click();
+    const c=findChapter('tk1'); openChapter(c,'notes',true); const box=document.querySelector('#main .pwx');
+    return {hidden:getComputedStyle(box).display==='none', flag:document.body.classList.contains('noPwx')};`);
+  assert(h.hidden && h.flag, 'Hide should hide the plain-words box');
+});
+
 /* ─────────────────────────── runner ─────────────────────────── */
 
 async function run(){

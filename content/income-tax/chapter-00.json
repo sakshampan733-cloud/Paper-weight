@@ -1,0 +1,522 @@
+{
+  "subject": "Income Tax",
+  "unit": "Unit 0: Exam prep",
+  "chapter": {
+    "id": "it-ch00",
+    "order": 0,
+    "name": "🎯 Exam prep — start here",
+    "lectures": [
+      {
+        "title": "Start here — your paper",
+        "cards": [
+          {
+            "type": "note",
+            "title": "The paper at a glance",
+            "html": "<style>/*pw*/.pwf{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 16px;padding:4px 2px 10px;container-type:inline-size}.pwf ul{list-style:none;margin:0;padding:0}.pwf li{margin:0}.pwf .t{width:max-content;margin:0 auto;display:flex;flex-direction:column;align-items:center}.pwf .b{position:relative;border:1.5px solid var(--line);background:var(--panel2);border-radius:10px;padding:7px 12px;font-size:13.5px;line-height:1.45;color:var(--text);font-weight:600;max-width:240px;box-sizing:border-box}.pwf .b i{display:block;font-style:normal;font-weight:400;font-size:12.5px;color:var(--dim);margin-top:2px}.pwf .b0{border-color:var(--gold);background:var(--gold-bg);font-size:15px;padding:9px 18px;max-width:340px;text-align:center}.pwf .b1{border-color:var(--teal);background:var(--teal-bg)}.pwf .b3{background:var(--panel);font-weight:500}.pwf .h{display:flex;justify-content:center;position:relative;padding-top:14px}.pwf .h::before{content:'';position:absolute;top:0;left:50%;height:14px;border-left:2px solid var(--teal-line)}.pwf .h>li{position:relative;padding:16px 6px 0;display:flex;flex-direction:column;align-items:center}.pwf .h>li::before{content:'';position:absolute;top:0;left:0;right:0;border-top:2px solid var(--teal-line)}.pwf .h>li:first-child::before{left:50%}.pwf .h>li:last-child::before{right:50%}.pwf .h>li:only-child::before{display:none}.pwf .h>li::after{content:'';position:absolute;top:0;left:50%;height:10px;border-left:2px solid var(--teal-line)}.pwf .h>li>.b{text-align:center}.pwf .h>li>.b::before{content:'';position:absolute;top:-7px;left:50%;margin-left:-5px;border:5px solid transparent;border-top:6px solid var(--teal-line);border-bottom:0}.pwf .h>li.c>.b{align-self:stretch;max-width:none}.pwf .v{position:relative;margin:4px 0 0 12px;align-self:stretch}.pwf .v::before{content:'';position:absolute;left:0;top:-4px;height:4px;border-left:2px solid var(--teal-line)}.pwf .v>li{position:relative;padding:6px 0 0 22px}.pwf .v>li::before{content:'';position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--teal-line)}.pwf .v>li:last-child::before{bottom:auto;height:24px}.pwf .v>li::after{content:'';position:absolute;left:0;top:23px;width:14px;border-top:2px solid var(--teal-line)}.pwf .v>li>.b{display:inline-block;max-width:300px;text-align:left}.pwf .v>li>.b::before{content:'';position:absolute;left:-7px;top:12px;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}.pwn{font-size:12.5px;color:var(--dim);margin:-6px 0 14px;padding-left:10px;border-left:3px solid var(--gold-line)}.pwl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 4px;margin:10px 0 14px}.pwl .b{border:1.5px solid var(--teal);background:var(--teal-bg);border-radius:10px;padding:6px 11px;font-size:13.5px;font-weight:600;color:var(--text);line-height:1.4}.pwl .b i{display:block;font-style:normal;font-weight:400;font-size:12px;color:var(--dim)}.pwl .g{border-color:var(--gold);background:var(--gold-bg)}.pwl .a{color:var(--teal);font-weight:700;font-size:17px;padding:0 3px}.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><p><b>Your paper:</b> Income Tax Law and Practice · B.Com (Hons) Sem V · <b>90 marks · 3 hours</b>.</p><ul><li><b>5 questions × 18 marks</b>. Attempt all; every question has an <b>OR</b> (internal choice).</li><li>Every question = <b>(a) a 12-mark numerical</b> + <b>(b) a 6-mark theory</b> part (the OR side is the same shape).</li><li>Simple calculator allowed. English or Hindi, but one medium throughout.</li></ul><table><tr><th></th><th>Time per question</th><th>Split</th></tr><tr><td>Each question</td><td>about <b>34 minutes</b></td><td>≈ 22 min numerical + 12 min theory</td></tr><tr><td>Spare</td><td>10 minutes</td><td>reading the paper + a final check</td></tr></table><div class=\"pwx pwx-plain\"><b>In plain words</b>Five questions, each worth 18. Two-thirds of the marks are sums. A sum done neatly with working notes and the right section numbers gets marks even when the final figure is off; a theory part needs about 1½–2 pages.</div><p style='font-size:12.5px;color:var(--dim)'>Source: the Dec 2024 B.Com (Hons) Sem V paper (unique paper code 2412083501), from Sri Aurobindo College's question-paper archive.</p>"
+          },
+          {
+            "type": "note",
+            "title": "What each question asks (Honours papers)",
+            "html": "<table><tr><th>Q</th><th>What it asked in Dec 2024 (your paper)</th><th>Also asked in Honours Dec 2025 (Sem III, old syllabus)</th></tr><tr><td><b>Q1</b><br>Unit 1</td><td>(a) <b>Residential status + taxable income</b> of an Indian citizen (7 years' stay given)<br>OR (a) status + income in two cases — 10 days (→ deemed resident) and 200 days<br>(b) <b>Previous year</b> (now tax year) — define; ‘income is taxed in the next year’ — exceptions<br>OR (b) tax liability with <b>agricultural income</b> + medical insurance & pension deductions</td><td>Status of a foreign tourist (8) · <b>Previous year + exceptions</b> (7) · OR: <b>person vs assessee</b> (8) + <b>seven exempt incomes</b> (7)</td></tr><tr><td><b>Q2</b><br>Salaries</td><td>(a) <b>Full salary sum</b>: tiffin & transport allowance, commission, medical reimbursement, rented flat (RFA), interest-free loan, RPF, assets sold to employee<br>(b) <b>HRA provisions</b> + valuation of <b>free refreshment / lunch</b><br>OR (a) <b>retirement</b>: leave salary, gratuity, commuted + uncommuted pension, car, gift → total income & tax<br>OR (b) <b>six exempt incomes</b> with examples</td><td>Full salary sum (CEA, hostel, HRA, medical, commission, car with driver, watchman/sweeper/gardener) — 15 marks; OR: net income & tax with HRA, RPF, LIC</td></tr><tr><td><b>Q3</b><br>Business</td><td>(a) <b>P&amp;L adjustment</b> → business income (bonus unpaid, machinery in purchases, car repair personal ¼, samples & gifts, recovery of bad debts, depreciation, stock over/under-valued) + PPF<br>(b) <b>Sec 44AD</b> — provisions & advantages<br>OR (a) <b>Sec 44AE</b> goods carriages · OR (b) <b>Sec 37(1)</b> conditions with examples</td><td>P&amp;L → net income & tax (15)</td></tr><tr><td><b>Q4</b><br>House property + Capital gains</td><td>(a) <b>Three self-occupied houses</b> — choose which two, pre-construction interest, old regime<br>(b) <b>Sec 50C</b> (stamp value) + <b>forfeited advance money</b><br>OR (a) <b>capital gains</b>: rights shares, house sold + new house (exemption), jewellery converted to stock-in-trade<br>OR (b) <b>interest on borrowed capital</b> — self-occupied vs let out, pre-construction, old vs new regime</td><td>Let-out house with unrealised rent recovered (10) · <b>Annual value</b> + deductions (5) · OR short notes: unrealised rent, interest u/s 24(b), annual value · Capital gain + 54EC bonds (OR)</td></tr><tr><td><b>Q5</b><br>Deductions · set-off · clubbing</td><td>(a) <b>Deductions & tax liability</b> (NPS, education-loan interest, mediclaim, PM CARES…), old regime<br>(b) <b>Set-off of losses</b> — intra-head & inter-head<br>OR (a) <b>new-regime</b> total income with gifts, stamp value, KBC winnings, capital loss, STCG<br>OR (b) <b>Clubbing</b> — minor child's income</td><td>Short notes: set-off & carry forward (HP, STCL, LTCL), <b>clubbing</b>, <b>80D</b> · OR new-regime tax with lottery & LTCG</td></tr></table><div class=\"pwx pwx-plain\"><b>In plain words</b>The paper walks through the syllabus in order. Q1 is always Unit 1, Q2 is always Salaries, and so on. Knowing the five shapes above is half the preparation.</div>"
+          },
+          {
+            "type": "note",
+            "title": "Past papers use the old Act — how to read them",
+            "html": "<table><tr><th>Past papers say (1961 Act)</th><th>Your notes say (2025 Act)</th><th>Where</th></tr><tr><td>Previous year (PY) · Assessment year (AY)</td><td><b>Tax year</b> (Sec 3) — e.g. AY 2025-26 → TY 2026-27</td><td><a data-goto=\"it-ch01-l0-5\">Ch 1 · Tax year</a></td></tr><tr><td>Sec 2(31) person · 2(7) assessee · 2(8) assessment</td><td>Sec <b>2(77)</b> · <b>2(11)</b> · <b>2(13)</b></td><td><a data-goto=\"it-ch01-l0-8\">Ch 1 · Person</a></td></tr><tr><td>Sec 6(1) / 6(6) residence</td><td>Sec 6(2) basic · <b>6(13)</b> additional conditions</td><td><a data-goto=\"it-ch02-l0-1\">Ch 2 · Basic conditions</a></td></tr><tr><td>Sec 15–17 salary · perquisites · profits in lieu</td><td>Sec <b>16 · 17 · 18</b></td><td><a data-goto=\"it-ch04-l0-1\">Ch 4 · Secs 16–18</a></td></tr><tr><td>Sec 16(ia) standard deduction</td><td>Sec <b>19</b> — ₹50,000 old / ₹75,000 new</td><td><a data-goto=\"it-ch04-l1-4\">Ch 4 · Allowance formulas</a></td></tr><tr><td>Sec 10(13A) HRA · 10(14) allowances</td><td><b>Rule 280</b> (Income-tax Rules 2026)</td><td><a data-goto=\"it-ch04-l2-1\">Ch 4 · HRA</a></td></tr><tr><td>Sec 10(10) gratuity</td><td>Sec <b>19(1)</b> (as in your notes)</td><td><a data-goto=\"it-ch04-l11-3\">Ch 4 · Gratuity</a></td></tr><tr><td>Sec 22 · 23 · 24(a) · 24(b) · 25A · 27 (house property)</td><td>Sec <b>20</b> charge · <b>21</b> annual value · <b>22(1)(a)</b> 30% · <b>22(1)(b)</b> interest · <b>23</b> arrears/unrealised · <b>25</b> deemed owner</td><td><a data-goto=\"it-ch03-l0-0\">Ch 3 · Sections</a></td></tr><tr><td>Sec 80C</td><td>Sec <b>123</b></td><td><a data-goto=\"it-ch04-l4-4\">Ch 4 · RPF formulas</a></td></tr><tr><td>Sec 87A rebate</td><td>Sec <b>156</b></td><td><a data-goto=\"it-ch01-l3-0\">Ch 1 · Rebate</a></td></tr><tr><td>Sec 115BAC new regime</td><td>Sec <b>202</b></td><td><a data-goto=\"it-ch01-l2-0\">Ch 1 · New regime</a></td></tr><tr><td>Sec 111A · 112 · 112A · 115BB</td><td>Sec <b>196</b> STCG shares · <b>197</b> LTCG other · <b>198</b> LTCG shares · <b>194</b> lottery etc.</td><td><a data-goto=\"it-ch01-l1-7\">Ch 1 · Special rates</a></td></tr><tr><td>Sec 288A rounding off</td><td>Sec <b>516</b></td><td><a data-goto=\"it-ch01-l1-3\">Ch 1 · Rounding</a></td></tr><tr><td>Sec 10 exempt incomes; 28–44AE business; 45–55A capital gains; 56 other sources; 60–64 clubbing; 70–80 set-off; 80C–80U deductions</td><td>New numbers come with those chapters' notes — add them here when they're in</td><td>—</td></tr></table><div class=\"pwx pwx-plain\"><b>In plain words</b>The rules didn't change much; the section numbers did. When a past paper says “u/s 24(b)”, read it as interest on borrowed capital and write the 2025-Act number from your notes: 22(1)(b).</div>"
+          },
+          {
+            "type": "note",
+            "title": "How to write answers that score",
+            "html": "<p><b>Numericals (12 marks)</b></p><ul><li>Heading: <b>“Computation of Total Income of Mr X for Tax Year 2026-27”</b>. Write the regime if the question involves one (“Old regime — opted out u/s 202” or “New regime u/s 202”).</li><li>Show every item, including exempt ones as “Less: exempt …” or “Exempt”. An item left out looks like an item you forgot.</li><li><b>Working notes</b> under the table for every perquisite / exemption (HRA, RFA, gratuity, pension, leave, PCP interest). Marks are given step by step.</li><li>Write the section beside the item (e.g. “Interest u/s 22(1)(b)”). State any assumption in one line.</li><li>End with: total income rounded u/s 516 → tax → rebate u/s 156 → cess 4% → <b>tax liability</b>.</li></ul><p><b>Theory (6 marks)</b> — about 1½–2 pages</p><ul><li>Start with the definition and the section.</li><li>Then 6–8 points, each with a bold lead word.</li><li>Add one small example with figures, a table if it compares two things, and a one-line conclusion.</li></ul><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch01-l1-2\">Format — total income</a> · <a data-goto=\"it-ch04-l0-3\">Format — salary</a> · <a data-goto=\"it-ch03-l0-5\">Format — house property</a></p>"
+          }
+        ]
+      },
+      {
+        "title": "Must know · Likely · Low chance",
+        "cards": [
+          {
+            "type": "note",
+            "title": "How these are graded",
+            "html": "<p>Grades come from the <b>B.Com (Hons)</b> papers only: the Dec 2024 Sem V paper (your exact paper) and the Dec 2025 Honours Sem III paper (same subject, old syllabus). More papers will sharpen this, so send any you find.</p><table><tr><th>Mark</th><th>Means</th><th>What to do</th></tr><tr><td>🎯 Must know</td><td>Asked in your paper, and the paper's fixed shape (Q1 = Unit 1 …) means it comes back</td><td>Learn it until you can write it from memory, and do the sums in this chapter without looking</td></tr><tr><td>Likely</td><td>Asked once, or the usual partner of a must-know topic</td><td>Understand it and do one sum</td></tr><tr><td>Low chance</td><td>In the syllabus but not in the Honours papers so far</td><td>Read it once; don't spend revision time</td></tr></table><div class=\"pwx pwx-plain\"><b>In plain words</b>“Must know” is never a promise that the exact question repeats. It means this topic has the best marks per hour of study.</div>"
+          },
+          {
+            "type": "note",
+            "title": "Q1 — Unit 1: basics & residential status (18 marks)",
+            "html": "<table><tr><th></th><th>Topic</th><th>Asked in</th><th>Notes</th></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Residential status of an individual + taxable income</b> (12-mark sum): basic & additional conditions, ROR/RNOR/NR, then the taxable-for-whom table</td><td>DU 2024 Q1(a) — <b>both</b> choices · DU 2025 (Sem III) Q1(a)</td><td><a data-goto=\"it-ch02-l1-1\">Method</a> · <a data-goto=\"it-ch02-l0-5\">ROR/RNOR/NR</a> · <a data-goto=\"it-ch02-l2-1\">Taxable table</a></td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Tax year (previous year)</b> — definition + income assessed in the same year (exceptions)</td><td>DU 2024 Q1(b) · DU 2025 (Sem III) Q1(b)</td><td><a data-goto=\"it-ch01-l0-5\">Tax year</a> · <a data-goto=\"it-ch01-l0-19\">Exceptions</a></td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Deemed resident</b> + the Indian-origin ₹15 lakh / 120-day rule (the twist inside the status sum)</td><td>DU 2024 Q1 OR(a) case (a)</td><td><a data-goto=\"it-ch02-l3-1\">Deemed resident</a> · <a data-goto=\"it-ch02-l0-2\">Exceptions</a></td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Gifts</b> inside the status sum — marriage / relative / ₹50,000 rule</td><td>DU 2024 Q1(a) and OR(a)</td><td><a data-goto=\"it-ch02-l2-3\">Gifts</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Person vs assessee</b></td><td>DU 2025 (Sem III) Q1 OR(a)</td><td><a data-goto=\"it-ch01-l0-8\">Person</a> · <a data-goto=\"it-ch01-l0-6\">Assessee</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Exempt incomes — list six/seven with examples</b> (syllabus Ch 3)</td><td>DU 2024 Q2 OR(b) · DU 2025 (Sem III) Q1 OR(b)</td><td>Answer in L5 below; your Ch 3 notes aren't in the app yet</td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Agricultural income</b> — tax when there is agricultural income (partial integration)</td><td>DU 2024 Q1 OR(b)</td><td>Not in your notes yet (syllabus Ch 12)</td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Slabs, rebate u/s 156, cess</b> — the last lines of every total-income sum</td><td>every paper</td><td><a data-goto=\"it-ch01-l1-6\">Old slabs</a> · <a data-goto=\"it-ch01-l2-1\">New slabs</a> · <a data-goto=\"it-ch01-l3-0\">Rebate</a></td></tr><tr><td><span class=\"pwx-grade gC\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--line2);color:var(--text)\">Low chance</span></td><td>Residential status of HUF / company</td><td>not in the Honours papers</td><td><a data-goto=\"it-ch02-l3-2\">HUF</a> · <a data-goto=\"it-ch02-l3-3\">Company</a></td></tr><tr><td><span class=\"pwx-grade gC\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--line2);color:var(--text)\">Low chance</span></td><td>AOP vs BOI · Dayabhaga vs Mitakshara</td><td>not asked</td><td><a data-goto=\"it-ch01-l0-16\">AOP vs BOI</a></td></tr><tr><td><span class=\"pwx-grade gC\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--line2);color:var(--text)\">Low chance</span></td><td>Surcharge & marginal relief</td><td>not asked (incomes in the papers stay under ₹50 lakh)</td><td><a data-goto=\"it-ch01-l4-0\">Surcharge</a></td></tr></table>"
+          },
+          {
+            "type": "note",
+            "title": "Q2 — Salaries (18 marks)",
+            "html": "<table><tr><th></th><th>Topic</th><th>Asked in</th><th>Notes</th></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Full salary computation</b>: allowances, RFA, car, loan, RPF, asset sold to employee, medical, commission</td><td>DU 2024 Q2(a) · DU 2025 (Sem III) Q2 (both choices)</td><td><a data-goto=\"it-ch04-l14-0\">★ Master chart</a> · <a data-goto=\"it-ch04-l0-3\">Format</a></td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Retirement benefits</b>: gratuity, commuted & uncommuted pension, leave encashment</td><td>DU 2024 Q2 OR(a)</td><td><a data-goto=\"it-ch04-l11-3\">Gratuity</a> · <a data-goto=\"it-ch04-l12-2\">Pension</a> · <a data-goto=\"it-ch04-l13-1\">Leave</a></td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>HRA</b> — three limits, salary for HRA, metro cities (theory and inside the sums)</td><td>DU 2024 Q2(b) · DU 2025 (Sem III) Q2 (both choices)</td><td><a data-goto=\"it-ch04-l2-1\">HRA</a> · <a data-goto=\"it-ch04-l2-2\">Salary for HRA</a></td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Rent-free accommodation</b> — owned / rented by employer, salary for RFA, rent recovered</td><td>DU 2024 Q2(a)</td><td><a data-goto=\"it-ch04-l6-2\">RFA</a> · <a data-goto=\"it-ch04-l6-3\">Salary for RFA</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Free refreshment / meals</b> valuation</td><td>DU 2024 Q2(b)</td><td><a data-goto=\"it-ch04-l8-3\">Free meal</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Motor car</b> (with driver; who pays running costs)</td><td>DU 2024 Q2 OR(a) · DU 2025 (Sem III) Q2</td><td><a data-goto=\"it-ch04-l7-1\">Motor car</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Recognised PF</b> — employer's share, interest above 9.5%, own share u/s 123</td><td>DU 2024 Q2(a) · DU 2025 (Sem III) Q2 OR</td><td><a data-goto=\"it-ch04-l5-2\">RPF</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Interest-free loan</b> (month-end balance × SBI rate)</td><td>DU 2024 Q2(a)</td><td><a data-goto=\"it-ch04-l9-1\">Loan</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Assets sold to employee</b> (computer 50% WDV, others 10% SLM)</td><td>DU 2024 Q2(a)</td><td><a data-goto=\"it-ch04-l8-1\">Transfer of asset</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Allowances</b> — children education / hostel / tiffin / transport / medical / commission</td><td>DU 2024 Q2(a) · DU 2025 (Sem III) Q2</td><td><a data-goto=\"it-ch04-l1-2\">Allowances</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Servants, gas, electricity</b> provided by employer</td><td>DU 2025 (Sem III) Q2</td><td><a data-goto=\"it-ch04-l10-4\">Facilities</a></td></tr><tr><td><span class=\"pwx-grade gC\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--line2);color:var(--text)\">Low chance</span></td><td>Grade salary · LTC · credit card & club · education facility</td><td>not asked</td><td><a data-goto=\"it-ch04-l0-4\">Grade</a> · <a data-goto=\"it-ch04-l10-1\">LTC</a></td></tr></table>"
+          },
+          {
+            "type": "note",
+            "title": "Q4 — House property (half of Q4, with capital gains)",
+            "html": "<table><tr><th></th><th>Topic</th><th>Asked in</th><th>Notes</th></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Income from house property sum</b> — GAV steps, municipal tax, 30%, interest; <b>choose two self-occupied out of three</b>; pre-construction interest</td><td>DU 2024 Q4(a) · DU 2025 (Sem III) Q3(a)</td><td><a data-goto=\"it-ch03-l0-5\">Format</a> · <a data-goto=\"it-ch03-l2-0\">Six situations</a></td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Interest on borrowed capital</b> — self-occupied vs let out, ₹2,00,000 / ₹30,000, pre-construction 1/5, old vs new regime</td><td>DU 2024 Q4 OR(b) · DU 2025 (Sem III) short note</td><td><a data-goto=\"it-ch03-l3-1\">Limits</a> · <a data-goto=\"it-ch03-l4-0\">Pre-construction</a></td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Annual value</b> — meaning, how determined, deductions allowed</td><td>DU 2025 (Sem III) Q3(b) + short note</td><td><a data-goto=\"it-ch03-l0-4\">Annual value</a> · <a data-goto=\"it-ch03-l1-1\">Municipal tax</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td><b>Unrealised rent & arrears</b> (Rule 21, Sec 23)</td><td>DU 2025 (Sem III) Q3(a) + short note</td><td><a data-goto=\"it-ch03-l5-1\">Unrealised rent</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td>Vacancy · let out part of the year · part self-occupied</td><td>inside the sums</td><td><a data-goto=\"it-ch03-l2-1\">Vacancy rule</a></td></tr><tr><td><span class=\"pwx-grade gC\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--line2);color:var(--text)\">Low chance</span></td><td>Deemed owners · composite rent · co-owners</td><td>not in the Honours papers</td><td><a data-goto=\"it-ch03-l0-2\">Deemed owners</a></td></tr></table>"
+          },
+          {
+            "type": "note",
+            "title": "Q3 · Q4 · Q5 — business, capital gains, deductions, set-off, clubbing",
+            "html": "<table><tr><th></th><th>Topic</th><th>Asked in</th><th>Notes</th></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Business income from a P&amp;L account</b> (add back disallowed items, deduct income of other heads)</td><td>DU 2024 Q3(a) · DU 2025 (Sem III) Q4</td><td>Your PGBP chapter (coming)</td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Sec 44AD</b> presumptive income — provisions & advantages</td><td>DU 2024 Q3(b)</td><td>PGBP chapter</td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td>Sec 44AE (goods carriages) · Sec 37(1) general deduction</td><td>DU 2024 Q3 OR</td><td>PGBP chapter</td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Capital gains with exemptions</b> (sec 54 house, 54EC bonds), rights shares, conversion into stock-in-trade</td><td>DU 2024 Q4 OR(a) · DU 2025 (Sem III) Q4 OR</td><td>Capital gains chapter (coming)</td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td>Stamp-duty value (old 50C) · forfeited advance money</td><td>DU 2024 Q4(b)</td><td>Capital gains chapter</td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Deductions + total income + tax liability</b> (both regimes)</td><td>DU 2024 Q5(a) · DU 2025 (Sem III) Q5 OR</td><td>Deductions chapter (coming)</td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Set-off & carry forward of losses</b> (intra-head / inter-head)</td><td>DU 2024 Q5(b) · DU 2025 (Sem III) Q5(a)</td><td>Set-off chapter (coming)</td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>Clubbing — minor child's income</b></td><td>DU 2024 Q5 OR(b) · DU 2025 (Sem III) Q5(b)</td><td>Clubbing chapter (coming) · also <a data-goto=\"it-ch03-l0-2\">Ch 3 · transfer to a minor child</a></td></tr><tr><td><span class=\"pwx-grade gA\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--red);color:#fff\">🎯 Must know</span></td><td><b>New-regime computation with special-rate incomes</b> (lottery/KBC 30%, STCG 20%, LTCG 12.5%) and gifts</td><td>DU 2024 Q5 OR(a) · DU 2025 (Sem III) Q5 OR</td><td><a data-goto=\"it-ch01-l2-3\">Special-rate incomes</a> · <a data-goto=\"it-ch02-l2-3\">Gifts</a></td></tr><tr><td><span class=\"pwx-grade gB\" style=\"display:inline-block;padding:1px 8px;border-radius:99px;font-size:11px;font-weight:600;white-space:nowrap;background:var(--gold);color:#fff\">Likely</span></td><td>Sec 80D medical insurance</td><td>DU 2025 (Sem III) Q5(c)</td><td>Deductions chapter</td></tr></table><div class=\"pwx pwx-plain\"><b>In plain words</b>These come from the chapters you're adding tonight. Once they're in, every row here will link to its notes, and the worked questions follow the same pattern as Units 1–2.</div>"
+          }
+        ]
+      },
+      {
+        "title": "Your 2-day plan (2–3 Dec)",
+        "cards": [
+          {
+            "type": "note",
+            "title": "Tick as you go",
+            "html": "<p><b>Exam: Thu 4 Dec, 9:30 AM–12:30 PM</b> (DU date sheet). Your usual sleep is 5 AM–1 PM, so these two days also move your body clock to a morning exam.</p><p><b>Tue 2 Dec — Units 1 &amp; 2 + first pass of the rest</b></p><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-0\"><span><b>Mon 1 Dec night</b> · Sleep by <b>3 AM</b>, alarm <b>10 AM</b>. (The exam is at 9:30 AM, so the body clock has to move earlier in steps.)</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-1\"><span><b>10:00–10:30</b> · Up, daylight on your face, eat. Read <i>Start here</i> and the must-know list (this chapter).</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-2\"><span><b>10:30–12:30</b> · <b>Q1</b>: status method → do the three Unit 1 sums in L5 without looking. Write the tax-year answer once by hand (12 min).</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-3\"><span><b>12:30–13:00</b> · Numbers quiz: Salary card (Quiz ▸ Formulas on this chapter). Star every miss.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-4\"><span><b>13:00–14:00</b> · Lunch + phone break.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-5\"><span><b>14:00–16:30</b> · <b>Salary</b>: master chart → Mr Rajiv sum (L6) timed 25 min → check line by line.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-6\"><span><b>16:45–18:45</b> · <b>Retirement</b>: gratuity, pension, leave → Mr Mohan sum (L6) timed 25 min. Write the HRA + meals answer.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-7\"><span><b>18:45–19:30</b> · Dinner + break.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-8\"><span><b>19:30–21:30</b> · <b>House property</b>: format, interest limits, pre-construction → both sums in L7. Write the interest answer.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-9\"><span><b>21:45–00:30</b> · <b>Q3/Q4/Q5 first pass</b> from your new chapters: P&amp;L adjustments, 44AD, capital gains with exemptions, set-off, clubbing.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d1-10\"><span><b>00:30–01:00</b> · Starred cards + map 🗺 Test me. <b>Sleep by 1:30 AM</b>, alarm <b>8:30</b>.</span></label><p style='margin-top:14px'><b>Wed 3 Dec — mock at exam time + Units 3–5</b></p><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d2-1\"><span><b>08:30–09:15</b> · Up, daylight, breakfast. <i>Numbers to remember</i> once.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d2-2\"><span><b>09:30–12:30</b> · <b>Mock: the Dec 2024 paper, 3 hours, timed</b> — the exact slot of the real exam. One side of every OR.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d2-3\"><span><b>12:30–13:30</b> · Lunch + phone break.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d2-4\"><span><b>13:30–15:00</b> · Check the mock against the notes. Redo every wrong line, not just the answer.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d2-5\"><span><b>15:00–18:00</b> · <b>Q3/Q4/Q5 sums</b>: one P&amp;L, one capital gain, one deductions + tax (both regimes), one set-off.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d2-6\"><span><b>18:00–19:00</b> · Dinner + break.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d2-7\"><span><b>19:00–21:00</b> · Write each 🎯 theory answer once from memory (tax year, exempt incomes, HRA, interest on borrowed capital, 44AD, set-off, clubbing).</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d2-8\"><span><b>21:00–22:30</b> · Numbers to remember (all cards) + map Test me + starred cards. Pack admit card, calculator, pens.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d2-9\"><span><b>23:30</b> · <b>Lights out</b>, phone outside the bed. Alarm <b>6:45</b>.</span></label><label class=\"pwchk\"><input type=\"checkbox\" data-chk=\"it-plan-d2-10\"><span><b>Thu 4 Dec · 07:15–08:15</b> · Only <i>Numbers to remember</i> and the formats. No new topics. Exam <b>9:30 AM</b>.</span></label><div class=\"pwx pwx-plain\"><b>In plain words</b>Ticks are saved on this device. Doing the mock at 9:30 on the 3rd puts your brain in that slot once before the real day; sleeping at 1:30 and then 11:30 gets you from a 5 AM bedtime to a 6:45 alarm without a sleepless night.</div>"
+          },
+          {
+            "type": "note",
+            "title": "How to revise so it sticks",
+            "html": "<ul><li><b>Recall before you read.</b> Cover the answer, say or write it, then check. Reading notes again feels like learning; recalling is what makes it stick.</li><li><b>Do the sum, then look.</b> Each worked question here has the answer hidden: tap to open it only after you've tried.</li><li><b>Star every miss</b> (☆ on the card). ★ Weak topics in the sidebar collects them for the evening pass.</li><li><b>Numbers quiz</b>: Quiz ▸ Formulas on this chapter turns <i>Numbers to remember</i> into flash cards.</li><li><b>Map Test me</b>: the 🗺 map with details hidden is the fastest way to check you know how everything connects.</li></ul>"
+          }
+        ]
+      },
+      {
+        "title": "Numbers to remember",
+        "cards": [
+          {
+            "type": "formula",
+            "title": "Q1 — residential status, gifts & tax",
+            "items": [
+              {
+                "l": "Basic condition 1",
+                "f": "182 days or more in India in the tax year",
+                "n": "Sec 6(2)"
+              },
+              {
+                "l": "Basic condition 2",
+                "f": "60 days in the tax year + 365 days in the 4 preceding years",
+                "n": "Not for the exceptions"
+              },
+              {
+                "l": "Exceptions (only the 182-day test)",
+                "f": "Indian citizen leaving for a job abroad · crew of an Indian ship · Indian citizen/origin on a visit",
+                "n": "Visitor with Indian income > ₹15L: 120 days + 365 days"
+              },
+              {
+                "l": "Additional condition 1",
+                "f": "Resident in 2 of the 10 preceding years",
+                "n": "Sec 6(13)"
+              },
+              {
+                "l": "Additional condition 2",
+                "f": "730 days in India in the 7 preceding years",
+                "n": "Sec 6(13)"
+              },
+              {
+                "l": "ROR / RNOR / NR",
+                "f": "Any BC + both ACs / any BC + 0 or 1 AC / no BC",
+                "n": ""
+              },
+              {
+                "l": "Deemed resident",
+                "f": "Indian citizen, Indian income > ₹15L, not taxed in any other country → RNOR",
+                "n": ""
+              },
+              {
+                "l": "Gift from a non-relative",
+                "f": "Exempt if total ≤ ₹50,000; above that the WHOLE amount is taxable",
+                "n": "Marriage gifts & gifts from relatives: exempt"
+              },
+              {
+                "l": "Old regime slabs (below 60)",
+                "f": "2.5L nil · 2.5–5L 5% · 5–10L 20% · above 10L 30%",
+                "n": "60–80: nil up to 3L · 80+: nil up to 5L"
+              },
+              {
+                "l": "New regime slabs (Sec 202)",
+                "f": "4L nil · 4–8L 5% · 8–12L 10% · 12–16L 15% · 16–20L 20% · 20–24L 25% · above 24L 30%",
+                "n": ""
+              },
+              {
+                "l": "Rebate u/s 156",
+                "f": "Old: up to ₹12,500 if income ≤ ₹5L · New: up to ₹60,000 if income ≤ ₹12L",
+                "n": "New regime: not against special-rate tax"
+              },
+              {
+                "l": "Cess",
+                "f": "4% of (tax + surcharge)",
+                "n": "Always the last line"
+              },
+              {
+                "l": "Rounding off (Sec 516)",
+                "f": "Total income to the nearest ₹10",
+                "n": ""
+              }
+            ]
+          },
+          {
+            "type": "formula",
+            "title": "Q2 — salary limits",
+            "items": [
+              {
+                "l": "Standard deduction (Sec 19)",
+                "f": "₹50,000 old · ₹75,000 new",
+                "n": ""
+              },
+              {
+                "l": "Children education allowance",
+                "f": "₹3,000 p.m. per child, max 2 children",
+                "n": "Old regime only"
+              },
+              {
+                "l": "Hostel allowance",
+                "f": "₹9,000 p.m. per child, max 2 children",
+                "n": "Old regime only"
+              },
+              {
+                "l": "HRA exempt = lowest of",
+                "f": "Actual HRA · rent − 10% of salary · 50% (metro) / 40% of salary",
+                "n": "Salary = basic + DA(R) + % commission"
+              },
+              {
+                "l": "Metro cities for HRA",
+                "f": "Delhi, Mumbai, Kolkata, Chennai, Hyderabad, Pune, Ahmedabad, Bengaluru",
+                "n": ""
+              },
+              {
+                "l": "RFA — owned by employer",
+                "f": "5% / 7.5% / 10% of salary (city ≤15L / 15–40L / >40L) − rent recovered",
+                "n": ""
+              },
+              {
+                "l": "RFA — rented by employer",
+                "f": "Lower of 10% of salary and rent paid − rent recovered",
+                "n": "Hotel: lower of 24% and charges"
+              },
+              {
+                "l": "Car, partly personal, costs by employer",
+                "f": "≤1600 cc ₹5,000 p.m. · >1600 cc ₹7,000 p.m. · driver +₹3,000",
+                "n": "Costs by employee: ₹2,000 / ₹3,000"
+              },
+              {
+                "l": "Asset sold to employee",
+                "f": "Computer 50% WDV · car 20% WDV · other assets 10% SLM per completed year",
+                "n": "Value − price paid"
+              },
+              {
+                "l": "Free meal",
+                "f": "Exempt up to ₹200 per meal",
+                "n": "Tea/snacks in office: exempt"
+              },
+              {
+                "l": "Gift in kind from employer",
+                "f": "Exempt up to ₹15,000",
+                "n": "Cash gift fully taxable"
+              },
+              {
+                "l": "Interest-free loan",
+                "f": "Month-end balance × SBI rate × 1/12",
+                "n": "Exempt: total loans ≤ ₹20,000, or medical"
+              },
+              {
+                "l": "RPF",
+                "f": "Employer's share exempt up to ₹7,50,000 · interest exempt up to 9.5%",
+                "n": "Own share: deduction u/s 123"
+              },
+              {
+                "l": "Gratuity — covered by the Gratuity Act",
+                "f": "Lowest of actual · 15/26 × last salary × years (>6 months = 1 year) · ₹20,00,000",
+                "n": "Salary = basic + full DA + % comm."
+              },
+              {
+                "l": "Gratuity — not covered",
+                "f": "Lowest of actual · 15/30 × avg salary (10 months) × completed years · ₹20,00,000",
+                "n": "Salary = basic + DA(R) + % comm."
+              },
+              {
+                "l": "Commuted pension exempt",
+                "f": "With gratuity: 1/3 of full value · without gratuity: 1/2",
+                "n": "Full value = amount × 100 / % commuted"
+              },
+              {
+                "l": "Leave encashment exempt (non-Govt.)",
+                "f": "Lowest of actual · 10 × avg salary · unused leave/30 × avg salary · ₹25,00,000",
+                "n": "Max 30 days' leave a year counts"
+              },
+              {
+                "l": "Family pension",
+                "f": "Exempt lower of actual and ₹25,000",
+                "n": "Taxed under Other Sources"
+              }
+            ]
+          },
+          {
+            "type": "formula",
+            "title": "Q4 — house property",
+            "items": [
+              {
+                "l": "Gross annual value",
+                "f": "Higher of MV & FR → lower of that & SR (= ER) → higher of ER & actual rent",
+                "n": "Sec 21"
+              },
+              {
+                "l": "Municipal tax",
+                "f": "Deducted only if paid by the owner during the year",
+                "n": "Not for self-occupied"
+              },
+              {
+                "l": "Standard deduction",
+                "f": "30% of NAV",
+                "n": "Sec 22(1)(a) — nothing else (repairs, insurance)"
+              },
+              {
+                "l": "Interest — self-occupied",
+                "f": "Max ₹2,00,000 (purchase/construction after 1-4-1999) · ₹30,000 (repair, or loan before 1-4-1999)",
+                "n": "Old regime only; new regime nil"
+              },
+              {
+                "l": "Interest — let out",
+                "f": "Full interest, no limit, both regimes",
+                "n": "Sec 22(1)(b)"
+              },
+              {
+                "l": "Pre-construction interest",
+                "f": "Borrowing date → 31 March before the year of completion; deduct 1/5 a year for 5 years",
+                "n": ""
+              },
+              {
+                "l": "More than two houses self-occupied",
+                "f": "Any two self-occupied; the rest deemed let out (GAV = ER)",
+                "n": ""
+              },
+              {
+                "l": "Arrears / unrealised rent recovered",
+                "f": "Taxed in the year received, less 30%",
+                "n": "Sec 23"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Q1 — Unit 1 past-paper questions",
+        "cards": [
+          {
+            "type": "question",
+            "q": "Define ‘tax year’ (old: previous year). “Income of a tax year is taxed after the year ends” — do you agree? What are the exceptions?",
+            "a": "<p><b>Meaning (Sec 3).</b> “Tax year” means the twelve-month period of the financial year beginning on 1st April. Income earned during a tax year is assessed after that tax year ends. E.g. income earned from 1-4-2026 to 31-3-2027 is assessed from 1-4-2027 (return by 31-7-2027). The 2025 Act uses “tax year” in place of the old “previous year” and “assessment year”.</p><p><b>Less than 12 months.</b> A business set up during the year has a tax year from the date it starts to 31st March. It can be shorter than 12 months, never longer.</p><p><b>Do I agree that income is always taxed after the year ends?</b> No — it is the general rule, with exceptions where the income is assessed <b>in the tax year itself</b>, so that tax is not lost:</p><ol><li><b>Shipping business of a non-resident</b> — the ship may leave India and never return.</li><li><b>Persons leaving India</b> permanently or for a long time — tax is collected before they go.</li><li><b>AOP / BOI / artificial juridical person formed for a particular event or purpose</b> — it may dissolve after the event.</li><li><b>Persons likely to transfer property to avoid tax</b>.</li><li><b>Discontinued business</b> — the income up to the date of discontinuance may be assessed at once.</li></ol><p><b>Conclusion.</b> Income of a tax year is normally taxed after the year ends; these five cases are taxed in the same year because waiting could mean the tax is never recovered.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch01-l0-5\">Tax year</a> · <a data-goto=\"it-ch01-l0-19\">Exceptions</a></p>",
+            "src": "DU 2024 Q1(b) · DU 2025 (Sem III) Q1(b)",
+            "tags": [
+              "PYQ",
+              "Theory",
+              "Must know",
+              "6 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Ms Aapita, an Indian citizen, has worked in a bank in India since 2010 and often travels abroad for work. In TY 2026-27 she was out of India for 182 days. Her stay in India in the 7 preceding years (2019-20 to 2025-26): 80, 170, 165, 84, 78, 50, 120 days. Incomes: salary from her job in India ₹20,50,000; dividend from an Indian company ₹2,30,000; capital gain on foreign shares received in Australia ₹1,85,000; cash gift from a friend on her wedding ₹1,80,000; rent from a Canada property, half received in India ₹1,58,000; profits of a business in Sri Lanka controlled from India ₹2,00,000. Find her residential status and taxable income.",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><p><b>Step 1 — days this year.</b> Out of India 182 days → in India 365 − 182 = <b>183 days</b> ≥ 182 → basic condition 1 satisfied → <b>Resident</b>. (She works in India and travels for work, so she is not one of the exceptions.)</p><p><b>Step 2 — additional conditions.</b></p><div class=\"pwc\"><div class=\"tw\"><table><tr><th>Year</th><th class=\"n\">Days</th><th class=\"n\">Resident?</th></tr><tr><td>2019-20</td><td class=\"n\">80</td><td class=\"n\">—</td></tr><tr><td>2020-21</td><td class=\"n\">170</td><td class=\"n\">—</td></tr><tr><td>2021-22</td><td class=\"n\">165</td><td class=\"n\">—</td></tr><tr><td>2022-23</td><td class=\"n\">84</td><td class=\"n\">—</td></tr><tr><td>2023-24</td><td class=\"n\">78</td><td class=\"x\">Yes — 78 ≥ 60 and 4 yrs before = 499 ≥ 365</td></tr><tr><td>2024-25</td><td class=\"n\">50</td><td class=\"n\">No — 50 &lt; 60</td></tr><tr><td>2025-26</td><td class=\"n\">120</td><td class=\"x\">Yes — 120 ≥ 60 and 4 yrs before = 377 ≥ 365</td></tr></table></div></div><p>AC1: resident in at least 2 of the last 10 years (2023-24 and 2025-26) ✓ · AC2: days in the last 7 years = 747 ≥ 730 ✓ → <b>ROR</b>.</p><p><b>Step 3 — taxable income</b> (amounts taken as given; the RNOR/NR columns are for practice):</p><div class=\"pwc\"><div class=\"tw\"><table><tr><th>Particulars</th><th class=\"n\">ROR</th><th class=\"n\">RNOR</th><th class=\"n\">NR</th></tr><tr><td>Salary from her job in India</td><td class=\"n\">20,50,000</td><td class=\"n\">20,50,000</td><td class=\"n\">20,50,000</td></tr><tr><td>Dividend from an Indian company</td><td class=\"n\">2,30,000</td><td class=\"n\">2,30,000</td><td class=\"n\">2,30,000</td></tr><tr><td>Capital gain on foreign shares, received in Australia</td><td class=\"n\">1,85,000</td><td class=\"n\">—</td><td class=\"n\">—</td></tr><tr><td>Cash gift from a friend on her wedding</td><td class=\"n\">Exempt</td><td class=\"n\">Exempt</td><td class=\"n\">Exempt</td></tr><tr><td>Rent from Canada property — half received in India</td><td class=\"n\">1,58,000</td><td class=\"n\">79,000</td><td class=\"n\">79,000</td></tr><tr><td>Business in Sri Lanka controlled from India</td><td class=\"n\">2,00,000</td><td class=\"n\">2,00,000</td><td class=\"n\">—</td></tr><tr class=\"k\"><td>Taxable income</td><td class=\"n\">28,23,000</td><td class=\"n\">25,59,000</td><td class=\"n\">23,59,000</td></tr></table></div></div><p><b>Answer:</b> Ms Aapita is <b>ROR</b>; taxable income <b>₹28,23,000</b>. The wedding gift is exempt (gift on marriage); as an ROR her foreign incomes are taxable wherever received.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch02-l1-1\">Method</a> · <a data-goto=\"it-ch02-l2-1\">Taxable table</a> · <a data-goto=\"it-ch02-l2-3\">Gifts</a></p>",
+            "src": "DU 2024 Q1(a) · re-dated",
+            "tags": [
+              "PYQ",
+              "Numerical",
+              "Must know",
+              "12 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Mr Aniket, an Indian citizen, carries on a profession in Bermuda (no income tax there). TY 2026-27 income: salary from India ₹14,00,000 (before standard deduction); dividend from a US company ₹4,00,000 (40% received in India); cash gift from his father ₹2,00,000; profession income accrued and received in Bermuda ₹6,00,000; rent from a house in India ₹4,00,000. Find his status and taxable income if he stayed in India (a) 10 days (b) 200 days, with 400 days in the 4 preceding years.",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><p><b>(a) 10 days.</b> By days he is non-resident (10 &lt; 60). But he is an <b>Indian citizen</b>, pays <b>no tax in Bermuda</b>, and his income from Indian sources (salary ₹14,00,000 + Indian rent ₹4,00,000 = ₹18,00,000) exceeds ₹15 lakh → <b>deemed resident → RNOR</b>.</p><div class=\"pwc\"><div class=\"tw\"><table><tr><th>Particulars (RNOR)</th><th class=\"n\">₹</th></tr><tr><td>Salary from India 14,00,000 − standard deduction 75,000 (new regime)</td><td class=\"n\">13,25,000</td></tr><tr><td>Dividend from US company — 40% received in India</td><td class=\"n\">1,60,000</td></tr><tr><td>Gift from father — relative</td><td class=\"n\">Exempt</td></tr><tr><td>Profession in Bermuda, accrued &amp; received there</td><td class=\"x\">Not taxable (RNOR)</td></tr><tr><td>Rent from house property in India (as given)</td><td class=\"n\">4,00,000</td></tr><tr class=\"k\"><td>Taxable income</td><td class=\"n\">18,85,000</td></tr></table></div></div><p><b>(b) 200 days.</b> 200 ≥ 182 → <b>Resident</b>. The question gives no data for the additional conditions, so write “assuming both additional conditions are satisfied → ROR”. Then all his income is taxable:</p><div class=\"pwc\"><div class=\"tw\"><table><tr><th>Particulars (ROR)</th><th class=\"n\">₹</th></tr><tr><td>Salary (after standard deduction)</td><td class=\"n\">13,25,000</td></tr><tr><td>Dividend from US company — full</td><td class=\"n\">4,00,000</td></tr><tr><td>Profession in Bermuda</td><td class=\"n\">6,00,000</td></tr><tr><td>Rent from house property in India</td><td class=\"n\">4,00,000</td></tr><tr class=\"k\"><td>Taxable income</td><td class=\"n\">27,25,000</td></tr></table></div></div><div class=\"pwx pwx-plain\"><b>In plain words</b>Case (a) is a trap: 10 days looks like an easy “non-resident”, but the deemed-resident rule turns him into an RNOR. Always check citizenship + ₹15 lakh + taxed elsewhere before writing NR.</div><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch02-l3-1\">Deemed resident</a> · <a data-goto=\"it-ch02-l2-3\">Gifts</a></p>",
+            "src": "DU 2024 Q1 OR(a) · re-dated",
+            "tags": [
+              "PYQ",
+              "Numerical",
+              "Must know",
+              "12 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Mr David, a Canadian tourist, came to India for the first time on 15-4-2024 and left on 20-9-2026. Determine his residential status for TY 2026-27.",
+            "a": "<p><b>Days in TY 2026-27:</b> April 30 + May 31 + June 30 + July 31 + August 31 + September 20 = <b>173</b> &lt; 182 → BC1 fails.</p><p><b>BC2:</b> 173 ≥ 60, and the 4 preceding years: 2024-25 = 351 (15 April to 31 March) + 2025-26 = 365 = <b>716</b> ≥ 365 → <b>Resident</b>.</p><p><b>AC1:</b> 2024-25 (351 days) and 2025-26 (365 days) were both resident years → resident in 2 of 10 ✓. <b>AC2:</b> days in 7 preceding years = 716 &lt; 730 ✗.</p><p><b>Answer: RNOR</b> for TY 2026-27 (one basic condition + only one additional condition).</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch02-l0-3\">Counting days</a> · <a data-goto=\"it-ch02-l0-5\">ROR/RNOR/NR</a></p>",
+            "src": "DU 2025 (Sem III) Q1(a) · re-dated",
+            "tags": [
+              "PYQ",
+              "Numerical",
+              "8 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Define ‘person’ under Sec 2(77). How is a ‘person’ different from an ‘assessee’?",
+            "a": "<p><b>Person — Sec 2(77).</b> The Act charges tax on every “person”. It includes seven categories:</p><ol><li><b>Individual</b> — a natural person (male, female, minor, person of unsound mind via guardian; a deceased person via legal representative).</li><li><b>Hindu Undivided Family</b> — all males lineally descended from a common ancestor with wives and daughters; head = Karta.</li><li><b>Company</b> — domestic (incl. Indian) or foreign.</li><li><b>Firm</b> — partnership firm and LLP.</li><li><b>AOP / BOI</b> — persons joining for a common purpose to produce income (AOP may include companies; BOI only individuals).</li><li><b>Local authority</b> — municipal committee, panchayat, cantonment board…</li><li><b>Artificial juridical person</b> — residual class: deities/idols, universities, Bar Council.</li></ol><p><b>Assessee — Sec 2(11).</b> A person by whom any tax or other sum of money is payable under the Act. It also includes (i) every person in respect of whom any proceeding has been taken, (ii) every person who claims a refund, and (iii) every person deemed to be an assessee.</p><table><tr><th>Basis</th><th>Person</th><th>Assessee</th></tr><tr><td>Meaning</td><td>Who can be taxed — the seven categories</td><td>A person on whom tax is payable or proceedings are taken</td></tr><tr><td>Scope</td><td>Wider — every taxable entity</td><td>Narrower — only persons actually liable or under proceedings</td></tr><tr><td>Example</td><td>A student with no income is a person</td><td>Becomes an assessee only if tax is payable, a refund is claimed or a proceeding starts</td></tr></table><p><b>Conclusion.</b> Every assessee is a person, but every person is not an assessee.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch01-l0-8\">Person</a> · <a data-goto=\"it-ch01-l0-6\">Assessee</a></p>",
+            "src": "DU 2025 (Sem III) Q1 OR(a)",
+            "tags": [
+              "PYQ",
+              "Theory",
+              "Likely",
+              "8 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Explain the basic and additional conditions for determining the residential status of an individual.",
+            "a": "<p><b>Why.</b> Tax depends on residential status (Sec 6), decided afresh every tax year from the days of stay in India — not citizenship, passport or PAN.</p><p><b>Basic conditions — Sec 6(2)</b> (any one makes him resident):</p><ol><li>In India for <b>182 days or more</b> in the tax year; or</li><li>In India for <b>60 days or more</b> in the tax year <b>and 365 days or more</b> in the 4 preceding years.</li></ol><p><b>Exceptions</b> — only condition 1 applies to: an Indian citizen leaving India for employment abroad; an Indian citizen leaving as crew of an Indian ship; an Indian citizen or person of Indian origin coming on a visit. If such a visitor's Indian income exceeds ₹15 lakh, condition 2 applies with <b>120 days</b> instead of 60.</p><p><b>Additional conditions — Sec 6(13)</b> (checked only if resident): resident in <b>2 out of 10</b> preceding years, and <b>730 days</b> in the 7 preceding years.</p><table><tr><th>Status</th><th>Test</th></tr><tr><td>ROR</td><td>Any basic condition + both additional conditions</td></tr><tr><td>RNOR</td><td>Any basic condition + one or no additional condition</td></tr><tr><td>NR</td><td>No basic condition</td></tr></table><p><b>Counting days:</b> both the day of arrival and the day of departure count as days in India.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch02-l0-1\">Basic conditions</a> · <a data-goto=\"it-ch02-l0-2\">Exceptions</a> · <a data-goto=\"it-ch02-l0-4\">Additional</a></p>",
+            "src": "Behind every Q1 sum",
+            "tags": [
+              "Theory",
+              "Must know"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Who is a deemed resident? What is his residential status?",
+            "a": "<p><b>Deemed resident.</b> An Indian citizen whose total income from Indian sources exceeds <b>₹15 lakh</b>, and who is <b>not liable to tax in any other country</b> because of domicile or residence, is deemed to be resident in India. Such a person is always <b>RNOR</b>.</p><p><b>Why.</b> Without this rule, a citizen could stay out of India just long enough to be non-resident and live in a no-tax country, paying tax nowhere.</p><p><b>Example.</b> Mr Ram stays 59 days in India (NR by days), 180 days in UAE (not a tax resident there); Indian income above ₹15 lakh → deemed resident → RNOR.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch02-l3-1\">Deemed resident</a></p>",
+            "src": "Tested inside DU 2024 Q1 OR(a)",
+            "tags": [
+              "Theory",
+              "Must know",
+              "Short"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Explain the scope of total income of an ROR, an RNOR and a non-resident.",
+            "a": "<table><tr><th>Income</th><th>ROR</th><th>RNOR</th><th>NR</th></tr><tr><td>Received or deemed received in India</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>Accrues or arises in India</td><td>✓</td><td>✓</td><td>✓</td></tr><tr><td>Accrues and received outside India — business controlled from India</td><td>✓</td><td>✓</td><td>✗</td></tr><tr><td>Accrues and received outside India — anything else</td><td>✓</td><td>✗</td><td>✗</td></tr><tr><td>Past untaxed foreign income brought into India</td><td>✗</td><td>✗</td><td>✗</td></tr></table><p><b>Rule of thumb:</b> Indian source or received in India → everyone. Foreign and kept abroad → only ROR, plus RNOR when it is a business/profession controlled from India.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch02-l2-0\">Status → income</a> · <a data-goto=\"it-ch02-l2-1\">Full table</a> · <a data-goto=\"it-ch02-l2-2\">Received vs remitted</a></p>",
+            "src": "Behind every Q1 sum",
+            "tags": [
+              "Theory",
+              "Must know"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "List six (or seven) incomes that are exempt / do not form part of total income, with examples.",
+            "a": "<p><b>Meaning.</b> Some incomes do not form part of total income at all — they are exempt. The examples below are the exemptions your notes cover so far:</p><ol><li><b>Agricultural income from India</b> — e.g. sale of wheat grown on land in Punjab.</li><li><b>Gifts from relatives, and gifts on marriage</b> — e.g. ₹2,00,000 from a brother; gifts from non-relatives up to ₹50,000 in a year.</li><li><b>Gratuity</b> on retirement within limits (max ₹20 lakh; fully exempt for a Government employee).</li><li><b>Commuted pension</b> — 1/3 (with gratuity) or 1/2 (without) of the full value; fully exempt for Government employees.</li><li><b>Leave encashment on retirement</b> within limits (max ₹25 lakh; fully exempt for Government employees).</li><li><b>Recognised provident fund</b> — employer's share up to ₹7.5 lakh, interest up to 9.5%, and the balance withdrawn after 5 years' service.</li><li><b>Children education / hostel allowance</b> — ₹3,000 / ₹9,000 p.m. per child for 2 children (old regime).</li><li><b>Allowances of MPs/MLAs, judges, and Government employees posted abroad</b> — fully exempt.</li></ol><p><b>Conclusion.</b> Exempt income is left out of gross total income but must still be known so that it is not taxed by mistake.</p><p class=\"flag\"><b>⚑ Check:</b> your syllabus has a chapter “Incomes which do not form part of total income” (Ch 3). If your teacher covered it, its list and section numbers are what to write — send those notes and this answer will follow them.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch02-l2-1\">Ch 2 · exempt rows</a> · <a data-goto=\"it-ch04-l11-3\">Gratuity</a> · <a data-goto=\"it-ch04-l12-2\">Pension</a> · <a data-goto=\"it-ch04-l13-1\">Leave</a> · <a data-goto=\"it-ch04-l5-2\">RPF</a></p>",
+            "src": "DU 2024 Q2 OR(b) · DU 2025 (Sem III) Q1 OR(b)",
+            "tags": [
+              "PYQ",
+              "Theory",
+              "Likely",
+              "6 marks"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Q2 — Salary past-paper questions",
+        "cards": [
+          {
+            "type": "question",
+            "q": "Mr Rajiv's TY 2026-27 details: basic ₹30,000 p.m.; tiffin allowance ₹12,000 a year (spent ₹10,000); commission ₹1,000 p.m.; medical reimbursement ₹35,000; transport allowance ₹2,200 p.m.; a flat in Mumbai rented by the employer (rent ₹15,000 p.m.; ₹4,000 p.m. recovered from him); interest-free loan ₹4,00,000 on 1-7-2026 for household appliances (SBI rate 14%), repaid ₹20,000 p.m. from 1-10-2026; employer and employee each contribute 12% of basic to an RPF; RPF interest @12.5% ₹55,000. On 10-1-2027 the employer sold him a computer (cost ₹60,000) and a fridge (cost ₹20,000), both bought on 10-6-2024, for ₹10,000 each. Compute his net income (old regime).",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><div class=\"pwc\"><div class=\"tw\"><table><tr><td>Computation of income of Mr Rajiv — TY 2026-27 (old regime)</td><td class=\"n\">₹</td></tr><tr><td>Basic salary 30,000 × 12</td><td class=\"n\">3,60,000</td></tr><tr><td>Tiffin allowance — fully taxable</td><td class=\"n\">12,000</td></tr><tr><td>Commission 1,000 × 12</td><td class=\"n\">12,000</td></tr><tr><td>Medical reimbursement (not a Govt./employer hospital)</td><td class=\"n\">35,000</td></tr><tr><td>Transport allowance 2,200 × 12 — taxable (not a disabled employee)</td><td class=\"n\">26,400</td></tr><tr><td>Rent-free flat (WN 1)</td><td class=\"n\">Nil</td></tr><tr><td>Interest-free loan (WN 2)</td><td class=\"n\">37,100</td></tr><tr><td>Employer's RPF share 12% = 43,200 — within ₹7,50,000</td><td class=\"n\">Exempt</td></tr><tr><td>RPF interest above 9.5% (WN 3)</td><td class=\"n\">13,200</td></tr><tr><td>Computer sold (WN 4)</td><td class=\"n\">5,000</td></tr><tr><td>Fridge sold (WN 4)</td><td class=\"n\">6,000</td></tr><tr class=\"k\"><td>Gross salary</td><td class=\"n\">5,06,700</td></tr><tr><td>Less: standard deduction u/s 19</td><td class=\"n\">(50,000)</td></tr><tr class=\"k\"><td>Income from salary = gross total income</td><td class=\"n\">4,56,700</td></tr><tr><td>Less: deduction u/s 123 — own RPF contribution</td><td class=\"n\">(43,200)</td></tr><tr class=\"k\"><td>Net (total) income</td><td class=\"n\">4,13,500</td></tr></table></div></div><p><b>WN 1 — RFA</b> (flat rented by the employer): salary for RFA = basic 3,60,000 + commission 12,000 + tiffin 12,000 + transport 26,400 = 4,10,400; 10% = 41,040; rent paid 1,80,000 → lower = 41,040; less rent recovered 48,000 → negative → <b>nil</b>.</p><p><b>WN 2 — loan</b> ₹4,00,000 from 1 July; ₹20,000 a month repaid from 1 October. Month-end balances: Jul–Sep 4,00,000 each; Oct 3,80,000 … Mar 2,80,000; total 31,80,000 × 14% × 1/12 = <b>37,100</b> (household appliances — not exempt).</p><p><b>WN 3 — RPF interest</b> 55,000 × (12.5 − 9.5)/12.5 = <b>13,200</b>.</p><p><b>WN 4 — assets</b> bought 10-6-2024, sold 10-1-2027 → 2 completed years. Computer (50% WDV): 60,000 → 30,000 → 15,000 − price 10,000 = <b>5,000</b>. Fridge (10% SLM): 20,000 − 4,000 = 16,000 − 10,000 = <b>6,000</b>.</p><p><b>Tax:</b> total income 4,13,500 → tax 8,175 → rebate u/s 156 (income ≤ ₹5 lakh) 8,175 → <b>tax nil</b>.</p><div class=\"pwx pwx-plain\"><b>In plain words</b>Two lessons: (1) RFA can come out nil when the rent recovered is more than the perquisite value; still show it with a working note. (2) The employee's own RPF contribution is not taken out of salary — it is a deduction u/s 123 after gross total income.</div><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch04-l6-2\">RFA</a> · <a data-goto=\"it-ch04-l9-1\">Loan</a> · <a data-goto=\"it-ch04-l4-4\">RPF</a> · <a data-goto=\"it-ch04-l8-2\">Asset transfer</a></p>",
+            "src": "DU 2024 Q2(a) · re-dated",
+            "tags": [
+              "PYQ",
+              "Numerical",
+              "Must know",
+              "12 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Mr Mohan retired on 31-12-2026 after 28 years 11 months. Leave salary ₹5,58,400 (210 days of unused leave; 25 days allowed a year). Gratuity (covered by the Gratuity Act) ₹7,93,154. Uncommuted pension ₹14,000 p.m. from 1-1-2027; ₹4,50,000 received for commuting 2/3 of his pension. Up to retirement: basic ₹38,000 p.m.; DA ₹6,000 p.m. (not part of retirement benefits); commission 4% on sales of ₹4,00,000; travelling allowance ₹1,000 p.m. (fully spent on duty); 1800 cc car with driver owned and run by the employer (also used privately); a wristwatch worth ₹7,000 as a gift. Compute total income and tax (old regime).",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><div class=\"pwc\"><div class=\"tw\"><table><tr><td>Computation of total income of Mr Mohan — TY 2026-27 (old regime)</td><td class=\"n\"></td><td class=\"n\">₹</td></tr><tr><td>Basic salary 38,000 × 9 (Apr–Dec)</td><td class=\"n\"></td><td class=\"n\">3,42,000</td></tr><tr><td>DA 6,000 × 9</td><td class=\"n\"></td><td class=\"n\">54,000</td></tr><tr><td>Commission 4% of 4,00,000</td><td class=\"n\"></td><td class=\"n\">16,000</td></tr><tr><td>Travelling allowance — spent fully on duty</td><td class=\"n\"></td><td class=\"n\">Exempt</td></tr><tr><td>Car &gt;1600 cc with driver, costs by employer (7,000 + 3,000) × 9</td><td class=\"n\"></td><td class=\"n\">90,000</td></tr><tr><td>Gift — wristwatch ₹7,000 (≤ ₹15,000)</td><td class=\"n\"></td><td class=\"n\">Exempt</td></tr><tr><td>Leave encashment 5,58,400 − exempt 2,66,000 (WN 1)</td><td class=\"n\"></td><td class=\"n\">2,92,400</td></tr><tr><td>Gratuity 7,93,154 − exempt 7,36,154 (WN 2)</td><td class=\"n\"></td><td class=\"n\">57,000</td></tr><tr><td>Uncommuted pension 14,000 × 3 (Jan–Mar)</td><td class=\"n\"></td><td class=\"n\">42,000</td></tr><tr><td>Commuted pension 4,50,000 − exempt 2,25,000 (WN 3)</td><td class=\"n\"></td><td class=\"n\">2,25,000</td></tr><tr class=\"k\"><td>Gross salary</td><td class=\"n\"></td><td class=\"n\">11,18,400</td></tr><tr><td>Less: standard deduction u/s 19</td><td class=\"n\"></td><td class=\"n\">(50,000)</td></tr><tr class=\"k\"><td>Total income</td><td class=\"n\"></td><td class=\"n\">10,68,400</td></tr><tr><td>Tax (below 60)</td><td class=\"n\"></td><td class=\"n\"></td></tr><tr><td style=\"padding-left:1.0em!important\">Up to 2,50,000</td><td class=\"n\">0%</td><td class=\"n\">0</td></tr><tr><td style=\"padding-left:1.0em!important\">2,50,001 – 5,00,000</td><td class=\"n\">5%</td><td class=\"n\">12,500</td></tr><tr><td style=\"padding-left:1.0em!important\">5,00,001 – 10,00,000</td><td class=\"n\">20%</td><td class=\"n\">1,00,000</td></tr><tr><td style=\"padding-left:1.0em!important\">10,00,001 – 10,68,400</td><td class=\"n\">30%</td><td class=\"n\">20,520</td></tr><tr><td>Tax</td><td class=\"n\"></td><td class=\"n\">1,33,020</td></tr><tr><td>Add: cess 4%</td><td class=\"n\"></td><td class=\"n\">5,320</td></tr><tr class=\"k\"><td>Tax liability</td><td class=\"n\"></td><td class=\"n\">1,38,340</td></tr></table></div></div><p><b>WN 1 — leave</b> (non-Govt., on retirement): average salary = basic ₹38,000 (DA is not part of retirement benefits; commission isn't given month-wise, so it is left out — say so). Lowest of: actual 5,58,400 · 10 × 38,000 = 3,80,000 · 210/30 × 38,000 = 2,66,000 · ₹25,00,000 → <b>2,66,000</b>.</p><p><b>WN 2 — gratuity</b> (covered by the Gratuity Act): last drawn salary = basic + full DA = 44,000; service 28 years 11 months → 29 years (over 6 months counts). 15/26 × 44,000 × 29 = <b>7,36,154</b>; lowest of that, actual and ₹20 lakh.</p><p><b>WN 3 — commuted pension</b>: ₹4,50,000 is 2/3 → full value = 4,50,000 × 3/2 = 6,75,000; he also got gratuity → exempt 1/3 = 2,25,000.</p><p><b>Assumption:</b> age not given → taken as below 60. If he is 60 (likely at retirement), the first ₹3,00,000 is nil: say which you used.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch04-l13-1\">Leave</a> · <a data-goto=\"it-ch04-l11-3\">Gratuity</a> · <a data-goto=\"it-ch04-l12-2\">Pension</a> · <a data-goto=\"it-ch04-l7-1\">Car</a></p>",
+            "src": "DU 2024 Q2 OR(a) · re-dated",
+            "tags": [
+              "PYQ",
+              "Numerical",
+              "Must know",
+              "12 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Discuss the provisions for the exemption of house rent allowance, and the valuation of free refreshment and lunch provided to employees.",
+            "a": "<p><b>House rent allowance (Rule 280).</b> A cash allowance paid by the employer to an employee who lives in a rented house. Part of it is exempt; the balance is taxable salary.</p><p><b>Exempt amount = lowest of:</b></p><ol><li>HRA actually received;</li><li>Rent paid − 10% of salary;</li><li>50% of salary if the house is in a metro (Delhi, Mumbai, Kolkata, Chennai, Hyderabad, Pune, Ahmedabad, Bengaluru), 40% elsewhere.</li></ol><p><b>Salary for HRA</b> = basic + DA forming part of retirement benefits + commission at a fixed % of turnover, for the period the house was rented.</p><p><b>Points to remember</b></p><ul><li>Rent ≤ 10% of salary, or living in his own / a relative's house without rent → no exemption.</li><li>If salary, HRA, rent or city changes during the year → compute period-wise and add.</li><li><b>New regime</b> → no HRA exemption; the whole HRA is taxable.</li></ul><p><b>Example.</b> Basic ₹40,000 p.m., HRA ₹15,000 p.m., rent ₹16,000 p.m. in Delhi: salary ₹4,80,000; limits: ₹1,80,000 · ₹1,92,000 − ₹48,000 = ₹1,44,000 · 50% = ₹2,40,000 → exempt ₹1,44,000; taxable ₹36,000.</p><p><b>Free refreshment / meals (perquisite).</b></p><table><tr><th>Facility</th><th>Treatment</th></tr><tr><td>Tea, snacks, soft drinks during office hours</td><td>Fully exempt</td></tr><tr><td>Food in a remote area / offshore</td><td>Fully exempt</td></tr><tr><td>Free meal (food) at work</td><td>Exempt up to ₹200 per meal; excess taxable</td></tr><tr><td>Wine / beer</td><td>Fully taxable</td></tr></table><p>E.g. meal worth ₹300 for 200 days → (300 − 200) × 200 = ₹20,000 taxable.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch04-l2-1\">HRA</a> · <a data-goto=\"it-ch04-l2-2\">Salary for HRA</a> · <a data-goto=\"it-ch04-l2-3\">HRA notes</a> · <a data-goto=\"it-ch04-l8-3\">Free meal</a></p>",
+            "src": "DU 2024 Q2(b)",
+            "tags": [
+              "PYQ",
+              "Theory",
+              "Must know",
+              "6 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Explain the tax treatment of gratuity received by (a) a Government employee (b) an employee covered by the Payment of Gratuity Act (c) one not covered.",
+            "a": "<p><b>Gratuity</b> is a lump sum paid by the employer on retirement, resignation or death, for long service. Received during service it is fully taxable.</p><table><tr><th>Employee</th><th>Exempt</th></tr><tr><td>Government</td><td>Fully exempt</td></tr><tr><td>Covered by the Payment of Gratuity Act, 1972</td><td>Lowest of: actual · ₹20,00,000 · 15/26 × last drawn salary × years (over 6 months = a year). Salary = basic + full DA + % commission.</td></tr><tr><td>Not covered</td><td>Lowest of: actual · ₹20,00,000 · 15/30 × average salary of last 10 months × completed years (ignore the fraction). Salary = basic + DA (retirement) + % commission.</td></tr></table><p>If an exemption was taken from an earlier employer, the ₹20 lakh limit is reduced by it. If a question doesn't say whether he is covered, state your assumption.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch04-l11-3\">Gratuity</a> · <a data-goto=\"it-ch04-l11-4\">Formulas</a></p>",
+            "src": "Inside every retirement sum",
+            "tags": [
+              "Theory",
+              "Likely"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Q4 — House property past-paper questions",
+        "cards": [
+          {
+            "type": "question",
+            "q": "Ms X owns three houses, all self-occupied. MV / FR / SR / municipal tax: House I 7,00,000 / 6,50,000 / 9,00,000 / 10% of MV; House II 8,00,000 / 7,50,000 / 9,00,000 / 11%; House III 10,00,000 / 9,00,000 / 9,00,000 / 12%. Loans for construction: House I — current-year interest ₹1,60,000, pre-construction interest ₹3,40,000; House II — loan of 1998, interest ₹1,00,000; House III — interest ₹30,000, pre-construction ₹4,20,000 (Houses I and III completed in TY 2026-27). Which houses should she treat as self-occupied? Compute income from house property (old regime).",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><p>Only two houses can be self-occupied; the third is <b>deemed let out</b> (GAV = expected rent). Try each choice and keep the lowest income.</p><div class=\"pwc\"><div class=\"tw\"><table><tr><th>Particulars</th><th class=\"n\">House I</th><th class=\"n\">House II</th><th class=\"n\">House III</th></tr><tr><td>Expected rent = lower of (higher of MV, FR) and SR</td><td class=\"n\">7,00,000</td><td class=\"n\">8,00,000</td><td class=\"n\">9,00,000</td></tr><tr><td>Less: municipal tax (10% / 11% / 12% of MV)</td><td class=\"n\">(70,000)</td><td class=\"n\">(88,000)</td><td class=\"n\">(1,20,000)</td></tr><tr><td>NAV if deemed let out</td><td class=\"n\">6,30,000</td><td class=\"n\">7,12,000</td><td class=\"n\">7,80,000</td></tr><tr><td>Less: 30%</td><td class=\"n\">(1,89,000)</td><td class=\"n\">(2,13,600)</td><td class=\"n\">(2,34,000)</td></tr><tr><td>Less: interest = current + 1/5 of PCP</td><td class=\"n\">(2,28,000)</td><td class=\"n\">(1,00,000)</td><td class=\"n\">(1,14,000)</td></tr><tr><td>Income if deemed let out</td><td class=\"n\">2,13,000</td><td class=\"n\">3,98,400</td><td class=\"n\">4,32,000</td></tr><tr><td>Loss if self-occupied (cap)</td><td class=\"n\">(2,00,000)</td><td class=\"n\">(30,000)</td><td class=\"n\">(1,14,000)</td></tr></table></div></div><div class=\"pwc\"><div class=\"tw\"><table><tr><th>Deemed let out</th><th class=\"x\">Income from that house</th><th class=\"x\">Self-occupied loss (two houses, max 2,00,000 together)</th><th class=\"x\">Income from house property</th></tr><tr><td>House I</td><td class=\"n\">2,13,000</td><td class=\"n\">(1,44,000)</td><td class=\"n\">69,000</td></tr><tr><td>House II</td><td class=\"n\">3,98,400</td><td class=\"n\">(2,00,000)</td><td class=\"n\">1,98,400</td></tr><tr><td>House III</td><td class=\"n\">4,32,000</td><td class=\"n\">(2,00,000)</td><td class=\"n\">2,32,000</td></tr></table></div></div><p><b>Answer:</b> treat Houses II and III as self-occupied and House I as deemed let out → income from house property <b>₹69,000</b> (the lowest).</p><p><b>Why the caps:</b> House II's loan is from 1998 → self-occupied interest max ₹30,000. House I's interest (1,60,000 + 3,40,000/5 = 2,28,000) is capped at ₹2,00,000 if self-occupied, and the two self-occupied houses together can't take more than ₹2,00,000.</p><div class=\"pwx pwx-plain\"><b>In plain words</b>The house to “let out” on paper is the one where letting out costs least: a low expected rent plus a big interest bill (which is allowed in full only when let out).</div><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch03-l2-0\">Six situations</a> · <a data-goto=\"it-ch03-l3-1\">Limits</a> · <a data-goto=\"it-ch03-l4-0\">Pre-construction</a></p>",
+            "src": "Modelled on DU 2024 Q4(a)",
+            "tags": [
+              "PYQ",
+              "Numerical",
+              "Must know",
+              "12 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Mr X's house is let out at ₹6,000 p.m. MV ₹55,000; FR ₹60,000; SR ₹6,000 p.m.; municipal tax ₹15,000 (₹5,000 of it paid by the tenant); water/sewage tax ₹6,000 (disputed in court); fire insurance ₹800; interest ₹10,000 paid outside India without TDS; legal charges ₹4,000; stamp duty on the lease ₹2,000. ₹8,000 of rent unrealised in earlier years is recovered this year. Compute income from house property.",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><div class=\"pwc\"><div class=\"tw\"><table><tr><td>Computation of income from house property — TY 2026-27</td><td class=\"n\">₹</td></tr><tr><td>Expected rent: higher of MV 55,000 and FR 60,000 = 60,000; lower of that and SR 72,000</td><td class=\"n\">60,000</td></tr><tr><td>Actual rent 6,000 × 12</td><td class=\"n\">72,000</td></tr><tr class=\"k\"><td>Gross annual value (higher)</td><td class=\"n\">72,000</td></tr><tr><td>Less: municipal tax paid by owner (15,000 − 5,000 paid by tenant)</td><td class=\"n\">(10,000)</td></tr><tr><td>Water/sewage tax — disputed, not paid</td><td class=\"n\">Not allowed</td></tr><tr class=\"k\"><td>Net annual value</td><td class=\"n\">62,000</td></tr><tr><td>Less: 30% u/s 22(1)(a)</td><td class=\"n\">(18,600)</td></tr><tr><td>Interest paid outside India without TDS</td><td class=\"n\">Not allowed</td></tr><tr><td>Fire insurance, legal charges, stamp duty on lease</td><td class=\"x\">Not allowed (covered by 30%)</td></tr><tr><td style=\"padding-left:1.0em!important\">43,400</td><td class=\"n\"></td></tr><tr><td>Add: unrealised rent recovered 8,000 − 30% (Sec 23)</td><td class=\"n\">5,600</td></tr><tr class=\"k\"><td>Income from house property</td><td class=\"n\">49,000</td></tr></table></div></div><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch03-l1-1\">Municipal tax</a> · <a data-goto=\"it-ch03-l3-1\">Interest notes</a> · <a data-goto=\"it-ch03-l5-0\">Sec 23</a></p>",
+            "src": "DU 2025 (Sem III) Q3(a) · re-dated",
+            "tags": [
+              "PYQ",
+              "Numerical",
+              "Must know",
+              "10 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Explain the deduction for interest on borrowed capital for self-occupied and let-out properties, and the pre-construction interest, under the old and new tax regimes.",
+            "a": "<p><b>Sec 22(1)(b) — interest on borrowed capital</b> used to buy, construct, repair or reconstruct the house is deductible on accrual basis, whether paid or not.</p><table><tr><th>Property</th><th>Old regime</th><th>New regime (Sec 202)</th></tr><tr><td>Self-occupied — loan for purchase/construction taken on or after 1-4-1999</td><td>Up to ₹2,00,000</td><td>Not allowed</td></tr><tr><td>Self-occupied — loan for repair, or any loan before 1-4-1999</td><td>Up to ₹30,000</td><td>Not allowed</td></tr><tr><td>Let out / deemed let out</td><td>Full interest, no limit</td><td>Full interest, no limit</td></tr></table><p><b>Pre-construction interest.</b> Interest from the date of borrowing to the 31st March just before the tax year in which construction is completed is added up and deducted in <b>five equal instalments</b> from the year of completion. For a self-occupied house, current-year interest + 1/5 together are capped at ₹2,00,000.</p><p><b>Not allowed:</b> interest on unpaid interest; brokerage/commission for the loan; interest payable outside India without TDS. A new loan taken to repay the old one → its interest is allowed.</p><p><b>Example.</b> Loan ₹6,00,000 @10% on 1-4-2024, construction completed 15-6-2026: PCP = 1-4-2024 to 31-3-2026 = 24 months → ₹1,20,000 → 1/5 = ₹24,000 a year for TY 2026-27 to 2030-31, plus current-year interest ₹60,000 → ₹84,000 for TY 2026-27.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch03-l3-1\">Limits</a> · <a data-goto=\"it-ch03-l4-0\">Pre-construction</a> · <a data-goto=\"it-ch03-l4-1\">Interest formulas</a></p>",
+            "src": "DU 2024 Q4 OR(b) · DU 2025 (Sem III) short note",
+            "tags": [
+              "PYQ",
+              "Theory",
+              "Must know",
+              "6 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "What is the annual value of a house property? How is it determined, and what deductions are allowed from it?",
+            "a": "<p><b>Annual value (Sec 21)</b> is the amount the property can reasonably be expected to fetch in a year, and is the starting point of income from house property.</p><p><b>Determination</b></p><ol><li>Higher of <b>municipal value</b> and <b>fair rent</b>;</li><li>Lower of that and <b>standard rent</b> (Rent Control Act) = <b>expected rent</b>;</li><li>Higher of expected rent and <b>actual rent</b> = <b>gross annual value</b> (vacancy: if actual rent is lower only because of vacancy, actual rent is taken);</li><li>Less <b>municipal taxes</b> paid by the owner during the year = <b>net annual value</b>.</li></ol><p>Unrealised rent meeting Rule 21 is left out of actual rent. A self-occupied house has annual value nil.</p><p><b>Deductions (Sec 22)</b>: (a) <b>30% of NAV</b> — standard, covers repairs, insurance and everything else; (b) <b>interest on borrowed capital</b> (limits above). Nothing else is allowed.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch03-l0-4\">Annual value</a> · <a data-goto=\"it-ch03-l1-1\">Municipal tax</a> · <a data-goto=\"it-ch03-l3-0\">Sec 22</a></p>",
+            "src": "DU 2025 (Sem III) Q3(b) + short note",
+            "tags": [
+              "PYQ",
+              "Theory",
+              "Must know",
+              "5 marks"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Write a short note on unrealised rent.",
+            "a": "<p><b>Unrealised rent</b> = rent payable but not paid, proved lost and irrecoverable. Under Rule 21 it is excluded from actual rent only if: (a) the tenancy is bona fide; (b) the defaulting tenant has vacated or steps are taken to make him vacate; (c) he is not in any other property of the assessee; (d) legal proceedings are taken, or the AO is satisfied they would be useless.</p><p><b>Recovered later (Sec 23):</b> taxed in the year of recovery — even if he no longer owns the house — less a standard deduction of 30%. Arrears of rent received later are treated the same way.</p><p class=\"pwx pwx-see\"><b>In your notes</b><a data-goto=\"it-ch03-l5-1\">Rule 21</a> · <a data-goto=\"it-ch03-l5-0\">Sec 23</a></p>",
+            "src": "DU 2025 (Sem III) short note",
+            "tags": [
+              "PYQ",
+              "Theory",
+              "Likely",
+              "5 marks"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

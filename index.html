@@ -829,6 +829,42 @@ body.hlmode #hlBar{display:flex; animation:riseIn .3s cubic-bezier(.22,1,.36,1)}
   #printRoot .mapPrint .mtg{display:none}
 }
 
+/* ── 1.13 exam prep: Claude's additions inside the notes ──
+   .pwx = a block added to the teacher's notes (plain words, link to where a point is taught,
+   exam mark). The teacher's text is never changed; Settings ▸ Claude's additions hides these. */
+.pwx{margin:10px 0; padding:9px 13px; border-radius:10px; font-size:13.5px; line-height:1.6; border:1px solid var(--line); background:var(--panel2); color:var(--text)}
+.pwx>b:first-child{font-size:10.5px; letter-spacing:.07em; text-transform:uppercase; margin-right:7px; font-weight:600}
+.pwx p{margin:4px 0}
+.pwx ul,.pwx ol{margin:4px 0 4px 18px; padding:0}
+.pwx-plain{border-color:var(--teal-line); background:var(--teal-bg)}
+.pwx-plain>b:first-child{color:var(--teal)}
+.pwx-see{border-style:dashed; background:transparent}
+.pwx-see>b:first-child{color:var(--dim)}
+.pwx-grade{display:flex; gap:8px; align-items:baseline; flex-wrap:wrap; padding:7px 12px}
+.pwx-grade>b:first-child{border-radius:99px; padding:1px 9px; letter-spacing:.05em}
+.pwx-grade.gA{border-color:var(--red); background:var(--red-bg)}
+.pwx-grade.gA>b:first-child{background:var(--red); color:#fff}
+.pwx-grade.gB{border-color:var(--gold-line); background:var(--gold-bg)}
+.pwx-grade.gB>b:first-child{background:var(--gold); color:#fff}
+.pwx-grade.gC>b:first-child{background:var(--line2); color:var(--text)}
+.pwx-ans{border-color:var(--gold-line)}
+.pwx-ans>b:first-child{color:var(--gold)}
+a[data-goto]{color:var(--teal); text-decoration:underline; text-decoration-thickness:1px; text-underline-offset:2px; cursor:pointer}
+a[data-goto]:hover{text-decoration-thickness:2px}
+body.noPwx .pwx{display:none}
+.pwchk{display:flex; gap:10px; align-items:flex-start; padding:5px 0; cursor:pointer}
+.pwchk input{width:19px; height:19px; margin:2px 0 0; accent-color:var(--teal); flex-shrink:0; cursor:pointer}
+.pwchk input:checked+span{text-decoration:line-through; color:var(--faint)}
+/* exam marks on the subject map */
+.pwmap .b .mgr{display:block; width:max-content; margin:0 auto 3px; font:600 9.5px/1.5 var(--sans,inherit); letter-spacing:.06em; text-transform:uppercase; border-radius:99px; padding:0 7px}
+.pwmap .b.gA{box-shadow:0 0 0 2px var(--red)}
+.pwmap .b.gA .mgr{background:var(--red); color:#fff}
+.pwmap .b.gB .mgr{background:var(--gold); color:#fff}
+.pwmap .b.gC .mgr{background:var(--line2); color:var(--text)}
+body.noPwx .pwmap .mgr{display:none}
+body.noPwx .pwmap .b.gA{box-shadow:none}
+@media print{ .pwx{break-inside:avoid} .pwmap .b.gA{box-shadow:0 0 0 2px #b34a3a} }
+
 /* ── Print output ───────────────────────────────── */
 #printRoot{display:none}
 @media print{
@@ -1003,7 +1039,7 @@ body.hlmode #hlBar{display:flex; animation:riseIn .3s cubic-bezier(.22,1,.36,1)}
 <div id="mapWrap" role="dialog" aria-label="Subject map">
   <div id="mapBar">
     <button class="mbBtn" id="mapBack" title="Back to your notes (Esc)">← Back</button>
-    <div class="mbT"><span id="mapTitleT">Map</span><small>Tap a box for its notes · dashed boxes are still to come</small></div>
+    <div class="mbT"><span id="mapTitleT">Map</span><small>Tap a box for its notes · 🎯 = must know for the exam · dashed = still to come</small></div>
     <span class="mbSeg" id="mapLevel" role="group" aria-label="How much to show"><button data-lv="1">Outline</button><button data-lv="2">Chapters</button><button data-lv="99">Everything</button></span>
     <button class="mbBtn" id="mapTest" title="Hide the details and test yourself — tap a box to check">Test me</button>
     <span class="mbSeg"><button id="mapOut" aria-label="Zoom out">−</button><button id="mapZoomLbl" title="Actual size">100%</button><button id="mapIn" aria-label="Zoom in">+</button></span>
@@ -1476,7 +1512,7 @@ function applyImportPayload(d,forced){
     if(ix>-1) state.content[ix]=en; else state.content.push(en);
     done.push(res);
   });
-  Object.assign(state.done,d.done||{}); Object.assign(state.stars,d.stars||{}); Object.assign(state.quiz,d.quiz||{}); Object.assign(state.exams,d.exams||{}); Object.assign(state.hl,d.hl||{});
+  Object.assign(state.done,d.done||{}); Object.assign(state.stars,d.stars||{}); Object.assign(state.quiz,d.quiz||{}); Object.assign(state.exams,d.exams||{}); Object.assign(state.hl,d.hl||{}); Object.assign(state.chk=state.chk||{}, d.chk||{});
   Object.assign(state.removedUnits=state.removedUnits||{}, d.removedUnits||{});
   Object.assign(state.addedUnits=state.addedUnits||{}, d.addedUnits||{});
   (d.content||[]).forEach(en=>{ if(!entryChapId(en))return; let res=null; try{ res=mergeChapterEntry(en); }catch(err){}
@@ -1557,7 +1593,7 @@ function reorderChapter(chapterId, refChapterId, placeBefore){
   return true;
 }
 
-function save(){ try{ localStorage.setItem('sem5v2', JSON.stringify({done:state.done,stars:state.stars,quiz:state.quiz,exams:state.exams,hl:state.hl,view:state.view,theme:state.theme,subs:state.subs||[],content:state.content||[],sideHid:!!state.sideHid,hlmode:!!state.hlmode,hlColor:state.hlColor||'y',subjectNames:state.subjectNames||{},removedSubjectIds:state.removedSubjectIds||[],removedUnits:state.removedUnits||{},addedUnits:state.addedUnits||{},aiAnswers:state.aiAnswers||{},cols:state.cols||'auto',syncOff:!!state.syncOff,contentHashes:state.contentHashes||{},syncSkip:state.syncSkip||[],maps:state.maps||{},mapPrefs:state.mapPrefs||null})); return true; }catch(e){ return false; } }
+function save(){ try{ localStorage.setItem('sem5v2', JSON.stringify({done:state.done,stars:state.stars,quiz:state.quiz,exams:state.exams,hl:state.hl,view:state.view,theme:state.theme,subs:state.subs||[],content:state.content||[],sideHid:!!state.sideHid,hlmode:!!state.hlmode,hlColor:state.hlColor||'y',subjectNames:state.subjectNames||{},removedSubjectIds:state.removedSubjectIds||[],removedUnits:state.removedUnits||{},addedUnits:state.addedUnits||{},aiAnswers:state.aiAnswers||{},cols:state.cols||'auto',syncOff:!!state.syncOff,contentHashes:state.contentHashes||{},syncSkip:state.syncSkip||[],maps:state.maps||{},mapPrefs:state.mapPrefs||null,chk:state.chk||{},pwxOff:!!state.pwxOff})); return true; }catch(e){ return false; } }
 function toast(msg,ms){
   let el=document.getElementById('toastBox');
   if(!el){ el=document.createElement('div'); el.id='toastBox'; document.body.appendChild(el); }
@@ -1577,7 +1613,7 @@ function indexSubject(sub){
   sortUnits(sub);
   let cn=0;
   sub.units.forEach((u,ui)=>u.chapters.forEach((ch,ci)=>{
-    ch.sub=sub; ch.unit=u; ch.no=++cn;
+    ch.sub=sub; ch.unit=u; ch.no=/-ch00$/.test(ch.id)?0:++cn;   // ch00 = exam prep: unnumbered, so Ch 1… keep their numbers
     ch.lectures.forEach((lec,li)=>{
       /* numbered within the chapter (Lec 1, 2, …), like the lecture PDFs —
          a running count across the subject made Salaries start at "Lec 20".
@@ -1741,7 +1777,7 @@ function renderSidebar(){
       const d=chDone(ch), t=ch.lectures.length, pct=chStepsPct(ch);
       h+=`<button class="chRow chChap${ch===cur.ch?' on':''}" data-cid="${ch.id}">
         <span class="chGrip" title="Drag onto another chapter to reorder, or onto a unit/subject to move it there" aria-label="Move chapter">⠿</span>
-        <span class="t"><span><span style="color:var(--faint)">Ch ${ch.no} · </span>${esc(ch.name)}</span><span class="n">${d}/${t}</span></span>
+        <span class="t"><span>${ch.no?`<span style="color:var(--faint)">Ch ${ch.no} · </span>`:''}${esc(ch.name)}</span><span class="n">${d}/${t}</span></span>
         <span class="chBar"><i class="${pct===100?'full':''}" style="width:${pct}%"></i></span></button>`;
     });
     if(!u.chapters.length) h+=`<div style="padding:6px 10px;font-size:12px;color:var(--faint)">No chapters yet</div>`;
@@ -2147,6 +2183,7 @@ function pwChartHTML(ul){
 }
 function upgradeBlocks(root){
   if(!root) return;
+  applyChecks(root);
   root.querySelectorAll('div.work').forEach(w=>{
     const tmp=document.createElement('div');
     tmp.innerHTML=w.innerHTML.replace(/<br\s*\/?>/gi,'\n');
@@ -2246,7 +2283,9 @@ function settingsHTML(){
           <button data-th="dark" class="${state.theme==='dark'?'on':''}">Dark</button>
         </span></div>
       <div class="setLine"><span>Layout<em>Columns of cards on wide screens. Auto adds columns as the window gets wider.</em></span>
-        <span class="setSeg">${['auto','1','2','3'].map(c=>`<button data-cols="${c}" class="${(state.cols||'auto')===c?'on':''}">${c==='auto'?'Auto':c}</button>`).join('')}</span></div></div>
+        <span class="setSeg">${['auto','1','2','3'].map(c=>`<button data-cols="${c}" class="${(state.cols||'auto')===c?'on':''}">${c==='auto'?'Auto':c}</button>`).join('')}</span></div>
+      <div class="setLine"><span>Claude’s additions<em>“In plain words” boxes, links to where a point is taught, and exam marks (must know / likely / low chance) added to the notes. The teacher’s text is never changed.</em></span>
+        <span class="setSeg"><button data-pwx="on" class="${state.pwxOff?'':'on'}">Show</button><button data-pwx="off" class="${state.pwxOff?'on':''}">Hide</button></span></div></div>
 
     <div class="setBlk"><div class="setupLbl">Offline</div>
       <div class="setLine"><span>Works without a connection<em id="offReadyNote">Checking…</em></span>
@@ -2323,6 +2362,7 @@ function renderMain(){
     const unskip=$('#syncUnskip');
     if(unskip) unskip.onclick=()=>{ state.syncSkip=[]; save(); renderMain(); syncContent({manual:true}); };
     $$('#main [data-cols]').forEach(b=>b.onclick=()=>setCols(b.dataset.cols));
+    $$('#main [data-pwx]').forEach(b=>b.onclick=()=>{ state.pwxOff=b.dataset.pwx==='off'; save(); applyPwx(); renderMain(); });
     $$('#main [data-rmch]').forEach(b=>b.onclick=()=>{
       if(b.dataset.armed!=='1'){ b.dataset.armed='1'; b.textContent='Sure?'; setTimeout(()=>{b.dataset.armed='0';b.textContent='Remove';},2600); return; }
       state.content=(state.content||[]).filter(en=>entryChapId(en)!==b.dataset.rmch);
@@ -2356,7 +2396,7 @@ function renderMain(){
     });
     reportOfflineReady();
     $('#expBtn').onclick=()=>{
-      const blob=new Blob([JSON.stringify({done:state.done,stars:state.stars,quiz:state.quiz,exams:state.exams,hl:state.hl,subs:state.subs||[],subjectNames:state.subjectNames||{},removedUnits:state.removedUnits||{},addedUnits:state.addedUnits||{},maps:state.maps||{},content:state.content||[]},null,1)],{type:'application/json'});
+      const blob=new Blob([JSON.stringify({done:state.done,stars:state.stars,quiz:state.quiz,exams:state.exams,hl:state.hl,subs:state.subs||[],subjectNames:state.subjectNames||{},removedUnits:state.removedUnits||{},addedUnits:state.addedUnits||{},maps:state.maps||{},chk:state.chk||{},content:state.content||[]},null,1)],{type:'application/json'});
       const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='sem5-backup.json'; a.click();
     };
     $('#impBtn').onclick=()=>jsonToggle(true);
@@ -2483,7 +2523,7 @@ function renderMain(){
   if(cur.tab==='charts'&&!charts.length) cur.tab='notes';
   const fmCount=fms.reduce((a,c)=>a+c.items.length,0);
   const d=chDone(ch), t=ch.lectures.length, pct=chStepsPct(ch);
-  let h=`<div class="crumb"><b>${esc(ch.sub.code)}</b> · ${esc(ch.unit.name)} · Ch ${ch.no}</div>
+  let h=`<div class="crumb"><b>${esc(ch.sub.code)}</b> · ${esc(ch.unit.name)}${ch.no?' · Ch '+ch.no:''}</div>
     <h1 class="chTitle">${esc(ch.name)}</h1>
     <div id="chMeta"><div id="chProg"><i style="width:${pct}%"></i></div><div id="chProgTxt">${chSteps(ch)}/${t*3} steps · ${d}/${t} lectures complete${(()=>{const s=quizStats(chQuizKeys(ch));return s.g?` · quiz ${s.r}✓ ${s.p}~ ${s.w}✗ of ${s.n}`:'';})()}</div></div>
     <div id="tabs">
@@ -2770,6 +2810,29 @@ function applyCols(){
   if(typeof fitChartsSoon==='function') fitChartsSoon();
 }
 applyCols();
+/* ── 1.13: links between notes, tick boxes inside notes, Claude's additions on/off ── */
+function applyPwx(){ document.body.classList.toggle('noPwx', !!state.pwxOff); }
+applyPwx();
+function applyChecks(root){
+  (root||document).querySelectorAll('input[data-chk]').forEach(i=>{ i.checked=!!(state.chk&&state.chk[i.dataset.chk]); });
+}
+document.addEventListener('change',e=>{
+  const i=e.target;
+  if(!i||!i.matches||!i.matches('input[data-chk]')) return;
+  state.chk=state.chk||{};
+  if(i.checked) state.chk[i.dataset.chk]=1; else delete state.chk[i.dataset.chk];
+  save();
+  document.querySelectorAll(`input[data-chk="${CSS.escape(i.dataset.chk)}"]`).forEach(o=>{ if(o!==i) o.checked=i.checked; });
+});
+document.addEventListener('click',e=>{
+  const a=e.target&&e.target.closest&&e.target.closest('a[data-goto]');
+  if(!a) return;
+  e.preventDefault(); e.stopPropagation();
+  const cd=CARDS[a.dataset.goto];
+  if(!cd){ toast('That part of the notes isn’t on this device yet — it arrives with the next notes update.'); return; }
+  if(typeof mapCur!=='undefined'&&mapCur) closeMap();
+  jumpTo(cd);
+},true);
 function setTheme(t){
   state.theme=(t==='light'||t==='dark')?t:'auto';
   save(); applyTheme();
@@ -3122,8 +3185,10 @@ const GUIDE=[
    h:'<b>Settings</b> (the ⋯ menu, or the sidebar) has your theme, export a full backup, load a demo chapter to look around, and manage subjects. That corner stack? One sheet per chapter you add.',
    k:'Do a quick <b>Export backup</b> now and then — it\'s your notes and progress in one file.'}
 ];
-const APP_VERSION='1.12';
+const APP_VERSION='1.13';
 const WHATS_NEW=[
+  'Exam prep: a 🎯 Exam prep chapter in Income Tax — the paper pattern, what past papers ask again and again, must-know / likely / low-chance topics, answers to write, practice sums and a 2-day plan you can tick off.',
+  'Inside the notes: “In plain words” boxes under the hard lines, links that jump to where a point was taught in another chapter, and must-know marks. Settings ▸ Claude’s additions hides them.',
   'Subject map: all of Income Tax on one big chart — every chapter connected, in the order tax is worked out. Open it from the sidebar (🗺 IT map) or the subject overview. It grows as chapters are added.',
   'On the map: tap any box to read the notes behind it, Test me hides the details so you can recall them, and Print makes a poster from A4 up to chart-paper size.',
   'A Charts tab in every chapter shows all its flow charts on one page.',
@@ -3406,12 +3471,13 @@ function mapPrepare(map){
 }
 function mapApplyLevel(level){ mapCur.nodes.forEach(n=>{ n.open=n.depth<level; }); }
 function mapBox(n,lvl,print){
-  const cls='b b'+Math.min(lvl,3)+(n.later?' later':'')+(n.refEff.length?' ref':'')+(mapCur.rev.has(n.k)?' rv':'');
+  const cls='b b'+Math.min(lvl,3)+(n.later?' later':'')+(n.refEff.length?' ref':'')+(mapCur.rev.has(n.k)?' rv':'')+(n.g?' g'+n.g:'');
+  const gr=n.g?`<span class="mgr">${{A:'🎯 must know',B:'likely',C:'low chance'}[n.g]||''}</span>`:'';
   const ch=n.ch&&findChapter(n.ch);
   const chip=ch?`<button class="mch" data-ch="${esc(ch.id)}" title="Open Ch ${ch.no} · ${esc(ch.name)}">Ch ${ch.no}</button>`:'';
   const nk=(n.kids||[]).length;
   const tog=nk&&!print?`<button class="mtg" data-tg="${n.k}" aria-label="${n.open?'Close':'Open'} this branch" title="${n.open?'Close':'Open'} this branch">${n.open?'−':'+'+nk}</button>`:'';
-  return `<div class="${cls}" data-k="${n.k}">${chip}${esc(n.t)}${n.d?'<i>'+esc(n.d)+'</i>':''}${(n.notes||[]).map(x=>'<small>'+esc(x)+'</small>').join('')}${tog}</div>`;
+  return `<div class="${cls}" data-k="${n.k}">${gr}${chip}${esc(n.t)}${n.d?'<i>'+esc(n.d)+'</i>':''}${(n.notes||[]).map(x=>'<small>'+esc(x)+'</small>').join('')}${tog}</div>`;
 }
 function mapKids(n,lvl,print){
   const ks=n.kids||[]; if(!ks.length||!n.open) return '';
