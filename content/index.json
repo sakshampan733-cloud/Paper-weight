@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-11-30T09:41:19Z",
+ "updated": "2026-11-30T09:45:02Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -27,8 +27,8 @@
    "unit": "Unit 1: Introduction & Basic Concepts",
    "name": "Introduction — Basic Concepts, Tax Rates, Rebate & Surcharge",
    "file": "income-tax/chapter-01.json",
-   "hash": "a5a73d10d94bcb9e",
-   "bytes": 165017
+   "hash": "024842d96b4bf520",
+   "bytes": 173262
   },
   {
    "id": "it-ch02",
@@ -36,8 +36,8 @@
    "unit": "Unit 1: Introduction & Basic Concepts",
    "name": "Scope of Total Income & Residential Status",
    "file": "income-tax/chapter-02.json",
-   "hash": "3849cdbf81a053b2",
-   "bytes": 87579
+   "hash": "fe50a7194957129b",
+   "bytes": 91495
   },
   {
    "id": "it-ch03",
@@ -45,8 +45,8 @@
    "unit": "Unit 2: Salaries & House Property",
    "name": "Income from House Property",
    "file": "income-tax/chapter-03.json",
-   "hash": "21ea85bb5103f6cb",
-   "bytes": 107464
+   "hash": "d28990d61a4b5598",
+   "bytes": 111646
   },
   {
    "id": "it-ch04",
@@ -54,8 +54,8 @@
    "unit": "Unit 2: Salaries & House Property",
    "name": "Income under the head Salaries",
    "file": "income-tax/chapter-04.json",
-   "hash": "0f4b355872ace781",
-   "bytes": 354795
+   "hash": "72f8d7767c755d8d",
+   "bytes": 365053
   },
   {
    "id": "it-ch05",
