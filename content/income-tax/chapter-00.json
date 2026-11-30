@@ -291,6 +291,183 @@
                 "n": "Sec 23"
               }
             ]
+          },
+          {
+            "type": "formula",
+            "title": "Q3 — business (PGBP): P&L adjustments (standard rules, 1961 numbers)",
+            "items": [
+              {
+                "l": "Income tax / advance tax / wealth tax debited",
+                "f": "Add back",
+                "n": "40(a)(ii)"
+              },
+              {
+                "l": "Owner's LIC premium, personal expenses, gifts to family, son's party",
+                "f": "Add back (LIC → deduction u/s 123 instead)",
+                "n": "Personal"
+              },
+              {
+                "l": "Interest on owner's own capital / salary to the proprietor",
+                "f": "Add back",
+                "n": "A man can't pay himself"
+              },
+              {
+                "l": "Donations debited",
+                "f": "Add back (deduction u/s 133 instead)",
+                "n": ""
+              },
+              {
+                "l": "Capital item in expenses (machinery in purchases, sign board)",
+                "f": "Add back; allow depreciation on it",
+                "n": "Capital"
+              },
+              {
+                "l": "Depreciation in books vs Sec 32",
+                "f": "Add back book figure, deduct Sec 32 figure",
+                "n": ""
+              },
+              {
+                "l": "Provision for bad / doubtful debts",
+                "f": "Add back; only actual bad debts written off are allowed",
+                "n": "36(1)(vii)"
+              },
+              {
+                "l": "Bad debts recovered",
+                "f": "Taxable if allowed earlier; deduct if they were not allowed earlier",
+                "n": "41(4)"
+              },
+              {
+                "l": "Bonus, PF, taxes, duties unpaid by the return due date",
+                "f": "Add back (allowed in the year paid)",
+                "n": "43B"
+              },
+              {
+                "l": "Cash payment above ₹10,000 to one person in a day",
+                "f": "Add back 100%",
+                "n": "40A(3)"
+              },
+              {
+                "l": "Payment to a relative above a reasonable amount",
+                "f": "Add back the excess",
+                "n": "40A(2)"
+              },
+              {
+                "l": "No TDS — payment to a non-resident / to a resident",
+                "f": "Add back 100% / 30%",
+                "n": "40(a)(i) / 40(a)(ia)"
+              },
+              {
+                "l": "Opening stock overstated / closing stock understated",
+                "f": "Add back the difference (true = book × 100/110 or 100/90)",
+                "n": ""
+              },
+              {
+                "l": "Dividend, interest on securities/FD, interest on tax refund, lottery credited",
+                "f": "Deduct → Other Sources",
+                "n": ""
+              },
+              {
+                "l": "Rent of house, capital gains credited",
+                "f": "Deduct → House Property / Capital Gains",
+                "n": ""
+              },
+              {
+                "l": "Gift from a relative, income-tax refund credited",
+                "f": "Deduct — not income",
+                "n": ""
+              },
+              {
+                "l": "Samples, diaries & calendars to customers, staff Diwali party",
+                "f": "Allowed — no change",
+                "n": "37(1)"
+              },
+              {
+                "l": "Sec 44AD",
+                "f": "8% of turnover (6% digital); turnover up to ₹2 cr (₹3 cr if cash ≤ 5%)",
+                "n": "Resident individual/HUF/firm"
+              },
+              {
+                "l": "Sec 44AE",
+                "f": "Heavy vehicle ₹1,000 per ton per month · other ₹7,500 per month · max 10 vehicles",
+                "n": "Part of a month = month"
+              },
+              {
+                "l": "Depreciation — half rate",
+                "f": "Asset used less than 180 days in the year → 50% of the rate",
+                "n": "Car 15% · building 10% · furniture 10% · computer 40% · books 40%"
+              }
+            ]
+          },
+          {
+            "type": "formula",
+            "title": "Q4/Q5 — capital gains, deductions, set-off, clubbing",
+            "items": [
+              {
+                "l": "Long term (listed shares/MF) · (land, building, gold, unlisted shares)",
+                "f": "More than 12 months · more than 24 months",
+                "n": ""
+              },
+              {
+                "l": "LTCG rate",
+                "f": "12.5% · land/building before 23-7-2024: lower of 12.5% and 20% indexed",
+                "n": "Sec 197; shares above ₹1.25L, Sec 198"
+              },
+              {
+                "l": "Exemptions",
+                "f": "82 house→house · 83 agri land→agri land (2 yrs) · 85 land/building→bonds (6 months, ₹50L) · 86 any asset→house (proportionate)",
+                "n": ""
+              },
+              {
+                "l": "SDV rule (Sec 78)",
+                "f": "SDV used only if it beats the price by more than 10%",
+                "n": ""
+              },
+              {
+                "l": "Advance forfeited",
+                "f": "Before 1-4-2014 → less from cost · after → Other Sources",
+                "n": "Sec 81"
+              },
+              {
+                "l": "Sec 123 · 124(3) · 126",
+                "f": "₹1.5L · extra ₹50,000 NPS · ₹25,000/₹50,000 + parents ₹25,000/₹50,000",
+                "n": ""
+              },
+              {
+                "l": "Sec 133 limit",
+                "f": "Limited donations up to 10% of adjusted total income; cash > ₹2,000 nil",
+                "n": ""
+              },
+              {
+                "l": "Sec 153 · 154",
+                "f": "₹10,000 (senior ₹50,000) · ₹75,000 / severe ₹1,25,000",
+                "n": ""
+              },
+              {
+                "l": "HP loss vs other heads",
+                "f": "Max ₹2,00,000 (old regime only); c/f 8 years",
+                "n": ""
+              },
+              {
+                "l": "LTCL · speculation loss · lottery loss",
+                "f": "Only vs LTCG · only vs speculation (4 yrs) · never",
+                "n": ""
+              },
+              {
+                "l": "Minor child's income",
+                "f": "Parent with higher income; ₹1,500 per child exempt (old); not: skill, manual work, disability",
+                "n": ""
+              },
+              {
+                "l": "Gift taxable",
+                "f": "Money / movables > ₹50,000 in all · land: SDV gap > higher of ₹50,000 and 10%",
+                "n": "Relatives, marriage, will: exempt"
+              },
+              {
+                "l": "Agricultural income",
+                "f": "Tax(non-agri + agri) − tax(exemption limit + agri)",
+                "n": "agri > ₹5,000 and non-agri > exemption limit"
+              }
+            ]
           }
         ]
       },
