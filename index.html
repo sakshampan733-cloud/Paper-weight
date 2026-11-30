@@ -3333,7 +3333,9 @@ if('serviceWorker' in navigator && location.protocol.startsWith('http')){
    A chapter you moved keeps the subject, unit and position you gave it; one
    you removed in Settings stays removed (state.syncSkip). Nothing is saved
    when nothing changed. ── */
-const SYNC_LIST='/content/index.json';
+/* relative, so the notes are found next to the app wherever it is served — at the root on Vercel, or under
+   /Paper-weight/ on GitHub Pages (an absolute /content/ there pointed at github.io's root: 404, so no notes ever arrived) */
+const SYNC_LIST='content/index.json';
 let syncBusy=false, syncInfo=null;          // syncInfo: last check this session {at, ok, n, msg}
 function syncFetch(url,ms){
   const ctrl=new AbortController(), tm=setTimeout(()=>ctrl.abort(),ms||15000);
@@ -3366,7 +3368,7 @@ async function syncContent(opts){
     const todo=list.filter(c=>!skip.includes(c.id) && (hashes[c.id]!==c.hash || !findChapter(c.id)));
     const got=await Promise.all(todo.map(async c=>{
       try{
-        const fr=await syncFetch('/content/'+c.file+'?h='+encodeURIComponent(c.hash||''),30000);
+        const fr=await syncFetch('content/'+c.file+'?h='+encodeURIComponent(c.hash||''),30000);
         if(!fr.ok) return null;
         const buf=await fr.arrayBuffer();
         const h=await syncHash(buf);
@@ -3415,7 +3417,7 @@ async function syncContent(opts){
       const key='map:'+mm.file, sid0=mapSubjectId(mm.subject,mm.chapters);
       if(hashes[key]===mm.hash&&sid0&&state.maps&&state.maps[sid0]) continue;
       try{
-        const fr=await syncFetch('/content/'+mm.file+'?h='+encodeURIComponent(mm.hash||''),30000);
+        const fr=await syncFetch('content/'+mm.file+'?h='+encodeURIComponent(mm.hash||''),30000);
         if(!fr.ok) throw new Error('map '+fr.status);
         const buf=await fr.arrayBuffer(), h=await syncHash(buf);
         if(h&&mm.hash&&h!==mm.hash) throw new Error('map hash');

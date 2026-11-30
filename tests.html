@@ -502,7 +502,7 @@ async function stubContent(cw, chapters, subjectNames){
   files['/content/index.json']=JSON.stringify({subjectNames:subjectNames||{}, chapters:list});
   cw.__fetched=[];
   cw.fetch=(url)=>{
-    const p=String(url).split('?')[0].replace(/^https?:\/\/[^/]+/,'');
+    const p=new URL(String(url), cw.location.href).pathname;   // the app asks with relative URLs (1.14)
     cw.__fetched.push(p);
     return Promise.resolve(p in files ? new cw.Response(files[p],{status:200}) : new cw.Response('missing',{status:404}));
   };
@@ -689,7 +689,7 @@ test('1.12 — notes sync brings a subject map and files it with its chapters', 
   files['/content/index.json']=JSON.stringify({chapters:[{id:'sm1',subject:'s2',unit:'Unit 1',name:'n',file:'sm1.json',hash:await sha16(ft)}],
     maps:[{subject:mf.subject,file:'x/map.json',hash:await sha16(mt),chapters:['sm1']}]});
   let asked=[];
-  cw.fetch=(url)=>{ const p=String(url).split('?')[0].replace(/^https?:\/\/[^/]+/,''); asked.push(p);
+  cw.fetch=(url)=>{ const p=new URL(String(url), cw.location.href).pathname; asked.push(p);
     return Promise.resolve(p in files?new cw.Response(files[p],{status:200}):new cw.Response('x',{status:404})); };
   const out=await cw.syncContent({manual:true});
   const r=evJSON(cw, `cur.sub=DATA.subjects.find(s=>s.id==='s2'); renderSidebar();
@@ -772,6 +772,16 @@ test('1.14 — when localStorage is full, chapters move to IndexedDB and come ba
   assert(r2.loaded, 'notes never finished loading'); assert(r2.has, 'chapter missing after reopening');
   assertEq(r2.unit, 'Unit 9', 'unit lost'); assert(r2.len>30000, 'chapter content cut short'); assert(r2.star, 'star lost');
   ev(cw, `try{ CSTORE.db&&CSTORE.db.close(); }catch(e){} indexedDB.deleteDatabase('pw-notes'); return 1;`);   // leave nothing for the other tests
+});
+
+test('1.14 — the notes are asked for next to the app, so a copy under /Paper-weight/ (GitHub Pages) finds them too', async ()=>{
+  const cw=await loadApp();
+  await stubContent(cw, [{file:chFile('rel1', [{type:'note',title:'A',html:'<p>a</p>'}])}]);
+  const raw=[], f=cw.fetch; cw.fetch=(url,o)=>{ raw.push(String(url)); return f(url,o); };
+  await cw.syncContent({manual:true});
+  assert(raw.length>=2, 'the sync asked for nothing');
+  assert(raw.every(u=>u.startsWith('content/')), 'asked for an address tied to the site root: '+raw.join(', '));
+  assert(evJSON(cw, 'return !!findChapter("rel1");'), 'the chapter did not arrive');
 });
 
 /* ─────────────────────────── runner ─────────────────────────── */
