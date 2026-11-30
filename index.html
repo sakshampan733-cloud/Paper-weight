@@ -1285,6 +1285,42 @@ try{ localStorage.removeItem('pw-pass'); }catch(e){}
 /* persistence (works when opened locally; silently in-memory otherwise) */
 let state={done:{},stars:{},quiz:{},exams:{},hl:{},content:[],view:null,sideHid:false,hlmode:false,hlColor:'y'};
 try{ state=Object.assign(state, JSON.parse(localStorage.getItem('sem5v2')||'{}')); }catch(e){}
+/* ══ chapter store (1.14) ═══════════════════════════════════════════
+   Safari gives a site only 5 MB of localStorage (about 2.6 million characters), and a few
+   subjects of notes fill it — new chapters then downloaded but couldn't be saved, and were
+   gone on the next open. So when localStorage is full, the chapter content moves to
+   IndexedDB (room for hundreds of MB) and localStorage keeps only progress and settings.
+   Devices with room carry on exactly as before. state.contentInIdb marks a device that has
+   moved: there the content loads a moment after start (CSTORE.pending), and nothing writes
+   it until it has loaded (CSTORE.loaded), so a half-loaded list can never overwrite it. */
+const CSTORE={db:null, loaded:!state.contentInIdb, pending:null, last:null};
+function cstoreDB(){
+  if(CSTORE.db) return Promise.resolve(CSTORE.db);
+  return new Promise(res=>{
+    try{
+      const rq=indexedDB.open('pw-notes',1);
+      rq.onupgradeneeded=()=>{ try{ rq.result.createObjectStore('kv'); }catch(e){} };
+      rq.onsuccess=()=>{ CSTORE.db=rq.result; res(CSTORE.db); };
+      rq.onerror=()=>res(null); rq.onblocked=()=>res(null);
+    }catch(e){ res(null); }
+  });
+}
+function cstorePut(text){
+  return cstoreDB().then(db=>new Promise(res=>{
+    if(!db) return res(false);
+    try{
+      const tx=db.transaction('kv','readwrite'); tx.objectStore('kv').put(text,'content');
+      tx.oncomplete=()=>res(true); tx.onerror=()=>res(false); tx.onabort=()=>res(false);
+    }catch(e){ res(false); }
+  })).then(ok=>{ if(!ok){ CSTORE.last=null; try{ toast('This device couldn’t save the notes — they’ll download again next time you open the app.',6000); }catch(e){} } return ok; });
+}
+function cstoreGet(){
+  return cstoreDB().then(db=>new Promise(res=>{
+    if(!db) return res(null);
+    try{ const rq=db.transaction('kv','readonly').objectStore('kv').get('content'); rq.onsuccess=()=>res(rq.result==null?null:rq.result); rq.onerror=()=>res(null); }
+    catch(e){ res(null); }
+  }));
+}
 if(state.theme!=='light'&&state.theme!=='dark'&&state.theme!=='auto') state.theme='auto';
 document.documentElement.dataset.theme=(function(){
   try{ if(state.theme==='auto') return (window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'; }catch(e){}
@@ -1392,6 +1428,23 @@ function sortUnits(sub){
 }
 /* replay everything imported so far, before the page indexes itself */
 (state.content||[]).forEach(en=>{ try{ mergeChapterEntry(en); }catch(e){} });
+/* notes that moved to IndexedDB (chapter store) replay as soon as they load; the first screen and
+   the notes sync wait for this. Anything that reached localStorage meanwhile (a Jarvis change, an
+   older copy of the app) wins over the stored copy for the same chapter id, then moves across too. */
+if(state.contentInIdb){
+  CSTORE.pending=cstoreGet().then(text=>{
+    let list=[]; try{ list=JSON.parse(text||'[]'); }catch(e){}
+    if(!Array.isArray(list)) list=[];
+    const extra=Array.isArray(state.content)?state.content.filter(en=>entryChapId(en)):[];
+    const ids=new Set(extra.map(entryChapId));
+    state.content=list.filter(en=>!ids.has(entryChapId(en))).concat(extra);
+    state.content.forEach(en=>{ try{ mergeChapterEntry(en); }catch(e){} });
+    applyUnitEdits();
+    DATA.subjects.forEach(indexSubject);
+    CSTORE.loaded=true; CSTORE.last=text||null;
+    if(extra.length) save();
+  });
+}
 
 /* ══ unit edits ══════════════════════════════════════════════════════
    Units aren't stored anywhere on their own — they're implied by the
@@ -1407,7 +1460,7 @@ function sortUnits(sub){
    can't make a chapter vanish.
    ════════════════════════════════════════════════════════════════════ */
 function unitsFor(subId, key){ return (state[key]||{})[subId]||[]; }
-(function(){
+function applyUnitEdits(){
   DATA.subjects.forEach(sub=>{
     unitsFor(sub.id,'addedUnits').forEach(name=>{
       if(!sub.units.some(u=>u.name.toLowerCase()===String(name).toLowerCase()))
@@ -1417,7 +1470,8 @@ function unitsFor(subId, key){ return (state[key]||{})[subId]||[]; }
     if(gone.length) sub.units=sub.units.filter(u=>
       !(gone.includes(u.name.toLowerCase()) && !u.chapters.length));
   });
-})();
+}
+applyUnitEdits();
 /* Rename a unit in place. Chapters carry their filing in state.content, so
    the rename has to follow there too or the next load rebuilds the old
    name. Returns false when the target name is already taken. */
@@ -1593,7 +1647,19 @@ function reorderChapter(chapterId, refChapterId, placeBefore){
   return true;
 }
 
-function save(){ try{ localStorage.setItem('sem5v2', JSON.stringify({done:state.done,stars:state.stars,quiz:state.quiz,exams:state.exams,hl:state.hl,view:state.view,theme:state.theme,subs:state.subs||[],content:state.content||[],sideHid:!!state.sideHid,hlmode:!!state.hlmode,hlColor:state.hlColor||'y',subjectNames:state.subjectNames||{},removedSubjectIds:state.removedSubjectIds||[],removedUnits:state.removedUnits||{},addedUnits:state.addedUnits||{},aiAnswers:state.aiAnswers||{},cols:state.cols||'auto',syncOff:!!state.syncOff,contentHashes:state.contentHashes||{},syncSkip:state.syncSkip||[],maps:state.maps||{},mapPrefs:state.mapPrefs||null,chk:state.chk||{},pwxOff:!!state.pwxOff})); return true; }catch(e){ return false; } }
+function save(){
+  const base={done:state.done,stars:state.stars,quiz:state.quiz,exams:state.exams,hl:state.hl,view:state.view,theme:state.theme,subs:state.subs||[],sideHid:!!state.sideHid,hlmode:!!state.hlmode,hlColor:state.hlColor||'y',subjectNames:state.subjectNames||{},removedSubjectIds:state.removedSubjectIds||[],removedUnits:state.removedUnits||{},addedUnits:state.addedUnits||{},aiAnswers:state.aiAnswers||{},cols:state.cols||'auto',syncOff:!!state.syncOff,contentHashes:state.contentHashes||{},syncSkip:state.syncSkip||[],maps:state.maps||{},mapPrefs:state.mapPrefs||null,chk:state.chk||{},pwxOff:!!state.pwxOff};
+  if(!state.contentInIdb){
+    try{ localStorage.setItem('sem5v2', JSON.stringify(Object.assign({content:state.content||[]}, base))); return true; }
+    catch(e){ if(!window.indexedDB) return false; state.contentInIdb=true; }   // localStorage is full: the notes move to IndexedDB (chapter store)
+  }
+  base.contentInIdb=true;
+  if(CSTORE.loaded){
+    const text=JSON.stringify(state.content||[]);
+    if(text!==CSTORE.last){ CSTORE.last=text; cstorePut(text); }
+  }
+  try{ localStorage.setItem('sem5v2', JSON.stringify(base)); return true; }catch(e){ return false; }
+}
 function toast(msg,ms){
   let el=document.getElementById('toastBox');
   if(!el){ el=document.createElement('div'); el.id='toastBox'; document.body.appendChild(el); }
@@ -2416,6 +2482,7 @@ function renderMain(){
       const b=e.target;
       if(b.dataset.armed!=='1'){ b.dataset.armed='1'; b.textContent='Tap again'; setTimeout(()=>{b.dataset.armed='0';b.textContent='Erase';},2800); return; }
       try{ localStorage.removeItem('sem5v2'); }catch(err){}
+      try{ if(CSTORE.db) CSTORE.db.close(); indexedDB.deleteDatabase('pw-notes'); }catch(err){}   // notes that moved to IndexedDB go too
       toast('Erased — reloading'); setTimeout(()=>location.reload(),700);
     };
     return;
@@ -3185,8 +3252,9 @@ const GUIDE=[
    h:'<b>Settings</b> (the ⋯ menu, or the sidebar) has your theme, export a full backup, load a demo chapter to look around, and manage subjects. That corner stack? One sheet per chapter you add.',
    k:'Do a quick <b>Export backup</b> now and then — it\'s your notes and progress in one file.'}
 ];
-const APP_VERSION='1.13';
+const APP_VERSION='1.14';
 const WHATS_NEW=[
+  'iPhone and Safari: new chapters now always arrive. Safari gives a site very little storage, and once it was full new chapters were quietly dropped — now the notes move to a bigger store on this device, and your ticks, stars and highlights stay where they were.',
   'Exam prep: a 🎯 Exam prep chapter in Income Tax — the paper pattern, what past papers ask again and again, must-know / likely / low-chance topics, answers to write, practice sums and a 2-day plan you can tick off.',
   'Inside the notes: “In plain words” boxes under the hard lines, links that jump to where a point was taught in another chapter, and must-know marks. Settings ▸ Claude’s additions hides them.',
   'Subject map: all of Income Tax on one big chart — every chapter connected, in the order tax is worked out. Open it from the sidebar (🗺 IT map) or the subject overview. It grows as chapters are added.',
@@ -3310,6 +3378,7 @@ function findChapter(id){
 }
 async function syncContent(opts){
   const manual=!!(opts&&opts.manual);
+  if(!CSTORE.loaded&&CSTORE.pending) await CSTORE.pending;   // never sync on top of a half-loaded notes list
   if(syncBusy) return {skipped:'busy'};
   if(state.syncOff&&!manual) return {skipped:'off'};
   if(!location.protocol.startsWith('http')) return {skipped:'file'};
@@ -3395,7 +3464,8 @@ async function syncContent(opts){
       if(out.updated.length) bits.push('Notes updated: '+out.updated.join(', '));
       if(out.added.length) bits.push('New: '+out.added.join(', '));
       if(out.maps.length) bits.push((out.maps.length>1?out.maps.join(', ')+' maps':out.maps[0]+' map')+' updated');
-      toast(bits.join(' · '),5000);
+      if(out.full) bits.push('some new chapters didn’t fit — this device’s storage is full');
+      toast(bits.join(' · '),out.full?8000:5000);
       if(location.hash==='#map'&&!mapCur){ const s=subjectMap(cur.sub)?cur.sub:DATA.subjects.find(x=>subjectMap(x)); if(s) openMap(s); }
     } else if(out.full) toast('New notes came in, but this device’s storage is full — remove an old chapter in Settings.',6000);
     else if(manual) toast(out.failed?'Couldn’t download every chapter — try again in a minute.':'Your notes are up to date.');
@@ -3718,10 +3788,10 @@ function chChartCards(ch){
   return out;
 }
 
-/* ── boot: restore last view ── */
-buildPalIndex();
+/* ── boot: restore last view (on a device whose notes live in IndexedDB, once they've loaded) ── */
 renderOfflineFlag();
-(function(){
+function bootView(){
+  buildPalIndex();
   let ch=null;
   if(state.view){
     const s=DATA.subjects.find(s=>s.id===state.view.sub);
@@ -3732,7 +3802,8 @@ renderOfflineFlag();
   showGuide(false); showWhatsNew();
   if(location.hash==='#map'){ const s=subjectMap(cur.sub)?cur.sub:DATA.subjects.find(x=>subjectMap(x)); if(s) openMap(s); }
   setTimeout(()=>syncContent(),400);         // after the first paint, never in its way
-})();
+}
+if(CSTORE.pending) CSTORE.pending.then(bootView,bootView); else bootView();
 </script>
 <!-- jarvis-sync:start (master copy lives in the jarvis repo: jarvis/hub_client.html) -->
 <script>

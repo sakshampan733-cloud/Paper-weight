@@ -751,6 +751,29 @@ test('1.13 — plan tick boxes remember their state; Claude\'s additions can be 
   assert(h.hidden && h.flag, 'Hide should hide the plain-words box');
 });
 
+/* ─────────────────────────── 1.14: notes outgrow localStorage (Safari's 5 MB) ─────────────────────────── */
+test('1.14 — when localStorage is full, chapters move to IndexedDB and come back after a reload', async ()=>{
+  let cw=await loadApp();
+  // make this app's localStorage "full" for anything big (Safari allows ~2.6M characters; 20k here)
+  ev(cw, `window.__realSet=Storage.prototype.setItem;
+    Storage.prototype.setItem=function(k,v){ if(String(v).length>20000){ const e=new Error('quota'); e.name='QuotaExceededError'; throw e; } return window.__realSet.call(this,k,v); };
+    window.__bigCard={type:'note',title:'Big',html:'<p>'+'x'.repeat(30000)+'</p>'}; return 1;`);
+  const r1=evJSON(cw, `const res=applyImportPayload({subject:'s1', unit:'Unit 9', chapter:{id:'bigc', name:'Big chapter', order:1, lectures:[{title:'L1', cards:[window.__bigCard]}]}});
+    state.stars['bigc-l0-0']=true; save();
+    return { stored:res.stored, inIdb:!!state.contentInIdb, lsHasContent:'content' in JSON.parse(localStorage.getItem('sem5v2')) };`);
+  assert(r1.stored, 'the chapter was not stored'); assert(r1.inIdb, 'did not switch to IndexedDB');
+  assert(!r1.lsHasContent, 'chapter content is still in localStorage');
+  await new Promise(r=>setTimeout(r,300));                 // let the IndexedDB write finish
+  ev(cw, `Storage.prototype.setItem=window.__realSet; return 1;`);
+  const saved=JSON.parse(localStorage.getItem('sem5v2'));
+  cw=await loadApp(saved);                                  // reopen with what this device saved
+  for(let i=0;i<40&&!evJSON(cw,'return CSTORE.loaded;');i++) await new Promise(r=>setTimeout(r,50));
+  const r2=evJSON(cw, `const c=findChapter('bigc'); return { has:!!c, unit:c&&c.unit.name, len:c?c.lectures[0].cards[0].html.length:0, star:!!state.stars['bigc-l0-0'], loaded:CSTORE.loaded };`);
+  assert(r2.loaded, 'notes never finished loading'); assert(r2.has, 'chapter missing after reopening');
+  assertEq(r2.unit, 'Unit 9', 'unit lost'); assert(r2.len>30000, 'chapter content cut short'); assert(r2.star, 'star lost');
+  ev(cw, `try{ CSTORE.db&&CSTORE.db.close(); }catch(e){} indexedDB.deleteDatabase('pw-notes'); return 1;`);   // leave nothing for the other tests
+});
+
 /* ─────────────────────────── runner ─────────────────────────── */
 
 async function run(){
