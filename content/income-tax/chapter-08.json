@@ -1,0 +1,128 @@
+{
+  "subject": "Income Tax",
+  "unit": "Unit 4: Other Sources, Clubbing & Set-off",
+  "chapter": {
+    "id": "it-ch08",
+    "order": 8,
+    "name": "Set-off and Carry Forward of Losses",
+    "lectures": [
+      {
+        "title": "Set-off and Carry Forward of Losses",
+        "cards": [
+          {
+            "type": "note",
+            "title": "Flow chart — set off and carry forward",
+            "html": "<style>/*pw*/.pwf{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 16px;padding:4px 2px 10px;container-type:inline-size}.pwf ul{list-style:none;margin:0;padding:0}.pwf li{margin:0}.pwf .t{width:max-content;margin:0 auto;display:flex;flex-direction:column;align-items:center}.pwf .b{position:relative;border:1.5px solid var(--line);background:var(--panel2);border-radius:10px;padding:7px 12px;font-size:13.5px;line-height:1.45;color:var(--text);font-weight:600;max-width:240px;box-sizing:border-box}.pwf .b i{display:block;font-style:normal;font-weight:400;font-size:12.5px;color:var(--dim);margin-top:2px}.pwf .b0{border-color:var(--gold);background:var(--gold-bg);font-size:15px;padding:9px 18px;max-width:340px;text-align:center}.pwf .b1{border-color:var(--teal);background:var(--teal-bg)}.pwf .b3{background:var(--panel);font-weight:500}.pwf .h{display:flex;justify-content:center;position:relative;padding-top:14px}.pwf .h::before{content:'';position:absolute;top:0;left:50%;height:14px;border-left:2px solid var(--teal-line)}.pwf .h>li{position:relative;padding:16px 6px 0;display:flex;flex-direction:column;align-items:center}.pwf .h>li::before{content:'';position:absolute;top:0;left:0;right:0;border-top:2px solid var(--teal-line)}.pwf .h>li:first-child::before{left:50%}.pwf .h>li:last-child::before{right:50%}.pwf .h>li:only-child::before{display:none}.pwf .h>li::after{content:'';position:absolute;top:0;left:50%;height:10px;border-left:2px solid var(--teal-line)}.pwf .h>li>.b{text-align:center}.pwf .h>li>.b::before{content:'';position:absolute;top:-7px;left:50%;margin-left:-5px;border:5px solid transparent;border-top:6px solid var(--teal-line);border-bottom:0}.pwf .h>li.c>.b{align-self:stretch;max-width:none}.pwf .v{position:relative;margin:4px 0 0 12px;align-self:stretch}.pwf .v::before{content:'';position:absolute;left:0;top:-4px;height:4px;border-left:2px solid var(--teal-line)}.pwf .v>li{position:relative;padding:6px 0 0 22px}.pwf .v>li::before{content:'';position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--teal-line)}.pwf .v>li:last-child::before{bottom:auto;height:24px}.pwf .v>li::after{content:'';position:absolute;left:0;top:23px;width:14px;border-top:2px solid var(--teal-line)}.pwf .v>li>.b{display:inline-block;max-width:300px;text-align:left}.pwf .v>li>.b::before{content:'';position:absolute;left:-7px;top:12px;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}.pwn{font-size:12.5px;color:var(--dim);margin:-6px 0 14px;padding-left:10px;border-left:3px solid var(--gold-line)}.pwl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 4px;margin:10px 0 14px}.pwl .b{border:1.5px solid var(--teal);background:var(--teal-bg);border-radius:10px;padding:6px 11px;font-size:13.5px;font-weight:600;color:var(--text);line-height:1.4}.pwl .b i{display:block;font-style:normal;font-weight:400;font-size:12px;color:var(--dim)}.pwl .g{border-color:var(--gold);background:var(--gold-bg)}.pwl .a{color:var(--teal);font-weight:700;font-size:17px;padding:0 3px}.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/@container (max-width:550px){.pwf.w550 .t{width:auto;align-items:flex-start}.pwf.w550 .b0{text-align:left}.pwf.w550 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w550 .h::before{left:0;top:-4px;height:4px}.pwf.w550 .h>li{display:block;padding:6px 0 0 22px}.pwf.w550 .h>li::before,.pwf.w550 .h>li:first-child::before,.pwf.w550 .h>li:last-child::before,.pwf.w550 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w550 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w550 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w550 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w550 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}@container (max-width:900px){.pwf.w900 .t{width:auto;align-items:flex-start}.pwf.w900 .b0{text-align:left}.pwf.w900 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w900 .h::before{left:0;top:-4px;height:4px}.pwf.w900 .h>li{display:block;padding:6px 0 0 22px}.pwf.w900 .h>li::before,.pwf.w900 .h>li:first-child::before,.pwf.w900 .h>li:last-child::before,.pwf.w900 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w900 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w900 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w900 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w900 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}</style><div class=\"pwf w550\"><div class=\"t\"><div class=\"b b0\">Set off and carry forward</div><ul class=\"h\"><li><div class=\"b b1\">Mr X — business earning 20L → tax</div></li><li class=c><div class=\"b b1\">Loss (5L) this year → carried forward → next year profit 25L</div><ul class=\"v\"><li><div class=\"b b2\">Rule<i>next 25L − loss (5L) = 20L → tax</i></div></li></ul></li></ul></div></div><div class=\"pwf w900\"><div class=\"t\"><div class=\"b b0\">Business</div><ul class=\"h\"><li><div class=\"b b1\">Normal business<i>steel = (20L)</i></div></li><li><div class=\"b b1\">Specified business<i>(1) school (2) hospital</i></div></li><li class=c><div class=\"b b1\">Share market</div><ul class=\"v\"><li><div class=\"b b2\">Cash market → capital gain</div></li><li><div class=\"b b2\">Future market → (1) F&amp;O (2) option (3) commodity → business; speculation business → 20L profit</div></li></ul></li><li><div class=\"b b1\">Horse<i>owning and maintaining</i></div></li></ul></div></div>"
+          },
+          {
+            "type": "note",
+            "title": "Sec 108 — intra-head adjustment",
+            "html": "<p>It means <b>loss from one source of income</b> can be set off against <b>income from another source of income</b> but in the <b>same head of income</b>.</p><table><tr><th>Heads of income</th><th>Sources of income (unlimited) — e.g. head of business</th></tr><tr><td>(1) Income from salary</td><td>(1) Cloth</td></tr><tr><td>(2) Income from HP</td><td>(2) Steel</td></tr><tr><td>(3) Income from PGBP</td><td>(3) Shoe</td></tr><tr><td>(4) Income from CG</td><td>(4) FMCG</td></tr><tr><td>(5) Income from other sources</td><td>(5) Coal</td></tr></table><table><tr><th>Intra-head examples</th><th></th></tr><tr><td>(1) Income from salary</td><td>Loss ✗ (salary can't have a loss)</td></tr><tr><td>(2) HP: H1 50K, H2 (10K), H3 20K</td><td>IHP 60K</td></tr><tr><td>(3) PGBP: steel 2L, cloth (3L)</td><td>Loss (1L)</td></tr><tr><td>Inter-head set off</td><td>60K − (1L) = (40K)</td></tr></table>"
+          },
+          {
+            "type": "note",
+            "title": "Exceptions to set-off",
+            "html": "<ol><li>Specified business loss (Sec 46) can be set off only against income from specified business.</li><li>Speculative business loss can be set off only against speculative business income.</li><li>Long term capital loss can be set off only against long term capital gain.</li><li>Short term capital loss (STCL) can be set off against STCG &amp; LTCG.</li><li>Loss from owning and maintaining race horses can be set off only against income from owning and maintaining race horses.</li><li>Loss under house property shall be set off against income from other heads only up to the extent of ₹2,00,000. New regime — not allowed (202).</li><li>Exempted income cannot be set off against any loss or income.</li><li>For c/f losses inter-head adjustment is not allowed. Once a particular loss is c/f, it can be set off only against the income from the same head in the next succeeding TYs.</li></ol><p>Board: cloth = 5L, land (CG) = (8L) → a capital loss can't reduce business income.</p>"
+          },
+          {
+            "type": "note",
+            "title": "Sec 109 — inter-head set off",
+            "html": "<table><tr><th>Example</th><th>Working</th></tr><tr><td>HP loss (2L); PGBP profit 3L</td><td>3L − 2L = 1L → tax on 1L</td></tr><tr><td>HP loss (1L); PGBP 40K</td><td>PGBP 40K − HP (1L) → HP loss 60K carried forward</td></tr><tr><td>HP loss (10K); PGBP 25K</td><td>Business 15K → tax</td></tr><tr><td>HP profit 50K; PGBP 5,000 (b/f HP loss 50K)</td><td>HP profit 50K − loss c/f 50K = 0; PGBP 5,000 → tax; c/f HP loss 10K</td></tr><tr><td>HP profit 40K; (−) loss 10K = 30,000; PGBP (6,000)</td><td>24,000</td></tr></table><div class=\"pwx pwx-plain\"><b>In plain words</b>Intra-head first (inside one head), then inter-head (across heads), then whatever is left is carried forward — and a carried-forward loss only ever meets its own head.</div>"
+          },
+          {
+            "type": "note",
+            "title": "Carry forward and set off of losses (subsequent TY)",
+            "html": "<style>@container (max-width:800px){.pwf.w800 .t{width:auto;align-items:flex-start}.pwf.w800 .b0{text-align:left}.pwf.w800 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w800 .h::before{left:0;top:-4px;height:4px}.pwf.w800 .h>li{display:block;padding:6px 0 0 22px}.pwf.w800 .h>li::before,.pwf.w800 .h>li:first-child::before,.pwf.w800 .h>li:last-child::before,.pwf.w800 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w800 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w800 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w800 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w800 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}</style><div class=\"pwf w800\"><div class=\"t\"><div class=\"b b0\">Carry forward</div><ul class=\"h\"><li><div class=\"b b1\">Salary → loss: same head only</div></li><li><div class=\"b b1\">HP → other head max 2,00,000 · 8 years</div></li><li><div class=\"b b1\">Business → normal business: 8 years · specified: unlimited</div></li></ul></div></div><table><tr><th>Section</th><th>Losses to be c/f</th><th>Set off against</th><th>Time limit</th><th>Return filed on time</th><th>Other head max</th></tr><tr><td>110</td><td>Loss from HP</td><td>Income from HP</td><td>8 years</td><td>NO</td><td>2L (intra-head only; new regime → not allowed)</td></tr><tr><td>111</td><td>STCL</td><td>STCG / LTCG</td><td>8 years</td><td>YES</td><td></td></tr><tr><td>111</td><td>LTCL</td><td>LTCG</td><td>8 years</td><td>YES</td><td></td></tr><tr><td>112</td><td>Normal business loss</td><td>Any income from business</td><td>8 years</td><td>YES</td><td></td></tr><tr><td>113</td><td>Speculative business loss</td><td>Speculative business income</td><td>4 years</td><td>YES</td><td></td></tr><tr><td>114</td><td>Specified business loss</td><td>Specified business income</td><td>Unlimited</td><td>YES</td><td></td></tr><tr><td>115</td><td>Loss from owning &amp; maintaining race horses</td><td>Income from owning &amp; maintaining race horses</td><td>4 years</td><td>YES</td><td></td></tr><tr><td>Sec 33</td><td>Unabsorbed depreciation</td><td>Any head of income (except salary)</td><td>Unlimited</td><td>NO</td><td></td></tr></table>"
+          },
+          {
+            "type": "note",
+            "title": "Notes & order of set-off",
+            "html": "<ol><li>Loss from lottery, card game, horse race etc. is not eligible to be set off and carried forward, and any other losses cannot be set off against income from winning, gambling etc.</li><li>Any loss cannot be set off against deemed income u/s 102 to 106.</li><li>Brought-forward losses from business can be set off even if that business is discontinued.</li></ol><p><b>Order of set off:</b> (i) current year depreciation (business loss); (ii) brought forward business loss; (iii) unabsorbed depreciation.</p><p>If there is a loss under any head of income and eligible loss under any other head, such losses are first set off against the income <b>before</b> set off of brought forward business loss.</p>"
+          },
+          {
+            "type": "question",
+            "q": "Mr Rahul, aged 62, a resident and ordinarily resident individual with severe disability certified by AIIMS Delhi, gives for TY 2026-27: profit from Business A ₹1,85,000; loss from Business B ₹(1,35,000); income from salary (computed) ₹22,50,000; interest on securities, net of 10% TDS ₹90,000; antique painting bought from a friend for ₹20,000 — FMV ₹1,25,000; minor daughter's professional income from her own skills ₹10,000; donation of school bags in kind ₹7,500; donation to Clean Ganga Fund ₹1,50,000; medical insurance — self ₹60,000, parents ₹65,000; purchase of NSC VIII issue ₹12,000. Determine total income under the old tax regime.",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><p><b>Class working:</b> business 1,85,000 − 1,35,000 = 50K (intra-head); interest 90,000 × 100/90 = 1L. (The rest was not worked in class.)</p><div class=\"pwx pwx-ans\"><b>Full solution (my working — not from the class notes)</b><div class=\"pwc\"><div class=\"tw\"><table><tr><td>Computation of total income — Mr Rahul, TY 2026-27 (old regime)</td><td class=\"n\">₹</td></tr><tr class=\"k\"><td>Income from salary</td><td class=\"n\">22,50,000</td></tr><tr><td>PGBP: Business A 1,85,000 − loss of Business B 1,35,000 (Sec 108)</td><td class=\"n\">50,000</td></tr><tr><td>Other sources: interest on securities 90,000 × 100/90</td><td class=\"n\">1,00,000</td></tr><tr><td>Other sources: painting FMV 1,25,000 − price 20,000 (difference above ₹50,000)</td><td class=\"n\">1,05,000</td></tr><tr><td>Minor daughter's income from her own skill — not clubbed</td><td class=\"n\">—</td></tr><tr class=\"k\"><td>Gross total income</td><td class=\"n\">25,05,000</td></tr><tr><td>Less: u/s 123 — NSC</td><td class=\"n\">(12,000)</td></tr><tr><td>Less: u/s 126 — self (senior) max 50,000 + parents max 50,000</td><td class=\"n\">(1,00,000)</td></tr><tr><td>Less: u/s 133 — Clean Ganga Fund (100%, no limit); school bags in kind — nil</td><td class=\"n\">(1,50,000)</td></tr><tr><td>Less: u/s 154 — severe disability</td><td class=\"n\">(1,25,000)</td></tr><tr class=\"k\"><td>Total income</td><td class=\"n\">21,18,000</td></tr></table></div></div></div>",
+            "src": "DU B.Com (Prog) Dec 2025 Q5 OR(b) · class question",
+            "tags": [
+              "Numerical",
+              "Important",
+              "PYQ"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Explain the provisions for set-off and carry forward of house property losses under both tax regimes.",
+            "a": "<p><b>Old regime:</b> HP loss is first set off within the head (Sec 108); the balance against other heads up to ₹2,00,000 (Sec 109); the rest is carried forward 8 years and set off only against HP income (Sec 110) — even if the return is late. <b>New regime (Sec 202):</b> loss under HP can't be set off against any other head (no inter-head set-off) — it stays within HP.</p><p>Example: HP loss (2L), PGBP 3L → old regime: 1L taxable; new regime: 3L taxable and the HP loss can't reduce it.</p>",
+            "src": "DU B.Com (Prog) Dec 2025 Q5(a)",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Speculation losses and lottery losses — can they be set off or carried forward?",
+            "a": "<p>Speculation business loss: only against speculation income; carried forward 4 years (Sec 113). Lottery / card game / horse-race losses: cannot be set off or carried forward at all, and no other loss can be set off against winnings.</p>",
+            "src": "DU Sem V 2024 (paper 4316) Q5(b)",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "formula",
+            "title": "Set-off — numbers to remember",
+            "items": [
+              {
+                "l": "HP loss against other heads",
+                "f": "Max ₹2,00,000 a year (old regime only)",
+                "n": "Rest c/f 8 years vs HP"
+              },
+              {
+                "l": "LTCL",
+                "f": "Only against LTCG · 8 years",
+                "n": ""
+              },
+              {
+                "l": "STCL",
+                "f": "Against STCG or LTCG · 8 years",
+                "n": ""
+              },
+              {
+                "l": "Normal business loss",
+                "f": "Not against salary · c/f 8 years vs business",
+                "n": ""
+              },
+              {
+                "l": "Speculation loss",
+                "f": "Only vs speculation · 4 years",
+                "n": ""
+              },
+              {
+                "l": "Specified business (Sec 46)",
+                "f": "Only vs specified business · unlimited",
+                "n": ""
+              },
+              {
+                "l": "Race horses",
+                "f": "Only vs race horses · 4 years",
+                "n": ""
+              },
+              {
+                "l": "Unabsorbed depreciation",
+                "f": "Any head except salary · unlimited",
+                "n": "Return on time not needed"
+              },
+              {
+                "l": "Lottery / gambling losses",
+                "f": "Never set off or c/f",
+                "n": ""
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "subject": "Income Tax",
+  "unit": "Unit 4: Other Sources, Clubbing & Set-off",
+  "chapter": {
+    "id": "it-ch09",
+    "order": 6,
+    "name": "Income from Other Sources",
+    "lectures": [
+      {
+        "title": "Meaning, Incomes Taxable, Family Pension & Gifts",
+        "cards": [
+          {
+            "type": "note",
+            "title": "Flow chart — which head?",
+            "html": "<style>/*pw*/.pwf{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 16px;padding:4px 2px 10px;container-type:inline-size}.pwf ul{list-style:none;margin:0;padding:0}.pwf li{margin:0}.pwf .t{width:max-content;margin:0 auto;display:flex;flex-direction:column;align-items:center}.pwf .b{position:relative;border:1.5px solid var(--line);background:var(--panel2);border-radius:10px;padding:7px 12px;font-size:13.5px;line-height:1.45;color:var(--text);font-weight:600;max-width:240px;box-sizing:border-box}.pwf .b i{display:block;font-style:normal;font-weight:400;font-size:12.5px;color:var(--dim);margin-top:2px}.pwf .b0{border-color:var(--gold);background:var(--gold-bg);font-size:15px;padding:9px 18px;max-width:340px;text-align:center}.pwf .b1{border-color:var(--teal);background:var(--teal-bg)}.pwf .b3{background:var(--panel);font-weight:500}.pwf .h{display:flex;justify-content:center;position:relative;padding-top:14px}.pwf .h::before{content:'';position:absolute;top:0;left:50%;height:14px;border-left:2px solid var(--teal-line)}.pwf .h>li{position:relative;padding:16px 6px 0;display:flex;flex-direction:column;align-items:center}.pwf .h>li::before{content:'';position:absolute;top:0;left:0;right:0;border-top:2px solid var(--teal-line)}.pwf .h>li:first-child::before{left:50%}.pwf .h>li:last-child::before{right:50%}.pwf .h>li:only-child::before{display:none}.pwf .h>li::after{content:'';position:absolute;top:0;left:50%;height:10px;border-left:2px solid var(--teal-line)}.pwf .h>li>.b{text-align:center}.pwf .h>li>.b::before{content:'';position:absolute;top:-7px;left:50%;margin-left:-5px;border:5px solid transparent;border-top:6px solid var(--teal-line);border-bottom:0}.pwf .h>li.c>.b{align-self:stretch;max-width:none}.pwf .v{position:relative;margin:4px 0 0 12px;align-self:stretch}.pwf .v::before{content:'';position:absolute;left:0;top:-4px;height:4px;border-left:2px solid var(--teal-line)}.pwf .v>li{position:relative;padding:6px 0 0 22px}.pwf .v>li::before{content:'';position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--teal-line)}.pwf .v>li:last-child::before{bottom:auto;height:24px}.pwf .v>li::after{content:'';position:absolute;left:0;top:23px;width:14px;border-top:2px solid var(--teal-line)}.pwf .v>li>.b{display:inline-block;max-width:300px;text-align:left}.pwf .v>li>.b::before{content:'';position:absolute;left:-7px;top:12px;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}.pwn{font-size:12.5px;color:var(--dim);margin:-6px 0 14px;padding-left:10px;border-left:3px solid var(--gold-line)}.pwl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 4px;margin:10px 0 14px}.pwl .b{border:1.5px solid var(--teal);background:var(--teal-bg);border-radius:10px;padding:6px 11px;font-size:13.5px;font-weight:600;color:var(--text);line-height:1.4}.pwl .b i{display:block;font-style:normal;font-weight:400;font-size:12px;color:var(--dim)}.pwl .g{border-color:var(--gold);background:var(--gold-bg)}.pwl .a{color:var(--teal);font-weight:700;font-size:17px;padding:0 3px}.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/@container (max-width:1000px){.pwf.w1000 .t{width:auto;align-items:flex-start}.pwf.w1000 .b0{text-align:left}.pwf.w1000 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w1000 .h::before{left:0;top:-4px;height:4px}.pwf.w1000 .h>li{display:block;padding:6px 0 0 22px}.pwf.w1000 .h>li::before,.pwf.w1000 .h>li:first-child::before,.pwf.w1000 .h>li:last-child::before,.pwf.w1000 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w1000 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w1000 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w1000 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w1000 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}@container (max-width:1100px){.pwf.w1100 .t{width:auto;align-items:flex-start}.pwf.w1100 .b0{text-align:left}.pwf.w1100 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w1100 .h::before{left:0;top:-4px;height:4px}.pwf.w1100 .h>li{display:block;padding:6px 0 0 22px}.pwf.w1100 .h>li::before,.pwf.w1100 .h>li:first-child::before,.pwf.w1100 .h>li:last-child::before,.pwf.w1100 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w1100 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w1100 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w1100 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w1100 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}</style><div class=\"pwf w1100\"><div class=\"t\"><div class=\"b b0\">Ms Varsha's incomes</div><ul class=\"h\"><li><div class=\"b b1\">1 Job → salary<i>income from salary</i></div></li><li><div class=\"b b1\">2 Rent → income from HP</div></li><li><div class=\"b b1\">3 Business → income under the head PGBP</div></li><li><div class=\"b b1\">4 Gold (kg) sold → CG</div></li><li><div class=\"b b1\">Other source<i>gift · interest · dividend · asset rent</i></div></li></ul></div></div><div class=\"pwf w1000\"><div class=\"t\"><div class=\"b b0\">Gift</div><ul class=\"h\"><li><div class=\"b b1\">Exempt — 92(2)(m)<i>(1) gift received on occasion of marriage (if ER gives a gift → up to 15,000 exempt, balance → salary) (2) from relative (3) will / inheritance (4) others … trust</i></div></li><li class=c><div class=\"b b1\">Movable property</div><ul class=\"v\"><li><div class=\"b b2\">Property (FMV)<i>(1) shares and securities (2) bullion (3) drawing (4) painting (5) art work (6) virtual digital currency (bitcoin) (7) archaeological collection (8) sculpture (9) immovable property (10) jewellery</i></div></li><li><div class=\"b b2\">Cash<i>up to 50,000 exempt · above → full amount taxable (gift 49,000 → exempt; 51,000 → fully taxable)</i></div></li></ul></li><li class=c><div class=\"b b1\">Immovable property — land and building</div><ul class=\"v\"><li><div class=\"b b2\">Without consideration<i>SDV &gt; 50,000 → fully taxable (e.g. house FMV 1L, SDV 49,000 → not)</i></div></li><li><div class=\"b b2\">Low consideration<i>(1) SDV &gt; 50,000 (2) SDV &gt; 110% → difference fully taxable</i></div></li></ul></li></ul></div></div>"
+          },
+          {
+            "type": "note",
+            "title": "Meaning",
+            "html": "<p>Any income which is not taxable under the heads Salary, House Property, PGBP or Capital Gains is taxable under the head <b>Income from Other Sources</b>.</p><div class=\"pwx pwx-plain\"><b>In plain words</b>Other Sources is the leftover head: if an income doesn't fit the other four, it lands here.</div>"
+          },
+          {
+            "type": "note",
+            "title": "Incomes taxable under Income from Other Sources",
+            "html": "<ol><li>Gift</li><li>Dividend and deemed dividend</li><li>Winning from lottery, crossword puzzles, game shows, horse races and online games → taxable at flat rate of 30%.</li><li>Income of MP, MLA, MLC — salary: fully taxable under Income from Other Sources; daily allowance / constituency allowance / other allowances: exempt under Sch III [S. Nos. 5, 6, 7].</li><li>Income from UTI / mutual funds</li><li>Agriculture income — land situated in India: exempt under Schedule III [S. No. 1]; foreign land: taxable under Income from Other Sources.</li><li>Rental income — (a) rent of asset (other than house property); (b) composite rent (agreement is inseparable); (c) rent from subletting of house property.</li><li>Royalty</li><li>Awards, director fees and keyman insurance — awards from Government (Bharat Ratna, etc.): exempt, Schedule III [S. No. 10]; others: taxable under Other Sources. (a) Director fees for attending board meetings → Other Sources. (b) Paper checking, paper setting, seminar fees received by a professor from a non-employer organisation → Other Sources.</li><li>Keyman insurance policy — amount received by employer: PGBP; by employee: Salary; by any other person: Other Sources.</li></ol><p>Board: Mr X's house rented by Mr Z → HP for X; if Mr X sub-lets (rent paid 1,000, rent received more) → Other Sources for the sub-let rent. Keyman: Ambani insures Mukesh (key man) → on death / maturity → employer PGBP, employee salary, legal heir / others OS.</p>"
+          },
+          {
+            "type": "note",
+            "title": "Family pension (Deduction u/s 93)",
+            "html": "<table><tr><th>Deduction u/s 93</th><th>Calculation</th></tr><tr><td>(i) One-third of family pension</td><td>xxx</td></tr><tr><td>(ii) ₹15,000 or ₹25,000 p.a.</td><td>xxx</td></tr><tr><td>Deduction allowed</td><td>Whichever is lower</td></tr></table><p>Assessee pays tax as per default tax regime u/s 202(1) → ₹25,000.</p><p><b>Notes:</b> 1. Family pension received by legal heirs of members of armed forces including para-military forces is exempt where death of such member occurred in course of operational duties. 2. Family pension received by family members of a person awarded Veer Chakra, Param Veer Chakra, Maha Veer Chakra is EXEMPT.</p><div class=\"pwc\"><div class=\"tw\"><table><tr><td>Mr A (employee) died — Mrs A gets family pension</td><td class=\"n\">₹</td></tr><tr><td>AR</td><td class=\"n\">90,000</td></tr><tr><td>1/3</td><td class=\"n\">30,000</td></tr><tr><td>Max</td><td class=\"n\">15,000</td></tr><tr><td>Family pension</td><td class=\"n\">90,000</td></tr><tr><td>(−) deduction</td><td class=\"n\">15,000</td></tr><tr class=\"k\"><td>Income from other sources</td><td class=\"n\">75,000</td></tr></table></div></div>"
+          },
+          {
+            "type": "note",
+            "title": "Advance money forfeited · interest received · compensation",
+            "html": "<p><b>12. Advance money forfeited</b> on or after 1/4/2014 → taxable (Other Sources).</p><p><b>13. Interest received</b></p><table><tr><th>Type of receipt</th><th>Tax treatment</th></tr><tr><td>Gold bonds, 1999 / deposit certificates under Gold Monetisation Scheme, 2015</td><td>Fully exempt</td></tr><tr><td>Public Provident Fund (PPF)</td><td>Fully exempt</td></tr><tr><td>Interest on Post Office Savings A/c</td><td>Exempt up to ₹3,500 p.a.; joint account up to ₹7,000 p.a.</td></tr><tr><td>Interest on late compensation of compulsory acquisition of property</td><td>Taxable in year of receipt. Interest received × 50% (standard deduction u/s 93) — e.g. 20L → 10L</td></tr><tr><td>Any other interest</td><td>Fully taxable</td></tr></table><p>Bank savings account interest — e.g. ₹10,000 — is taxed here (deduction u/s 153 later).</p><p><b>14. Compensation received on termination or modification of employment from a non-employer organisation</b> → taxable under Income from Other Sources.</p>"
+          },
+          {
+            "type": "note",
+            "title": "Taxability of gifts & property received — Section 92(2)(m) (Tax Year 2026-27)",
+            "html": "<p>Any gift received / property acquired <b>without consideration or for inadequate consideration</b> by any person:</p><table><tr><th></th><th>Without consideration</th><th>Inadequate consideration</th></tr><tr><td>Money</td><td>Aggregate amount &gt; ₹50,000 → entire amount taxable</td><td>—</td></tr><tr><td>Specified movable property (shares and securities, jewellery, drawings, paintings, archaeological collections, sculptures, any other work of art, bullion, VDA)</td><td>Aggregate FMV &gt; ₹50,000 → entire aggregate FMV taxable</td><td>(Aggregate FMV − consideration) &gt; ₹50,000 → difference taxable</td></tr><tr><td>Immovable property (land / building / both), per property</td><td>SDV &gt; ₹50,000 → entire SDV taxable</td><td>SDV exceeds consideration by more than (i) ₹50,000, or (ii) 10% of consideration → SDV − consideration taxable</td></tr></table><p><b>Exempt receipts — Section 92(3):</b> 1. on the marriage of the individual; 2. from a relative; will / inheritance; in contemplation of donor's death; local authority; registered non-profit organisation; trust for benefit of relatives; specified exempt transfers (e.g. individual → private limited company, subject to conditions) — Section 92(2)(m) not applicable, not taxable.</p>"
+          },
+          {
+            "type": "note",
+            "title": "Who is a relative?",
+            "html": "<style>@container (max-width:1550px){.pwf.w1550 .t{width:auto;align-items:flex-start}.pwf.w1550 .b0{text-align:left}.pwf.w1550 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w1550 .h::before{left:0;top:-4px;height:4px}.pwf.w1550 .h>li{display:block;padding:6px 0 0 22px}.pwf.w1550 .h>li::before,.pwf.w1550 .h>li:first-child::before,.pwf.w1550 .h>li:last-child::before,.pwf.w1550 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w1550 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w1550 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w1550 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w1550 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}</style><div class=\"pwf w1550\"><div class=\"t\"><div class=\"b b0\">Relative of an individual</div><ul class=\"h\"><li><div class=\"b b1\">Spouse</div></li><li><div class=\"b b1\">Brother or sister<i>and their spouses</i></div></li><li><div class=\"b b1\">Brother or sister of the spouse<i>and their spouses</i></div></li><li><div class=\"b b1\">Brother or sister of either parent<i>and their spouses</i></div></li><li><div class=\"b b1\">Lineal ascendant<i>father, mother, grandfather, grandmother — and their spouses</i></div></li><li><div class=\"b b1\">Lineal descendant<i>child, grandchild — and their spouses</i></div></li><li><div class=\"b b1\">Lineal ascendant / descendant of the spouse<i>and their spouses</i></div></li></ul></div></div><div class=\"pwx pwx-plain\"><b>In plain words</b>Cousins, friends, fiancé(e)s, a husband's grandfather's brother — none of them is a ‘relative’, so their gifts count towards the ₹50,000.</div>"
+          },
+          {
+            "type": "question",
+            "q": "Mr X, on his birthday, buys a flat from a friend for ₹90,000; FMV ₹1,00,000; SDV ₹1,50,000. Is anything taxable?",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><p>(1) SDV − price = 60,000 &gt; 50,000 [benefit 60,000]. (2) Price × 110% = 90,000 × 110% = 99,000 &lt; SDV → taxable.</p><div class=\"pwc\"><div class=\"ln\">Taxable = 1,50,000 − 90,000  60,000 → tax under OS</div></div>",
+            "src": "Class illustration",
+            "tags": [
+              "Numerical",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Immovable property bought below SDV — which are taxable? (FMV / SDV / price paid): (1) 2L / 1L / 90,000; (2) 3L / 4L / 2,00,000; (3) 4L / 2L / 1,20,000; (4) 5L / 8L / 9,00,000.",
+            "a": "<table><tr><th></th><th>Test</th><th>Result</th></tr><tr><td>1</td><td>SDV 1L − pay 90,000 = 10,000 → not &gt; 50,000</td><td>Not taxable</td></tr><tr><td>2</td><td>SDV 4L &gt; 50,000 · pay 2L × 110% = 2,20,000 &lt; SDV</td><td>Taxable 4L − 2L = 2L</td></tr><tr><td>3</td><td>SDV 2L − pay 1,20,000 = 80,000 &gt; 50,000 · 1,20,000 × 110% = 1,32,000 &lt; SDV</td><td>Taxable (80,000)</td></tr><tr><td>4</td><td>Price 9L is more than SDV 8L</td><td>Not taxable</td></tr></table><p>For land and building the SDV counts, not the FMV.</p>",
+            "src": "Class illustration",
+            "tags": [
+              "Numerical",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Compute the total income (taxable / exempt): 1. gross salary ₹20,00,000; 2. cash gift ₹1,50,000 from a close friend; 3. fiancé gifted a gold ring ₹3,00,000; 4. on her marriage, gifts of ₹80,000 from a friend, ₹60,000 from a relative and ₹50,000 from her employer; 5. ₹50,800 from her father's sister; 6. ₹40,000 from the elder brother of her husband's grandfather; 7. ex-boyfriend gifted a car worth ₹7,00,000; 8. bought a 2 BHK flat for ₹60,00,000, SDV ₹76,00,000; 9. bought a gold chain for ₹5,00,000, FMV ₹5,42,000; 10. ₹4,000 from her husband; 11. received a 1 BHK flat from her cousin, SDV ₹20,00,000; 12. gold jewellery ₹80,000 from her mother.",
+            "a": "<table><tr><th>No.</th><th>Item</th><th>T / E (class)</th></tr><tr><td>1</td><td>Salary ₹20,00,000 (less standard deduction u/s 19)</td><td>T</td></tr><tr><td>2</td><td>Cash gift from a close friend ₹1,50,000</td><td>T</td></tr><tr><td>3</td><td>Gold ring from fiancé ₹3,00,000</td><td>T</td></tr><tr><td>4</td><td>Marriage gifts — friend ₹80,000, relative ₹60,000</td><td>E</td></tr><tr><td>4</td><td>Marriage gift from employer ₹50,000</td><td>T (salary)</td></tr><tr><td>5</td><td>Father's sister ₹50,800</td><td>E</td></tr><tr><td>6</td><td>Elder brother of husband's grandfather ₹40,000</td><td>T</td></tr><tr><td>7</td><td>Car ₹7,00,000 from ex-boyfriend</td><td>E</td></tr><tr><td>8</td><td>Flat ₹60L, SDV ₹76L → SDV &gt; 50,000 and 10%</td><td>T</td></tr><tr><td>9</td><td>Gold chain — FMV beats price by ₹42,000 (≤ 50,000)</td><td>E</td></tr><tr><td>10</td><td>₹4,000 from husband</td><td>E</td></tr><tr><td>11</td><td>1 BHK from cousin, SDV ₹20,00,000</td><td>T</td></tr><tr><td>12</td><td>Jewellery ₹80,000 from mother</td><td>E</td></tr></table><div class=\"pwx pwx-plain\"><b>In plain words</b>Car (7) is not on the list of ‘property’ (shares, jewellery, art, bullion, land…), so it isn't taxed as a gift. Item 2 + 3 + 6 are from non-relatives: 1,50,000 + 3,00,000 + 40,000 = ₹4,90,000 — above ₹50,000, so all of it is taxable. Item 8 taxable = 76L − 60L = ₹16,00,000; item 11 = ₹20,00,000.</div>",
+            "src": "Class illustration",
+            "tags": [
+              "Numerical",
+              "Important"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Dividend, Deemed Dividend, Winnings & Expenses",
+        "cards": [
+          {
+            "type": "note",
+            "title": "Flow chart — dividend",
+            "html": "<style>@container (max-width:500px){.pwf.w500 .t{width:auto;align-items:flex-start}.pwf.w500 .b0{text-align:left}.pwf.w500 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w500 .h::before{left:0;top:-4px;height:4px}.pwf.w500 .h>li{display:block;padding:6px 0 0 22px}.pwf.w500 .h>li::before,.pwf.w500 .h>li:first-child::before,.pwf.w500 .h>li:last-child::before,.pwf.w500 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w500 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w500 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w500 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w500 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}@container (max-width:550px){.pwf.w550 .t{width:auto;align-items:flex-start}.pwf.w550 .b0{text-align:left}.pwf.w550 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w550 .h::before{left:0;top:-4px;height:4px}.pwf.w550 .h>li{display:block;padding:6px 0 0 22px}.pwf.w550 .h>li::before,.pwf.w550 .h>li:first-child::before,.pwf.w550 .h>li:last-child::before,.pwf.w550 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w550 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w550 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w550 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w550 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}</style><div class=\"pwf w500\"><div class=\"t\"><div class=\"b b0\">Dividend</div><ul class=\"h\"><li><div class=\"b b1\">Indian co.<i>taxable at slab rate</i></div></li><li><div class=\"b b1\">Foreign co.<i>taxable at slab rate</i></div></li><li><div class=\"b b1\">Deemed dividend<i>taxable</i></div></li></ul></div></div><div class=\"pwf w550\"><div class=\"t\"><div class=\"b b0\">Tax on dividend</div><ul class=\"h\"><li><div class=\"b b1\">Final dividend<i>declared in AGM → taxable in that year</i></div></li><li><div class=\"b b1\">Interim dividend<i>received → taxable when received</i></div></li></ul></div></div>"
+          },
+          {
+            "type": "note",
+            "title": "Dividend & its taxability (Section 112)",
+            "html": "<p>Dividend from a domestic company or foreign company is always taxable under Income from Other Sources in the hands of the shareholder, as per slab rate.</p><p><b>Taxability (Section 112, as written in source):</b> 1. Final dividend — taxable in the year in which declared in AGM. 2. Interim / deemed dividend — taxable in the year in which it is received by shareholders.</p>"
+          },
+          {
+            "type": "note",
+            "title": "Deemed dividend — Section 2(40)",
+            "html": "<p><b>2(40)(a) — Distribution of assets.</b> If any domestic company distributes its assets to shareholders, it is treated as deemed dividend to the extent of accumulated profits (reserves), capitalised or not, of the company, and taxable in hands of shareholder.</p><p>Example (XYZ Ltd): share capital 10L, debentures 20L, reserves 10L, current liabilities 10L = 50L; fixed assets 20L + current assets 30L. Assets given to a shareholder → deemed dividend up to the reserves.</p><table><tr><th>Reserves 5.5L</th><th>1</th><th>2</th><th>3</th></tr><tr><td>Asset distributed</td><td>4L</td><td>5L</td><td>6L</td></tr><tr><td>Deemed dividend</td><td>4L</td><td>5L</td><td>5.5L</td></tr></table><p><b>2(40)(b) — Distribution of debentures / deposit certificates, etc.</b> If a domestic company distributes debentures, debenture stock, deposit certificates to any shareholders, or bonus shares to preference shareholders → deemed dividend to the extent of accumulated profits (capitalised or not).</p><p><b>2(40)(c) — Asset distribution on liquidation.</b> Distribution of assets to shareholders on liquidation → deemed dividend to the extent of accumulated profit.</p><p><b>2(40)(e) — Loan or advances by closely held company.</b> Loan or advance made by a closely held (unlisted) company can be deemed dividend (to the extent of accumulated profit):</p><table><tr><th>Loan / advance to</th><th>Condition</th></tr><tr><td>Concern: company, firm, AOP, BOI, HUF</td><td>Shareholder has substantial interest (20%)</td></tr><tr><td>Shareholder</td><td>Holding 10% or more voting power</td></tr><tr><td>Any other person</td><td>Loan for behalf or benefit of shareholder</td></tr></table><table><tr><th>Substantial interest — in the company</th><th>In firm / AOP / BOI / LLP / HUF</th></tr><tr><td>20% or more equity shareholding at any time during TY</td><td>20% or more PSR (profit-sharing ratio) at any time during TY</td></tr></table>"
+          },
+          {
+            "type": "question",
+            "q": "Winnings from lottery: ₹70,000 is credited to the bank after TDS @ 30% (e.g. a Dream11 prize of ₹1,00,000). What is taxable?",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><div class=\"pwc\"><div class=\"ln\">Gross up = 70,000 × 100/70  1,00,000</div></div><p>₹1,00,000 is taxed @ 30% (TDS 30,000 is credited against the tax). No expense or deduction is allowed against it.</p>",
+            "src": "Class illustration",
+            "tags": [
+              "Numerical",
+              "Important"
+            ]
+          },
+          {
+            "type": "note",
+            "title": "Section 94 — expenses not allowed · Section 93 — allowability",
+            "html": "<p><b>Section 94 — expenses not allowed as deduction under Income from Other Sources:</b></p><ul><li>Personal expenditure.</li><li>Any expenditure related to casual income (winnings).</li><li>Payment made to a relative to the extent unreasonable.</li><li>Cash expenditure of more than ₹10,000 in a single day to a single person.</li><li>Interest on delayed payment of income tax; payments on which TDS is not deducted, or deducted but not paid to government.</li></ul><table><tr><th>Income</th><th>Expense treatment (Sec 93)</th></tr><tr><td>Winnings</td><td>Not allowed</td></tr><tr><td>Dividend / income from UTI / MF</td><td>Not allowed</td></tr><tr><td>Exempt income</td><td>Not allowed</td></tr><tr><td>Other taxable income</td><td>Allowed</td></tr></table>"
+          },
+          {
+            "type": "note",
+            "title": "Taxation of gifts — employer and business",
+            "html": "<table><tr><th>Nature of gift</th><th>Treatment</th></tr><tr><td>(a) Gift received from employer</td><td>Taxable under the head Salary in the hands of the employee. Money — fully taxable. In kind — value of ₹15,000 or more → taxable.</td></tr><tr><td>(b) Gift due to business or profession</td><td>Taxable under the head PGBP (e.g. gift from supplier / client).</td></tr></table><p><b>Property means</b> the following assets (movable and immovable): shares &amp; securities · jewellery · drawing · painting · archaeological collection · sculptures · any other work of art · bullion · immovable property · virtual digital assets.</p><p><b>Gifts from the following are not taxable:</b></p><ol><li>Educational scholarship.</li><li>Any amount received under Sukanya Samriddhi Account Scheme (including interest).</li><li>Under will or inheritance.</li><li>In contemplation of death.</li><li>From an individual to a private trust created for the benefit of relatives of the individual.</li><li>From any local authority.</li><li>From or by any non-profit organisation (trust).</li></ol>"
+          },
+          {
+            "type": "question",
+            "q": "When is a gift taxable under Sec 92(2)(m)? Explain with the ₹50,000 rule.",
+            "a": "<p>Money received without consideration is taxable in full if the aggregate in the year exceeds ₹50,000. Specified movable property (shares, jewellery, bullion, art, VDA…) received free is taxable at aggregate FMV above ₹50,000; bought for less, the shortfall (FMV − price) is taxable if more than ₹50,000. Immovable property received free is taxable at SDV if SDV exceeds ₹50,000; bought for less, SDV − price is taxable if the gap exceeds the higher of ₹50,000 and 10% of the price.</p><p>Not taxable: from a relative, on marriage, by will / inheritance, in contemplation of death, from a local authority or a registered trust, scholarships, Sukanya Samriddhi receipts.</p>",
+            "src": "Class illustration",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "formula",
+            "title": "Other Sources — numbers to remember",
+            "items": [
+              {
+                "l": "Lottery, crossword, game shows, online games",
+                "f": "Flat 30% (no deduction, no basic exemption)",
+                "n": "Gross up net × 100/70"
+              },
+              {
+                "l": "Family pension deduction (Sec 93)",
+                "f": "Lower of 1/3 and ₹15,000 (new regime ₹25,000)",
+                "n": ""
+              },
+              {
+                "l": "Interest on enhanced compensation",
+                "f": "50% deduction u/s 93",
+                "n": "Taxed in year of receipt"
+              },
+              {
+                "l": "Post office savings interest",
+                "f": "Exempt ₹3,500 (joint ₹7,000)",
+                "n": ""
+              },
+              {
+                "l": "Gift of money / movable property",
+                "f": "Taxable if aggregate &gt; ₹50,000 (then whole amount)",
+                "n": "Relatives, marriage, will: exempt"
+              },
+              {
+                "l": "Immovable property below SDV",
+                "f": "Taxable if SDV − price &gt; higher of ₹50,000 and 10% of price",
+                "n": ""
+              },
+              {
+                "l": "Deemed dividend",
+                "f": "Only up to accumulated profits",
+                "n": "Loan: 10% voting / 20% substantial interest"
+              },
+              {
+                "l": "Gift in kind from employer",
+                "f": "Exempt below ₹15,000",
+                "n": "Salary head"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

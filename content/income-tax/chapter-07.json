@@ -1,0 +1,137 @@
+{
+  "subject": "Income Tax",
+  "unit": "Unit 4: Other Sources, Clubbing & Set-off",
+  "chapter": {
+    "id": "it-ch07",
+    "order": 7,
+    "name": "Clubbing of Income",
+    "lectures": [
+      {
+        "title": "Clubbing of Income — Sec 96 to 99",
+        "cards": [
+          {
+            "type": "note",
+            "title": "Flow chart — clubbing of income (Sec 96 to 99)",
+            "html": "<style>/*pw*/.pwf{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 16px;padding:4px 2px 10px;container-type:inline-size}.pwf ul{list-style:none;margin:0;padding:0}.pwf li{margin:0}.pwf .t{width:max-content;margin:0 auto;display:flex;flex-direction:column;align-items:center}.pwf .b{position:relative;border:1.5px solid var(--line);background:var(--panel2);border-radius:10px;padding:7px 12px;font-size:13.5px;line-height:1.45;color:var(--text);font-weight:600;max-width:240px;box-sizing:border-box}.pwf .b i{display:block;font-style:normal;font-weight:400;font-size:12.5px;color:var(--dim);margin-top:2px}.pwf .b0{border-color:var(--gold);background:var(--gold-bg);font-size:15px;padding:9px 18px;max-width:340px;text-align:center}.pwf .b1{border-color:var(--teal);background:var(--teal-bg)}.pwf .b3{background:var(--panel);font-weight:500}.pwf .h{display:flex;justify-content:center;position:relative;padding-top:14px}.pwf .h::before{content:'';position:absolute;top:0;left:50%;height:14px;border-left:2px solid var(--teal-line)}.pwf .h>li{position:relative;padding:16px 6px 0;display:flex;flex-direction:column;align-items:center}.pwf .h>li::before{content:'';position:absolute;top:0;left:0;right:0;border-top:2px solid var(--teal-line)}.pwf .h>li:first-child::before{left:50%}.pwf .h>li:last-child::before{right:50%}.pwf .h>li:only-child::before{display:none}.pwf .h>li::after{content:'';position:absolute;top:0;left:50%;height:10px;border-left:2px solid var(--teal-line)}.pwf .h>li>.b{text-align:center}.pwf .h>li>.b::before{content:'';position:absolute;top:-7px;left:50%;margin-left:-5px;border:5px solid transparent;border-top:6px solid var(--teal-line);border-bottom:0}.pwf .h>li.c>.b{align-self:stretch;max-width:none}.pwf .v{position:relative;margin:4px 0 0 12px;align-self:stretch}.pwf .v::before{content:'';position:absolute;left:0;top:-4px;height:4px;border-left:2px solid var(--teal-line)}.pwf .v>li{position:relative;padding:6px 0 0 22px}.pwf .v>li::before{content:'';position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--teal-line)}.pwf .v>li:last-child::before{bottom:auto;height:24px}.pwf .v>li::after{content:'';position:absolute;left:0;top:23px;width:14px;border-top:2px solid var(--teal-line)}.pwf .v>li>.b{display:inline-block;max-width:300px;text-align:left}.pwf .v>li>.b::before{content:'';position:absolute;left:-7px;top:12px;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}.pwn{font-size:12.5px;color:var(--dim);margin:-6px 0 14px;padding-left:10px;border-left:3px solid var(--gold-line)}.pwl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 4px;margin:10px 0 14px}.pwl .b{border:1.5px solid var(--teal);background:var(--teal-bg);border-radius:10px;padding:6px 11px;font-size:13.5px;font-weight:600;color:var(--text);line-height:1.4}.pwl .b i{display:block;font-style:normal;font-weight:400;font-size:12px;color:var(--dim)}.pwl .g{border-color:var(--gold);background:var(--gold-bg)}.pwl .a{color:var(--teal);font-weight:700;font-size:17px;padding:0 3px}.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/@container (max-width:1500px){.pwf.w1500 .t{width:auto;align-items:flex-start}.pwf.w1500 .b0{text-align:left}.pwf.w1500 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w1500 .h::before{left:0;top:-4px;height:4px}.pwf.w1500 .h>li{display:block;padding:6px 0 0 22px}.pwf.w1500 .h>li::before,.pwf.w1500 .h>li:first-child::before,.pwf.w1500 .h>li:last-child::before,.pwf.w1500 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w1500 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w1500 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w1500 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w1500 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}</style><div class=\"pwf w1500\"><div class=\"t\"><div class=\"b b0\">Clubbing of income (Sec 96 to 99)</div><ul class=\"h\"><li><div class=\"b b1\">Sec 96<i>income transferred without transferring the asset → transferor</i></div></li><li><div class=\"b b1\">Sec 97<i>revocable transfer of asset → transferor</i></div></li><li><div class=\"b b1\">Sec 99(1)(a)(i)<i>spouse's remuneration from a concern with substantial interest (20%)</i></div></li><li><div class=\"b b1\">Sec 99(1)(a)(ii)<i>asset transferred to spouse</i></div></li><li><div class=\"b b1\">Sec 99(1)(b)<i>asset transferred to son's wife</i></div></li><li><div class=\"b b1\">Sec 99(1)(c)<i>indirect transfer for spouse / son's wife · income of a minor child</i></div></li></ul></div></div><div class=\"pwx pwx-plain\"><b>In plain words</b>Clubbing means: the income is legally someone else's, but the law adds it to <i>your</i> income because you passed it (or the asset) to them to save tax.</div>"
+          },
+          {
+            "type": "question",
+            "q": "Why clubbing? Mr X has salary ₹11,00,000 and HP income ₹2,00,000. He passes the ₹2,00,000 to his sister Nimo. Compare the tax (new regime).",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><div class=\"pwc\"><div class=\"tw\"><table><tr><td>If the ₹2L is clubbed with Mr X (Sec 96) — Mr X on 13L</td><td class=\"n\">₹</td></tr><tr><td>Up to 4L</td><td class=\"n\">0</td></tr><tr><td>Next 4L @ 5%</td><td class=\"n\">20,000</td></tr><tr><td>Next 4L @ 10%</td><td class=\"n\">40,000</td></tr><tr><td>Balance 1,00,000 @ 15%</td><td class=\"n\">15,000</td></tr><tr><td>Tax</td><td class=\"n\">75,000</td></tr><tr><td>+ 4% cess</td><td class=\"n\"></td></tr></table></div></div><div class=\"pwc\"><div class=\"tw\"><table><tr><td>If it weren't clubbed — Mr X on salary 11L</td><td class=\"n\">₹</td></tr><tr><td>Up to 4L</td><td class=\"n\">0</td></tr><tr><td>Next 4L</td><td class=\"n\">20,000</td></tr><tr><td>Balance 3L</td><td class=\"n\">30,000</td></tr><tr><td style=\"padding-left:1.0em!important\">50,000</td><td class=\"n\"></td></tr><tr><td>Less: 156 rebate</td><td class=\"n\">50,000</td></tr><tr><td>Tax</td><td class=\"n\">0</td></tr><tr><td>Nimo 2L — up to 4L</td><td class=\"n\">0</td></tr></table></div></div><p>That's why the law clubs the income back with the person who gave it away.</p>",
+            "src": "Class illustration",
+            "tags": [
+              "Numerical",
+              "Important"
+            ]
+          },
+          {
+            "type": "note",
+            "title": "SEC 96 — Income transferred without transfer of asset",
+            "html": "<p>If a person <b>transfers any income without transfer of asset</b>, then such income is <b>taxable in the hands of the transferor</b>.</p><p>Transferor = the one who gives (जो देता है); transferee = the one who receives (जो लेता है).</p><div class=\"pwc\"><div class=\"tw\"><table><tr><td>Mr X: salary 5L, HP 8L, business 4L — gives the HP income (8L) to B and the business income (4L) to Y</td><td class=\"n\">₹</td></tr><tr><td>Salary</td><td class=\"n\">5L</td></tr><tr><td>HP</td><td class=\"n\">8L</td></tr><tr><td>Business</td><td class=\"n\">4L</td></tr><tr><td>Mr X's income</td><td class=\"n\">17L</td></tr></table></div></div>"
+          },
+          {
+            "type": "question",
+            "q": "Mr X transfers the rental income from his house to his wife. Rental income ₹5,00,000. He also earns salary from Reliance Ltd ₹8,00,000. Compute taxable income.",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><div class=\"pwc\"><div class=\"tw\"><table><tr><td>Mr X</td><td class=\"n\">₹</td></tr><tr><td>Salary</td><td class=\"n\">8L</td></tr><tr><td>HP (clubbed — Sec 96)</td><td class=\"n\">5L</td></tr><tr><td style=\"padding-left:1.0em!important\">13L</td><td class=\"n\"></td></tr></table></div></div><p>Wife: 0.</p>",
+            "src": "Class illustration",
+            "tags": [
+              "Numerical",
+              "Important"
+            ]
+          },
+          {
+            "type": "note",
+            "title": "SECTION 99(1)(a)(ii) — Income from assets transferred to spouse",
+            "html": "<p>If an individual transfers an asset to their spouse without consideration or for inadequate consideration, the income from that asset is included in the transferor's total income. Although the spouse receives the income, the transferor is liable to pay tax on it.</p><p><b>Important points:</b></p><ol><li><b>Husband-wife relationship</b> — the relationship of husband and wife must exist both at the time of transfer and when the income arises.</li><li><b>Agreement to live apart</b> — this provision does not apply when the asset is transferred in connection with an agreement to live apart.</li><li><b>Transfer of house property</b> — if an individual transfers house property to their spouse or minor child (other than a married daughter) without adequate consideration, the individual is treated as the <b>deemed owner</b> under Section 25. The income is taxed under Income from House Property.</li></ol><p>Board: Mr X (salary 10L) gives his wife a house worth 50L (rent 5L) → Govt → Sec 99 → the 5L is Mr X's; wife nil. Miss Anjali gets ₹1 cr from Mr Dey while engaged → relationship didn't exist at transfer → after marriage no clubbing for that asset.</p>"
+          },
+          {
+            "type": "note",
+            "title": "SECTION 99(1)(b) — Income from assets transferred to son's wife",
+            "html": "<p><b>Main rule:</b> if an individual transfers an asset to their son's wife without consideration or for inadequate consideration, the income from that asset is included in the transferor's total income. The son's wife receives the income, but the transferor pays tax on it.</p><p><b>Important condition:</b> the relationship of father-in-law or mother-in-law and daughter-in-law must exist 1. at the time the asset is transferred; and 2. at the time the income arises.</p><p>Board: Mr X → son A → A's wife gets a house (rent 10L) from Mr X → 10L clubbed with Mr X.</p>"
+          },
+          {
+            "type": "note",
+            "title": "SECTION 99(1)(c) — Indirect transfer of assets for the benefit of spouse or son's wife",
+            "html": "<p>If an individual transfers an asset to <b>another person</b> without consideration or for inadequate consideration, for the benefit of their spouse or son's wife, the income from that asset is included in the transferor's total income. The other person receives the income, but the transferor pays tax on it.</p><table><tr><th></th><th></th></tr><tr><td>Asset transferred to:</td><td>Another person</td></tr><tr><td>Benefit intended for:</td><td>Spouse or son's wife</td></tr><tr><td>Income taxable in the hands of:</td><td>Transferor</td></tr></table><p>Board: Mr X gives 20L to a friend (dost) for the benefit of Mrs A → income on 20L → Mr X.</p>"
+          },
+          {
+            "type": "note",
+            "title": "SEC 97 — Income in case of revocable transfer of asset",
+            "html": "<p>If transfer of asset is:</p><ul><li><b>Revocable → clubbing applies</b> (income taxable in hands of transferor).</li><li><b>Irrevocable</b>, or revocable only after the death of the transferee/beneficiary → <b>no clubbing</b>.</li></ul><p>Mr X transfers his house to his friend; rental income 5L; he can take it back on Holi 2028. <b>Ans:</b> rental income taxable in the hands of Mr X.</p><div class=\"pwc\"><div class=\"tw\"><table><tr><td>Board: Mr X 11L; house (rent 8L) given to Mr Z till Diwali 2028 (revocable)</td><td class=\"n\">₹</td></tr><tr><td>Mr X</td><td class=\"n\">11L</td></tr><tr><td>Rent clubbed (97)</td><td class=\"n\">8L</td></tr><tr><td style=\"padding-left:1.0em!important\">19L</td><td class=\"n\"></td></tr></table></div></div>"
+          },
+          {
+            "type": "note",
+            "title": "SECTION 99(1)(a)(i) — Spouse's remuneration from a concern in which the individual has substantial interest",
+            "html": "<p>The spouse's remuneration (salary, bonus, commission) is included in the individual's total income if both conditions are satisfied:</p><ol><li><b>Nature of income</b> — the spouse receives salary, bonus, commission or other remuneration.</li><li><b>Substantial interest</b> — the remuneration is received from a concern in which the individual has substantial interest (20%).</li></ol><p><b>Exception:</b> clubbing does not apply if the spouse receives the remuneration because of technical or professional qualifications, and the remuneration is attributable to those qualifications.</p><p><b>Both spouses have substantial interest:</b> if both husband and wife have substantial interest in the concern, both receive remuneration, and neither has the relevant qualifications, their remuneration is clubbed in the hands of the spouse whose other total income is higher. In later years clubbing continues in the hands of the same spouse; the Assessing Officer may change this.</p><table><tr><th>Substantial interest — company</th><th>Firm / AOP / BOI</th></tr><tr><td>20% or more shareholding (individual + relatives)</td><td>20% or more profit-sharing ratio (individual + relatives)</td></tr></table><p><b>Relatives:</b> spouse, mother, father, brother, sister, and lineal ascendants or descendants.</p><p>Board: Mr X (salary 11L) holds 20% in PQR Ltd (with relatives — Mr X 10% + brother 5% + wife 8% = 23%). Mrs X (2nd year fail — no qualification) gets salary 12L from PQR Ltd → clubbed: Mr X = 11L + 12L = <b>23L</b>. If Mrs X were a CA working as CA → not clubbed.</p>"
+          },
+          {
+            "type": "note",
+            "title": "SEC 99 — Income of a minor child [99(1)(c)]",
+            "html": "<p>Income of a minor child is taxable in the hands of the <b>parent whose income is more</b> before clubbing minor's income.</p><p><b>Exception:</b> in the following 3 cases minor's income is taxable in the hands of minor only:</p><ul><li>Income is due to <b>manual work</b>.</li><li>Income is due to <b>skill &amp; talent</b>.</li><li>Minor child suffering from <b>disability</b>.</li></ul><p><b>Notes:</b></p><ol><li>If minor child's income is clubbed in the hands of a parent, an exemption under Sch III of <b>₹1,500 p.a. per child</b> is allowed to the parent. This exemption is not available if the assessee pays tax as per 202(1).</li><li>Once minor's income is clubbed with one parent, it continues to be clubbed with that parent only in subsequent years. AO may club it with the other parent after giving an opportunity to be heard.</li><li>Where the marriage of the parents does not subsist (divorce), income of the minor is included in the income of the parent who maintains the minor child in the relevant TY.</li><li>Clubbing provisions are attracted even in respect of income of a <b>minor married daughter</b>.</li><li>Child in relation to an individual includes a <b>step-child</b> and an <b>adopted child</b>.</li><li>Income of a <b>major child</b> will not be clubbed as above.</li><li>In case of <b>accretion income</b>, if it is not due to the skill/talent of the minor child, it is clubbed in the hands of the parent with higher income.</li></ol>"
+          },
+          {
+            "type": "question",
+            "q": "Mr X (salary ₹18L) and Mrs X (HP income ₹2L) have two minor sons. Son 1 (13) has an FD of ₹20L @ 10% = ₹2L interest; son 2 has an FD of ₹25L @ 10% = ₹2.5L. Whose income?",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 10px}.pwc td,.pwc th{padding:4px 10px 4px 0!important}.pwc table{font-size:13px!important}}/*/pw*/</style><p class=\"flag\" style=\"margin:12px 0;padding:10px 14px;border-radius:10px;border:1px solid var(--gold-line,#e0c88f);background:var(--gold-bg,#fbf3e0);color:var(--text,#222);font-size:13.5px;line-height:1.6\"><b>⚑ Check:</b> There are two minor children, so the Schedule III exemption is ₹1,500 × 2 = ₹3,000 (clubbed income 4,47,000), not ₹1,500. (No exemption at all under the new regime.)</p><p>Mr X's income is higher → both sons' interest is clubbed with Mr X.</p><div class=\"pwc\"><div class=\"tw\"><table><tr><td>Mr X</td><td class=\"n\">₹</td></tr><tr><td>Salary</td><td class=\"n\">18L</td></tr><tr class=\"k\"><td>Income from OS — interest 2L + 2.5L</td><td class=\"n\">4.5L</td></tr><tr><td>Less: exemption</td><td class=\"n\">(1,500)</td></tr><tr><td>Clubbed income</td><td class=\"n\">4,48,500</td></tr></table></div></div><p style='font-size:12.5px;color:var(--dim)'>(Figures exactly as written in class.)</p>",
+            "src": "Class illustration",
+            "tags": [
+              "Numerical",
+              "Important"
+            ]
+          },
+          {
+            "type": "note",
+            "title": "A disabled minor's income",
+            "html": "<p>Board: Mr Vavab's son (age 6) has income of ₹2 cr — but the child is handicapped → taxed in the child's own hands (self), not clubbed.</p>"
+          },
+          {
+            "type": "note",
+            "title": "Clubbing of business income — gifted money invested by spouse or son's wife",
+            "html": "<p class=\"flag\" style=\"margin:12px 0;padding:10px 14px;border-radius:10px;border:1px solid var(--gold-line,#e0c88f);background:var(--gold-bg,#fbf3e0);color:var(--text,#222);font-size:13.5px;line-height:1.6\"><b>⚑ Unclear in the PDF:</b> The board splits the business income 20L as 20 × 20/50 = 8L and 20 × 30/50 = 12L but marks the 8L line with a cross; per the slide rule, 8L is clubbed with Mr X only in a year when the gift is part of the opening capital.</p><p>If an individual gifts money to their spouse or son's wife, and the recipient invests it in a business, the <b>proportionate business income</b> is clubbed in the hands of the individual.</p><p><b>Income to be clubbed = Business income × gifted money invested in the business ÷ total business capital on the first day of the tax year</b></p><p><b>Important:</b> clubbing applies only if the gifted money forms part of the <b>opening capital</b> of that tax year.</p><table><tr><th>Board example</th><th>Result</th></tr><tr><td>(1) Mr X gives Mrs Y ₹20L; she puts it in an FD @ 10% = 2L</td><td>2L → Mr X (Sec 99)</td></tr><tr><td>(2) Mrs Y's business: 1-4-2026 capital 30L; 1-8-2026 Mr X's gift 20L invested; income 20L</td><td>Gift not in opening capital → 2026-27: not clubbed</td></tr><tr><td>Next year opening capital 50L (20L gifted); income 20L</td><td>20L × 20/50 = 8L → Mr X; 20L × 30/50 = 12L → Mrs Y</td></tr></table>"
+          },
+          {
+            "type": "question",
+            "q": "Explain the clubbing provisions for (i) income of a spouse and (ii) income of a minor child.",
+            "a": "<p><b>(i) Spouse:</b> (a) salary/commission from a concern in which the individual has substantial interest (20%) is clubbed, unless the spouse is qualified and the pay is for that qualification — if both have substantial interest, with the spouse whose other income is higher (Sec 99(1)(a)(i)); (b) income from an asset transferred to the spouse without adequate consideration is clubbed with the transferor — not under an agreement to live apart; for a house the transferor is the deemed owner (Sec 99(1)(a)(ii), Sec 25); (c) gifted money invested in the spouse's business → proportionate income on opening capital is clubbed.</p><p><b>(ii) Minor child:</b> clubbed with the parent whose income is higher (after divorce — the parent who maintains the child), and stays with that parent; includes a minor married daughter, step-child and adopted child. Not clubbed: manual work, skill/talent, disability. The parent gets ₹1,500 per child exemption (old regime).</p>",
+            "src": "DU Hons Dec 2024 Q5 OR(b) · DU 2024 (4316) Q5 OR(b) · Prog 2024 · Prog 2025 Q5 OR(a)",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "formula",
+            "title": "Clubbing — numbers to remember",
+            "items": [
+              {
+                "l": "Substantial interest",
+                "f": "20% shares / profit share (with relatives)",
+                "n": "Spouse's pay clubbed unless qualified"
+              },
+              {
+                "l": "Minor's income",
+                "f": "With the parent whose income is higher",
+                "n": "Not: manual work, skill, disability"
+              },
+              {
+                "l": "Exemption per minor child",
+                "f": "₹1,500 a year (Schedule III)",
+                "n": "Not in new regime"
+              },
+              {
+                "l": "Business income clubbed",
+                "f": "Income × gifted money in opening capital ÷ opening capital",
+                "n": ""
+              },
+              {
+                "l": "Revocable transfer (Sec 97)",
+                "f": "Clubbed with transferor",
+                "n": "Irrevocable — not clubbed"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
