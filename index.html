@@ -1183,7 +1183,7 @@ h1.chTitle{animation:riseIn .5s cubic-bezier(.22,1,.36,1) backwards; animation-d
   animation:fadeIn .3s ease}
 #guide[hidden]{display:none}
 .gCard{width:100%; max-width:440px; background:var(--panel); border:1px solid var(--line);
-  border-radius:calc(var(--r) + 6px); box-shadow:0 30px 90px rgba(0,0,0,.6); overflow:hidden;
+  border-radius:calc(var(--r) + 6px); box-shadow:0 30px 90px rgba(0,0,0,.6); overflow:hidden auto; max-height:calc(100vh - 44px); max-height:calc(100dvh - 44px); -webkit-overflow-scrolling:touch;
   animation:riseIn .5s cubic-bezier(.22,1,.36,1)}
 .gTrack{height:3px; background:var(--panel3)}
 .gTrack i{display:block; height:3px; background:var(--teal); width:0;
@@ -3253,36 +3253,8 @@ const GUIDE=[
    k:'Do a quick <b>Export backup</b> now and then — it\'s your notes and progress in one file.'}
 ];
 const APP_VERSION='1.14';
-const WHATS_NEW=[
-  'iPhone and Safari: new chapters now always arrive. Safari gives a site very little storage, and once it was full new chapters were quietly dropped — now the notes move to a bigger store on this device, and your ticks, stars and highlights stay where they were.',
-  'Exam prep: a 🎯 Exam prep chapter in Income Tax — the paper pattern, what past papers ask again and again, must-know / likely / low-chance topics, answers to write, practice sums and a 2-day plan you can tick off.',
-  'Inside the notes: “In plain words” boxes under the hard lines, links that jump to where a point was taught in another chapter, and must-know marks. Settings ▸ Claude’s additions hides them.',
-  'Subject map: all of Income Tax on one big chart — every chapter connected, in the order tax is worked out. Open it from the sidebar (🗺 IT map) or the subject overview. It grows as chapters are added.',
-  'On the map: tap any box to read the notes behind it, Test me hides the details so you can recall them, and Print makes a poster from A4 up to chart-paper size.',
-  'A Charts tab in every chapter shows all its flow charts on one page.',
-  'Notes update themselves: new and corrected chapters download when you open the app, or come back to it, with a connection. Your ticks, stars and highlights stay. Settings ▸ Notes sync.',
-  'The AI features are gone (Import PDF, AI answers, ✨ Generate questions, Paper Predictor). The app no longer talks to any AI service or uses an API key.',
-  'Wide screens: cards fill the whole screen in columns. Settings ▸ Layout lets you pick Auto, 1, 2 or 3.',
-  'Phones: bigger buttons for your thumb, a proper search icon, and nothing floating over what you’re reading.',
-  'A ⚑ To check tab in a chapter collects everything flagged for you to confirm against the lecture.'
-];
-function showWhatsNew(){
-  const g=$('#guide');
-  let seen=null; try{ seen=localStorage.getItem('pw-seen-version'); }catch(e){ return; }
-  if(seen===APP_VERSION) return;
-  try{ localStorage.setItem('pw-seen-version',APP_VERSION); }catch(e){}
-  /* someone opening it for the first time gets the tour instead */
-  let guideSeen=null; try{ guideSeen=localStorage.getItem('pw-guide-seen'); }catch(e){}
-  if(!guideSeen) return;
-  $('#gDots').innerHTML='';
-  $('#gTrack').innerHTML='<i style="width:100%"></i>';
-  $('#gBody').innerHTML='<span class="gEmoji">✨</span><div class="gTitle">What\u2019s new in <em>Paperweight</em></div>'+
-    '<ul class="gList">'+WHATS_NEW.map(t=>'<li>'+t+'</li>').join('')+'</ul>';
-  $('#gNext').textContent='Got it';
-  $('#gSkip').style.visibility='hidden';
-  $('#gNext').onclick=()=>g.setAttribute('hidden','');
-  g.removeAttribute('hidden');
-}
+/* The "What's new" sheet is gone (user, 30 Nov 2026: too long, and on a phone its button
+   was off the screen). Updates just arrive; nothing pops up. */
 function showGuide(force){
   if(!force){ try{ if(localStorage.getItem('pw-guide-seen')===GUIDE_VERSION) return; }catch(e){ return; } }
   let i=0; const g=$('#guide');
@@ -3799,7 +3771,7 @@ function bootView(){
   }
   if(!ch) ch=allChapters(cur.sub)[0]||null;
   openChapter(ch,(state.view&&state.view.tab)||'notes',true);
-  showGuide(false); showWhatsNew();
+  showGuide(false);
   if(location.hash==='#map'){ const s=subjectMap(cur.sub)?cur.sub:DATA.subjects.find(x=>subjectMap(x)); if(s) openMap(s); }
   setTimeout(()=>syncContent(),400);         // after the first paint, never in its way
 }
