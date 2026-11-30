@@ -3,7 +3,7 @@
  "map": {
   "id": "it-map",
   "title": "Income Tax — the whole subject",
-  "about": "Built from each chapter's master chart, in the order Chapter 1 works tax out. Dashed boxes are still to come.",
+  "about": "Built from each chapter's master chart, in the order Chapter 1 works tax out. 🎯 = must know for the exam. Dashed boxes are still to come (business/PGBP notes not added yet).",
   "root": {
    "t": "Income Tax",
    "d": "Total income × Rate of tax = Tax",
@@ -49,14 +49,16 @@
        "d": "individual · HUF · company · firm · AOP/BOI · local authority · AJP",
        "ref": [
         "it-ch01-l0-8"
-       ]
+       ],
+       "g": "B"
       },
       {
        "t": "Assessed in the tax year itself",
        "d": "shipping NR · leaving India · AOP/BOI for an event · transfer to avoid tax · discontinued business",
        "ref": [
         "it-ch01-l0-19"
-       ]
+       ],
+       "g": "A"
       }
      ],
      "dir": "h"
@@ -79,21 +81,24 @@
          "ref": [
           "it-ch02-l0-1",
           "it-ch02-l0-3"
-         ]
+         ],
+         "g": "A"
         },
         {
          "t": "Exception",
          "d": "Indian origin visitor · crew member · job abroad → only BC1 (Indian income > 15L → 120 days + 365)",
          "ref": [
           "it-ch02-l0-2"
-         ]
+         ],
+         "g": "A"
         },
         {
          "t": "Additional conditions 6(13)",
          "d": "AC1 resident 2 of last 10 years · AC2 730 days in last 7 years",
          "ref": [
           "it-ch02-l0-4"
-         ]
+         ],
+         "g": "A"
         },
         {
          "t": "Status",
@@ -101,14 +106,16 @@
          "ref": [
           "it-ch02-l0-5",
           "it-ch02-l1-1"
-         ]
+         ],
+         "g": "A"
         },
         {
          "t": "Deemed resident",
          "d": "Indian citizen · tax nowhere · Indian income > 15L → RNOR",
          "ref": [
           "it-ch02-l3-1"
-         ]
+         ],
+         "g": "A"
         }
        ],
        "ref": [
@@ -121,14 +128,16 @@
        "d": "control & management in India → resident · Karta's AC → ROR / RNOR",
        "ref": [
         "it-ch02-l3-2"
-       ]
+       ],
+       "g": "C"
       },
       {
        "t": "Company",
        "d": "Indian company / management in India → resident (no ROR / RNOR)",
        "ref": [
         "it-ch02-l3-3"
-       ]
+       ],
+       "g": "C"
       },
       {
        "t": "Scope of total income",
@@ -149,14 +158,16 @@
        "ref": [
         "it-ch02-l2-0",
         "it-ch02-l2-1"
-       ]
+       ],
+       "g": "A"
       },
       {
        "t": "Gifts",
        "d": "marriage ✗ · relative ✗ · non-relative above 50,000 → fully taxable",
        "ref": [
         "it-ch02-l2-3"
-       ]
+       ],
+       "g": "A"
       }
      ],
      "dir": "h"
@@ -254,7 +265,8 @@
              ],
              "ref": [
               "it-ch04-l2-1"
-             ]
+             ],
+             "g": "A"
             }
            ]
           },
@@ -317,7 +329,8 @@
              ],
              "ref": [
               "it-ch04-l6-2"
-             ]
+             ],
+             "g": "A"
             },
             {
              "t": "Motor car",
@@ -336,14 +349,16 @@
              ],
              "ref": [
               "it-ch04-l7-1"
-             ]
+             ],
+             "g": "B"
             },
             {
              "t": "Other asset",
              "d": "laptop/computer exempt · ER owned 10% cost · rented → rent",
              "ref": [
               "it-ch04-l7-3"
-             ]
+             ],
+             "g": "B"
             }
            ]
           },
@@ -353,7 +368,8 @@
            "ref": [
             "it-ch04-l8-1",
             "it-ch04-l8-2"
-           ]
+           ],
+           "g": "B"
           },
           {
            "t": "Services provided",
@@ -363,7 +379,8 @@
              "d": "tea/soft drink exempt · remote area exempt · wine/beer taxable · food ≤ ₹200 per meal exempt",
              "ref": [
               "it-ch04-l8-3"
-             ]
+             ],
+             "g": "B"
             },
             {
              "t": "Gift",
@@ -377,7 +394,8 @@
              "d": "≤ 20,000 exempt · for disease exempt · interest free → SBI rate (1st day of TY) · ER rate < SBI → difference taxable · ≥ SBI → nil · month-end outstanding",
              "ref": [
               "it-ch04-l9-1"
-             ]
+             ],
+             "g": "B"
             },
             {
              "t": "Medical",
@@ -391,7 +409,8 @@
              "d": "new regime taxable · old: rail 1st AC / air economy / AC bus · ₹30 per km if no transport · India only",
              "ref": [
               "it-ch04-l10-1"
-             ]
+             ],
+             "g": "C"
             },
             {
              "t": "Education",
@@ -405,7 +424,8 @@
              "d": "official & records → not taxable",
              "ref": [
               "it-ch04-l10-3"
-             ]
+             ],
+             "g": "C"
             },
             {
              "t": "Domestic services",
@@ -449,7 +469,8 @@
              "ref": [
               "it-ch04-l5-2",
               "it-ch04-l4-3"
-             ]
+             ],
+             "g": "B"
             },
             {
              "t": "URPF",
@@ -489,7 +510,8 @@
            ],
            "ref": [
             "it-ch04-l11-3"
-           ]
+           ],
+           "g": "A"
           },
           {
            "t": "Pension",
@@ -509,7 +531,8 @@
            ],
            "ref": [
             "it-ch04-l12-2"
-           ]
+           ],
+           "g": "A"
           },
           {
            "t": "Leave encashment",
@@ -525,7 +548,8 @@
            ],
            "ref": [
             "it-ch04-l13-1"
-           ]
+           ],
+           "g": "A"
           }
          ],
          "ref": [
@@ -582,7 +606,8 @@
            "d": "real, or deemed (spouse, minor child, impartible estate, co-op member, possession, 12-year right)",
            "ref": [
             "it-ch03-l0-2"
-           ]
+           ],
+           "g": "C"
           }
          ],
          "ref": [
@@ -615,7 +640,8 @@
          ],
          "ref": [
           "it-ch03-l0-4"
-         ]
+         ],
+         "g": "A"
         },
         {
          "t": "Situations",
@@ -637,7 +663,8 @@
          "ref": [
           "it-ch03-l2-0",
           "it-ch03-l2-1"
-         ]
+         ],
+         "g": "A"
         },
         {
          "t": "Deductions",
@@ -653,12 +680,14 @@
            "ref": [
             "it-ch03-l3-1",
             "it-ch03-l4-0"
-           ]
+           ],
+           "g": "A"
           }
          ],
          "ref": [
           "it-ch03-l3-0"
-         ]
+         ],
+         "g": "B"
         },
         {
          "t": "Arrears & unrealised rent",
@@ -666,7 +695,8 @@
          "ref": [
           "it-ch03-l5-0",
           "it-ch03-l5-1"
-         ]
+         ],
+         "g": "A"
         }
        ]
       },
@@ -680,32 +710,168 @@
       },
       {
        "t": "Capital Gains",
-       "d": "sale of gold, shares… · own chapter later (Unit 3)",
-       "later": true,
+       "d": "sale of gold, shares, land · Sec 67–91, 196–198",
+       "ch": "it-ch06",
        "ref": [
-        "it-ch01-l1-1",
-        "it-ch01-l1-8"
+        "it-ch06-l8-0"
        ],
+       "dir": "h",
        "kids": [
         {
-         "t": "Rates already taught (Ch 1)",
-         "d": "196 STCG shares 20% · 197 LTCG other 12.5% · 198 LTCG shares 12.5% (above 1.25L)",
-         "ch": "it-ch01",
+         "t": "Basics",
+         "d": "Sec 67 charge · capital asset 2(22) · transfer 2(109)",
+         "kids": [
+          {
+           "t": "Not capital assets",
+           "d": "stock in trade · personal movables (except jewellery, art, drawings…) · rural agricultural land · gold bonds",
+           "ref": [
+            "it-ch06-l0-4"
+           ]
+          }
+         ],
          "ref": [
-          "it-ch01-l1-8",
-          "it-ch01-l2-3"
+          "it-ch06-l0-2",
+          "it-ch06-l0-5"
          ]
+        },
+        {
+         "t": "Long or short",
+         "d": "listed shares / MF / ZCB > 12 months · others > 24 months",
+         "ref": [
+          "it-ch06-l1-0"
+         ]
+        },
+        {
+         "t": "Computation",
+         "d": "sale − selling exp = NSC − COA − COI = gain − exemption",
+         "kids": [
+          {
+           "t": "COA special",
+           "d": "before 1-4-2001 → FMV 2001 · gift/will → previous owner's cost · bonus nil · goodwill self-made nil · depreciable → WDV (always short term)",
+           "ref": [
+            "it-ch06-l4-0",
+            "it-ch06-l1-6",
+            "it-ch06-l1-7"
+           ],
+           "g": "B"
+          },
+          {
+           "t": "Advance forfeited",
+           "d": "before 1-4-2014 → less from COA · after → Other Sources",
+           "ref": [
+            "it-ch06-l1-8"
+           ],
+           "g": "B"
+          },
+          {
+           "t": "SDV (Sec 78)",
+           "d": "SDV taken if > 110% of price",
+           "ref": [
+            "it-ch06-l3-2"
+           ],
+           "g": "B"
+          },
+          {
+           "t": "Special cases",
+           "d": "insurance — year of receipt · stock-in-trade — FMV on conversion, taxed when sold · compulsory acquisition — year of receipt",
+           "ref": [
+            "it-ch06-l2-1",
+            "it-ch06-l2-3",
+            "it-ch06-l3-0"
+           ],
+           "g": "C"
+          }
+         ],
+         "ref": [
+          "it-ch06-l1-1"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Exemptions",
+         "d": "82 house→house · 83 agri land→agri land · 85 land/building→bonds (6 months, 50L) · 86 any asset→house (proportionate)",
+         "ref": [
+          "it-ch06-l5-0",
+          "it-ch06-l5-1",
+          "it-ch06-l5-4",
+          "it-ch06-l5-6",
+          "it-ch06-l5-8"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Tax",
+         "d": "STCG shares 20% (196) · LTCG 12.5% (197/198) · land/building before 23-7-2024 → lower of 12.5% and 20% with indexation · CII 2026-27 = 384",
+         "ref": [
+          "it-ch06-l6-1",
+          "it-ch06-l6-2"
+         ],
+         "g": "A"
         }
-       ]
+       ],
+       "g": "A"
       },
       {
        "t": "Other Sources",
-       "d": "FD interest, lottery… · own chapter later (Unit 4)",
-       "later": true,
+       "d": "FD interest, lottery, gifts, dividend",
+       "ch": "it-ch09",
        "ref": [
-        "it-ch01-l1-1"
+        "it-ch09-l2-0"
        ],
+       "dir": "h",
        "kids": [
+        {
+         "t": "Meaning",
+         "d": "income not taxed under the other four heads",
+         "ref": [
+          "it-ch09-l0-1"
+         ]
+        },
+        {
+         "t": "Incomes",
+         "d": "dividend · winnings 30% · interest · family pension (1/3 or 15,000/25,000) · rent of other assets · director fees · keyman (others) · advance forfeited after 1-4-2014",
+         "ref": [
+          "it-ch09-l0-2",
+          "it-ch09-l0-3",
+          "it-ch09-l0-4"
+         ],
+         "g": "B"
+        },
+        {
+         "t": "Gifts 92(2)(m)",
+         "d": "money > 50,000 → all taxable · movable property FMV > 50,000 · land/building SDV gap > 50,000 and 10%",
+         "kids": [
+          {
+           "t": "Exempt",
+           "d": "relatives · marriage · will / inheritance · local authority · trust",
+           "ref": [
+            "it-ch09-l0-6",
+            "it-ch09-l1-5"
+           ]
+          }
+         ],
+         "ref": [
+          "it-ch09-l0-5",
+          "it-ch09-l0-6"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Dividend",
+         "d": "final → year of AGM · interim → when received · deemed dividend 2(40) up to accumulated profits",
+         "ref": [
+          "it-ch09-l1-1",
+          "it-ch09-l1-2"
+         ],
+         "g": "C"
+        },
+        {
+         "t": "Expenses",
+         "d": "no deduction against winnings, dividend, exempt income · cash > 10,000 ✗",
+         "ref": [
+          "it-ch09-l1-4"
+         ]
+        },
         {
          "t": "From Salaries (Ch 4)",
          "d": "family pension · interest on employee's own URPF contribution",
@@ -715,7 +881,116 @@
           "it-ch04-l5-3"
          ]
         }
-       ]
+       ],
+       "g": "A"
+      },
+      {
+       "t": "Clubbing — others' income added to yours",
+       "d": "Sec 96–99 · before the heads are totalled",
+       "ch": "it-ch07",
+       "ref": [
+        "it-ch07-l0-0",
+        "it-ch07-l1-0"
+       ],
+       "dir": "h",
+       "kids": [
+        {
+         "t": "96",
+         "d": "income transferred without the asset → transferor",
+         "ref": [
+          "it-ch07-l0-2"
+         ],
+         "g": "B"
+        },
+        {
+         "t": "97",
+         "d": "revocable transfer → transferor · irrevocable → no clubbing",
+         "ref": [
+          "it-ch07-l0-7"
+         ],
+         "g": "B"
+        },
+        {
+         "t": "Spouse",
+         "d": "99(1)(a)(i) pay from concern with 20% substantial interest (unless qualified) · 99(1)(a)(ii) asset transferred free",
+         "ref": [
+          "it-ch07-l0-8",
+          "it-ch07-l0-4"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Son's wife",
+         "d": "99(1)(b) asset transferred · 99(1)(c) indirect transfer",
+         "ref": [
+          "it-ch07-l0-5",
+          "it-ch07-l0-6"
+         ]
+        },
+        {
+         "t": "Minor child",
+         "d": "parent with higher income · ₹1,500 per child (old) · not: manual work, skill, disability",
+         "ref": [
+          "it-ch07-l0-9"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Business",
+         "d": "income × gifted money in opening capital ÷ opening capital",
+         "ref": [
+          "it-ch07-l0-12"
+         ],
+         "g": "B"
+        }
+       ],
+       "g": "A"
+      },
+      {
+       "t": "Set-off & carry forward of losses",
+       "d": "Sec 108–115 · after the heads, before GTI",
+       "ch": "it-ch08",
+       "ref": [
+        "it-ch08-l0-0",
+        "it-ch08-l1-0"
+       ],
+       "dir": "h",
+       "kids": [
+        {
+         "t": "Intra-head 108",
+         "d": "loss of one source vs another source, same head",
+         "ref": [
+          "it-ch08-l0-1"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Inter-head 109",
+         "d": "against other heads · HP loss max 2,00,000 (old only) · business loss not vs salary",
+         "ref": [
+          "it-ch08-l0-3"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Exceptions",
+         "d": "speculation only vs speculation · LTCL only vs LTCG · STCL vs STCG/LTCG · race horses · lottery losses never",
+         "ref": [
+          "it-ch08-l0-2",
+          "it-ch08-l0-5"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Carry forward",
+         "d": "HP 8 yrs · CG 8 yrs · business 8 yrs · speculation 4 · race horses 4 · specified unlimited · unabsorbed depreciation unlimited",
+         "ref": [
+          "it-ch08-l0-4"
+         ],
+         "g": "A"
+        }
+       ],
+       "g": "A"
       }
      ],
      "dir": "h"
@@ -731,12 +1006,83 @@
      "kids": [
       {
        "t": "Deductions (Chapter VIII)",
-       "d": "own chapter later (Unit 5) · so far: deduction u/s 123 (Ch 4)",
-       "later": true,
+       "d": "Sec 122–154 · old regime",
+       "ch": "it-ch05",
        "ref": [
-        "it-ch01-l1-2",
-        "it-ch04-l5-2"
-       ]
+        "it-ch05-l3-0"
+       ],
+       "dir": "h",
+       "kids": [
+        {
+         "t": "Rules",
+         "d": "only up to GTI · not against LTCG / STCG u/s 196 / lottery · old regime (new: only 124(1)/(2), 125(2), 146)",
+         "ref": [
+          "it-ch05-l0-2"
+         ]
+        },
+        {
+         "t": "Investments 123",
+         "d": "max 1,50,000 · LIC (10–20% of SA) · PPF · NSC · ELSS · tuition · loan principal · own NPS",
+         "ref": [
+          "it-ch05-l0-4",
+          "it-ch05-l0-6",
+          "it-ch05-l0-7"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Pension & Agniveer",
+         "d": "124(1) employer NPS 10%/14% · 124(3) extra 50,000 · 125 Agnipath 100%",
+         "ref": [
+          "it-ch05-l1-1",
+          "it-ch05-l1-3"
+         ],
+         "g": "B"
+        },
+        {
+         "t": "Health",
+         "d": "126 mediclaim 25,000 / 50,000 + parents · 127 dependant with disability 75,000 / 1,25,000 · 128 specified disease 40,000 / 1,00,000 · 154 self disabled",
+         "ref": [
+          "it-ch05-l1-4",
+          "it-ch05-l1-5",
+          "it-ch05-l1-7",
+          "it-ch05-l1-6"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Loans",
+         "d": "129 education interest 8 years · 130 house 50,000 · 131 house 1,50,000 · 132 EV 1,50,000",
+         "ref": [
+          "it-ch05-l1-10",
+          "it-ch05-l1-11",
+          "it-ch05-l1-12",
+          "it-ch05-l1-13"
+         ],
+         "g": "C"
+        },
+        {
+         "t": "Donations 133",
+         "d": "100% / 50% · no limit or 10% of ATI · cash > 2,000 ✗ · in kind ✗",
+         "ref": [
+          "it-ch05-l2-1",
+          "it-ch05-l2-0"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Others",
+         "d": "134 rent paid (lowest of 3) · 136/137 political parties · 151/152 royalty 3,00,000 · 153 interest 10,000 / senior 50,000 · 146 additional employees 30%",
+         "ref": [
+          "it-ch05-l2-4",
+          "it-ch05-l2-8",
+          "it-ch05-l2-7",
+          "it-ch05-l2-9"
+         ],
+         "g": "B"
+        }
+       ],
+       "g": "A"
       },
       {
        "t": "Round off (Sec 516)",
@@ -816,6 +1162,7 @@
        "ref": [
         "it-ch01-l3-0"
        ],
+       "g": "B",
        "dir": "h"
       },
       {
@@ -837,6 +1184,7 @@
        "ref": [
         "it-ch01-l4-0"
        ],
+       "g": "C",
        "dir": "h"
       },
       {
@@ -861,7 +1209,55 @@
        "ref": [
         "it-ch01-l5-0"
        ],
+       "g": "C",
        "dir": "h"
+      },
+      {
+       "t": "Agricultural income",
+       "d": "exempt, but partially integrated for the rate",
+       "ch": "it-ch10",
+       "ref": [
+        "it-ch10-l0-0",
+        "it-ch10-l1-0"
+       ],
+       "dir": "h",
+       "kids": [
+        {
+         "t": "Meaning 2(5)",
+         "d": "rent from agri land in India · cultivation + sale of produce · farm building · nursery",
+         "ref": [
+          "it-ch10-l0-1",
+          "it-ch10-l0-2",
+          "it-ch10-l0-3",
+          "it-ch10-l0-4",
+          "it-ch10-l0-6"
+         ],
+         "g": "B"
+        },
+        {
+         "t": "Not agricultural",
+         "d": "poultry · land used for parking · buy-and-sell of plants · foreign land (Other Sources)",
+         "ref": [
+          "it-ch10-l0-2"
+         ]
+        },
+        {
+         "t": "Partial integration",
+         "d": "tax(non-agri + agri) − tax(basic exemption + agri) · when agri > 5,000 and non-agri > basic exemption",
+         "ref": [
+          "it-ch10-l0-7"
+         ],
+         "g": "A"
+        },
+        {
+         "t": "Composite",
+         "d": "tea 60/40 · rubber 65/35 · coffee 75/25",
+         "ref": [
+          "it-ch10-l0-11"
+         ]
+        }
+       ],
+       "g": "A"
       }
      ],
      "dir": "h"
@@ -927,6 +1323,30 @@
         "it-ch04-l5-2",
         "it-ch04-l4-2"
        ]
+      },
+      {
+       "t": "Deductions (Ch VIII)",
+       "d": "new regime: none except employer NPS 124(1)/(2), Agniveer 125(2), Sec 146",
+       "ch": "it-ch05",
+       "ref": [
+        "it-ch05-l0-2"
+       ]
+      },
+      {
+       "t": "House-property loss",
+       "d": "old: set off against other heads up to 2,00,000 · new: not against other heads",
+       "ch": "it-ch08",
+       "ref": [
+        "it-ch08-l0-2"
+       ]
+      },
+      {
+       "t": "Minor child exemption",
+       "d": "₹1,500 per child — old regime only",
+       "ch": "it-ch07",
+       "ref": [
+        "it-ch07-l0-9"
+       ]
       }
      ],
      "dir": "h"
@@ -942,21 +1362,6 @@
       {
        "t": "Incomes which do not form part of total income",
        "d": "Unit 1",
-       "later": true
-      },
-      {
-       "t": "Clubbing of income",
-       "d": "Unit 4",
-       "later": true
-      },
-      {
-       "t": "Set off / carry forward of losses",
-       "d": "Unit 4",
-       "later": true
-      },
-      {
-       "t": "Agricultural income",
-       "d": "Unit 5",
        "later": true
       },
       {

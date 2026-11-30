@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-11-30T03:16:18Z",
+ "updated": "2026-11-30T03:18:18Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -63,8 +63,8 @@
    "unit": "Unit 5: Deductions & Agricultural Income",
    "name": "Deductions from Gross Total Income (Sec 122–154)",
    "file": "income-tax/chapter-05.json",
-   "hash": "fe8d0b60de1e3142",
-   "bytes": 60530
+   "hash": "87503d012cb0407f",
+   "bytes": 63785
   },
   {
    "id": "it-ch06",
@@ -72,8 +72,8 @@
    "unit": "Unit 3: Business & Capital Gains",
    "name": "Capital Gains",
    "file": "income-tax/chapter-06.json",
-   "hash": "e782d7da6d787b87",
-   "bytes": 124215
+   "hash": "51240bbc6f7cd044",
+   "bytes": 128075
   },
   {
    "id": "it-ch07",
@@ -81,8 +81,8 @@
    "unit": "Unit 4: Other Sources, Clubbing & Set-off",
    "name": "Clubbing of Income",
    "file": "income-tax/chapter-07.json",
-   "hash": "dd709262974a00d9",
-   "bytes": 25611
+   "hash": "02ec11ef6923a186",
+   "bytes": 28073
   },
   {
    "id": "it-ch08",
@@ -90,8 +90,8 @@
    "unit": "Unit 4: Other Sources, Clubbing & Set-off",
    "name": "Set-off and Carry Forward of Losses",
    "file": "income-tax/chapter-08.json",
-   "hash": "b590ddbf1c7502ce",
-   "bytes": 20275
+   "hash": "d70b3de4b683fda4",
+   "bytes": 22601
   },
   {
    "id": "it-ch09",
@@ -99,8 +99,8 @@
    "unit": "Unit 4: Other Sources, Clubbing & Set-off",
    "name": "Income from Other Sources",
    "file": "income-tax/chapter-09.json",
-   "hash": "671a8d98921b8ff3",
-   "bytes": 32677
+   "hash": "8744e7631323cbe6",
+   "bytes": 35349
   },
   {
    "id": "it-ch10",
@@ -108,8 +108,8 @@
    "unit": "Unit 5: Deductions & Agricultural Income",
    "name": "Agricultural Income",
    "file": "income-tax/chapter-10.json",
-   "hash": "ca691cf9b7f9007f",
-   "bytes": 30380
+   "hash": "b4419e6153871d1a",
+   "bytes": 32572
   },
   {
    "id": "ma-ch01",
@@ -125,13 +125,19 @@
   {
    "subject": "Income Tax",
    "file": "income-tax/map.json",
-   "hash": "0fa62d8d538e9aa2",
-   "bytes": 25525,
+   "hash": "a5bff266e65d9630",
+   "bytes": 36671,
    "chapters": [
     "it-ch01",
     "it-ch02",
     "it-ch04",
-    "it-ch03"
+    "it-ch03",
+    "it-ch06",
+    "it-ch09",
+    "it-ch07",
+    "it-ch08",
+    "it-ch05",
+    "it-ch10"
    ]
   }
  ]
