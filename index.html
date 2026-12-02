@@ -1684,7 +1684,7 @@ function indexSubject(sub){
   sortUnits(sub);
   let cn=0;
   sub.units.forEach((u,ui)=>u.chapters.forEach((ch,ci)=>{
-    ch.sub=sub; ch.unit=u; ch.no=/-ch00$/.test(ch.id)?0:++cn;   // ch00 = exam prep: unnumbered, so Ch 1… keep their numbers
+    ch.sub=sub; ch.unit=u; ch.no=(/-ch00$/.test(ch.id)||/^Unit 0\b/.test(u.name||''))?0:++cn;   // exam prep + anything else in "Unit 0" (the memory sheet): unnumbered, so Ch 1… keep their numbers
     ch.lectures.forEach((lec,li)=>{
       /* numbered within the chapter (Lec 1, 2, …), like the lecture PDFs —
          a running count across the subject made Salaries start at "Lec 20".
