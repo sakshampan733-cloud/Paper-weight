@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-02T11:19:05Z",
+ "updated": "2026-12-02T11:44:56Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -18,8 +18,8 @@
    "unit": "Unit 0: Exam prep",
    "name": "🎯 Exam prep — start here",
    "file": "income-tax/chapter-00.json",
-   "hash": "138a5e037bd52271",
-   "bytes": 352042
+   "hash": "c5eccbae1559dafc",
+   "bytes": 374591
   },
   {
    "id": "it-ch01",
@@ -54,8 +54,8 @@
    "unit": "Unit 2: Salaries & House Property",
    "name": "Income under the head Salaries",
    "file": "income-tax/chapter-04.json",
-   "hash": "324ef9193b209e56",
-   "bytes": 365263
+   "hash": "48a901cf77a6b8c3",
+   "bytes": 364852
   },
   {
    "id": "it-ch05",
@@ -125,8 +125,8 @@
   {
    "subject": "Income Tax",
    "file": "income-tax/map.json",
-   "hash": "63521218d4609fed",
-   "bytes": 36671,
+   "hash": "8eab8051feafc2e2",
+   "bytes": 36673,
    "chapters": [
     "it-ch01",
     "it-ch02",
