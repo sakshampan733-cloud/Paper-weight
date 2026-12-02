@@ -518,6 +518,11 @@ body.cols-2 .lecCards{columns:380px 2; column-gap:18px}
 body.cols-3 .lecCards{columns:300px 3; column-gap:18px}
 .lecCards>.card{break-inside:avoid; -webkit-column-break-inside:avoid; page-break-inside:avoid}
 .lecCards>.card.span{column-span:all; -webkit-column-span:all}
+/* a lecture with tap-to-open points (the teacher's sums) reads in one column. Newspaper columns
+   re-balance on every height change, so opening a point threw whole cards into the other column
+   and you lost the question you were on. One column: opening a point only pushes down what's below. */
+body .lecCards.stack{columns:auto}
+.lecCards.stack>.card{max-width:940px}
 body.cols-auto .qList{display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,max(520px,calc((100% - 36px)/3))),1fr)); column-gap:18px; align-items:start}
 body.cols-2 .qList{display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,max(380px,calc((100% - 18px)/2))),1fr)); column-gap:18px; align-items:start}
 body.cols-3 .qList{display:grid; grid-template-columns:repeat(auto-fill,minmax(min(100%,max(300px,calc((100% - 36px)/3))),1fr)); column-gap:18px; align-items:start}
@@ -2677,6 +2682,8 @@ function renderMain(){
   m.querySelectorAll('.lecCards>.card').forEach(c=>{
     if([...c.querySelectorAll('.pwf')].some(p=>+((p.className.match(/\bw(\d+)\b/)||[])[1]||0)>=760)) c.classList.add('span');
   });
+  /* …and a lecture with tap-to-open points (<details>) stays in one column, so opening one never moves the cards */
+  m.querySelectorAll('.lecCards').forEach(lc=>{ if(lc.querySelector('details')) lc.classList.add('stack'); });
   upgradeBlocks(m);                              // before highlights, so they re-find the same text
   bindStars(m);
   applyHighlights(m);

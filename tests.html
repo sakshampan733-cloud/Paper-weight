@@ -784,6 +784,34 @@ test('1.14 — the notes are asked for next to the app, so a copy under /Paper-w
   assert(evJSON(cw, 'return !!findChapter("rel1");'), 'the chapter did not arrive');
 });
 
+/* ─────────────────────────── 2 Dec 2026: tap-to-open points don't throw cards around ─────────────────────────── */
+test('Opening a tap-to-open point on a wide screen never moves a card to the other column', async ()=>{
+  const cw=await loadApp();
+  const fw=document.getElementById('frameWrap'), fr=document.getElementById('app');
+  fw.style.width='1700px'; fr.style.width='1700px';
+  try{
+    // 6 sums with tap-to-open points; the last one's answer is long enough to re-balance newspaper columns
+    seedNotesChapter(cw, {lectures:1, notes:6, html:'<p>Q text</p>'+('<details><summary>(i) a point</summary><div class="pwtap"><p>'+'Concept text. '.repeat(40)+'</p></div></details>').repeat(4)});
+    const r=evJSON(cw, `
+      state.sideHid=true; applySide(); setCols('2'); openChapter(cur.ch,'notes',true);
+      const cards=[...document.querySelectorAll('.lecCards>.card')];
+      const at=()=>cards.map(c=>{ const b=c.getBoundingClientRect(); return Math.round(b.left)+','+Math.round(b.top+scrollY); });
+      const before=at();
+      cards[1].querySelectorAll('details').forEach(d=>d.open=true);   // open every point in sum 2
+      document.body.offsetHeight;
+      const after=at();
+      return { stack:document.querySelector('.lecCards').classList.contains('stack'),
+               lefts:[...new Set(before.map(p=>p.split(',')[0]))].length,
+               movedLeft:before.filter((p,i)=>p.split(',')[0]!==after[i].split(',')[0]).length,
+               aboveMoved:before.slice(0,2).some((p,i)=>p!==after[i]) };
+    `);
+    assert(r.stack, 'a lecture with tap-to-open points should read in one column');
+    assertEq(r.lefts, 1, 'cards should sit in one column');
+    assertEq(r.movedLeft, 0, 'no card may jump sideways when a point opens');
+    assert(!r.aboveMoved, 'the card you opened (and the ones above it) must stay where they were');
+  } finally { fw.style.width=''; fr.style.width=''; }
+});
+
 /* ─────────────────────────── runner ─────────────────────────── */
 
 async function run(){
