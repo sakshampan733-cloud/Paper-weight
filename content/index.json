@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-03T20:07:32Z",
+ "updated": "2026-12-03T20:11:31Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -144,8 +144,8 @@
    "unit": "Unit 0: Exam prep",
    "name": "🔥 Final revision — read this in the morning",
    "file": "income-tax/chapter-14.json",
-   "hash": "948d757f3c39cd8c",
-   "bytes": 54083
+   "hash": "3ad6ea5ab69f5a23",
+   "bytes": 54913
   },
   {
    "id": "ma-ch01",
