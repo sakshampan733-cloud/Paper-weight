@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-04T11:04:13Z",
+ "updated": "2026-12-04T17:12:02Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -18,8 +18,8 @@
    "unit": "Unit 0: Start here",
    "name": "🎯 Start here — what to learn tonight",
    "file": "finance-for-everyone/chapter-00.json",
-   "hash": "442617acfc6efabf",
-   "bytes": 18906
+   "hash": "205787f65b5019ae",
+   "bytes": 19372
   },
   {
    "id": "ffe-ch01",
@@ -27,8 +27,8 @@
    "unit": "Unit 1: 🔥 Learn these",
    "name": "🔥 Round 1 — the 9 most-asked answers",
    "file": "finance-for-everyone/chapter-01.json",
-   "hash": "4c6e30853285eb16",
-   "bytes": 90630
+   "hash": "eb479304178840d6",
+   "bytes": 101756
   },
   {
    "id": "ffe-ch02",
@@ -36,8 +36,8 @@
    "unit": "Unit 1: 🔥 Learn these",
    "name": "🔥 Short notes — the 5 asked twice",
    "file": "finance-for-everyone/chapter-02.json",
-   "hash": "7f6c24f15aaf209a",
-   "bytes": 15560
+   "hash": "25a701bb1038104f",
+   "bytes": 17247
   },
   {
    "id": "ffe-ch03",
@@ -45,8 +45,8 @@
    "unit": "Unit 1: 🔥 Learn these",
    "name": "🔥 Round 2 — 5 more answers",
    "file": "finance-for-everyone/chapter-03.json",
-   "hash": "79f5f71c40a78425",
-   "bytes": 39883
+   "hash": "e1ebb86ba87d3ef7",
+   "bytes": 44627
   },
   {
    "id": "ffe-ch04",
@@ -72,8 +72,8 @@
    "unit": "Unit 0: Start here",
    "name": "🧠 Numbers sheet — read before you sleep",
    "file": "finance-for-everyone/chapter-06.json",
-   "hash": "5c5256c0c94fd71f",
-   "bytes": 11359
+   "hash": "b323961abaf6a662",
+   "bytes": 13893
   },
   {
    "id": "it-ch00",
