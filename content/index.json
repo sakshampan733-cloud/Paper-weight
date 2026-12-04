@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-03T20:48:16Z",
+ "updated": "2026-12-04T11:04:13Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -12,6 +12,69 @@
   }
  },
  "chapters": [
+  {
+   "id": "ffe-ch00",
+   "subject": "Finance for Everyone",
+   "unit": "Unit 0: Start here",
+   "name": "🎯 Start here — what to learn tonight",
+   "file": "finance-for-everyone/chapter-00.json",
+   "hash": "442617acfc6efabf",
+   "bytes": 18906
+  },
+  {
+   "id": "ffe-ch01",
+   "subject": "Finance for Everyone",
+   "unit": "Unit 1: 🔥 Learn these",
+   "name": "🔥 Round 1 — the 9 most-asked answers",
+   "file": "finance-for-everyone/chapter-01.json",
+   "hash": "4c6e30853285eb16",
+   "bytes": 90630
+  },
+  {
+   "id": "ffe-ch02",
+   "subject": "Finance for Everyone",
+   "unit": "Unit 1: 🔥 Learn these",
+   "name": "🔥 Short notes — the 5 asked twice",
+   "file": "finance-for-everyone/chapter-02.json",
+   "hash": "7f6c24f15aaf209a",
+   "bytes": 15560
+  },
+  {
+   "id": "ffe-ch03",
+   "subject": "Finance for Everyone",
+   "unit": "Unit 1: 🔥 Learn these",
+   "name": "🔥 Round 2 — 5 more answers",
+   "file": "finance-for-everyone/chapter-03.json",
+   "hash": "79f5f71c40a78425",
+   "bytes": 39883
+  },
+  {
+   "id": "ffe-ch04",
+   "subject": "Finance for Everyone",
+   "unit": "Unit 2: 💤 Only if you have time",
+   "name": "💤 9 more answers (asked once)",
+   "file": "finance-for-everyone/chapter-04.json",
+   "hash": "7298d47d831526d5",
+   "bytes": 58227
+  },
+  {
+   "id": "ffe-ch05",
+   "subject": "Finance for Everyone",
+   "unit": "Unit 2: 💤 Only if you have time",
+   "name": "💤 11 more short notes (asked once)",
+   "file": "finance-for-everyone/chapter-05.json",
+   "hash": "65848ba24265e5ca",
+   "bytes": 23706
+  },
+  {
+   "id": "ffe-ch06",
+   "subject": "Finance for Everyone",
+   "unit": "Unit 0: Start here",
+   "name": "🧠 Numbers sheet — read before you sleep",
+   "file": "finance-for-everyone/chapter-06.json",
+   "hash": "5c5256c0c94fd71f",
+   "bytes": 11359
+  },
   {
    "id": "it-ch00",
    "subject": "Income Tax",
