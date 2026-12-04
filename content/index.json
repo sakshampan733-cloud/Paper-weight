@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-04T17:16:35Z",
+ "updated": "2026-12-04T17:18:59Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -18,8 +18,8 @@
    "unit": "Unit 0: Start here",
    "name": "🎯 Start here — what to learn tonight",
    "file": "finance-for-everyone/chapter-00.json",
-   "hash": "205787f65b5019ae",
-   "bytes": 19372
+   "hash": "2a3ef7c232036188",
+   "bytes": 19985
   },
   {
    "id": "ffe-ch01",
@@ -72,8 +72,17 @@
    "unit": "Unit 0: Start here",
    "name": "🧠 Numbers sheet — read before you sleep",
    "file": "finance-for-everyone/chapter-06.json",
-   "hash": "b323961abaf6a662",
-   "bytes": 13893
+   "hash": "25f6f0984c56017e",
+   "bytes": 13925
+  },
+  {
+   "id": "ffe-ch07",
+   "subject": "Finance for Everyone",
+   "unit": "Unit 2: 💤 Only if you have time",
+   "name": "📒 Also in your class notes (never asked)",
+   "file": "finance-for-everyone/chapter-07.json",
+   "hash": "e383d6b72447bd61",
+   "bytes": 17872
   },
   {
    "id": "it-ch00",
