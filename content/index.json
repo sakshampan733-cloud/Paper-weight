@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-04T17:12:02Z",
+ "updated": "2026-12-04T17:16:35Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -54,8 +54,8 @@
    "unit": "Unit 2: 💤 Only if you have time",
    "name": "💤 9 more answers (asked once)",
    "file": "finance-for-everyone/chapter-04.json",
-   "hash": "7298d47d831526d5",
-   "bytes": 58227
+   "hash": "e9f920a6f5567cd8",
+   "bytes": 67986
   },
   {
    "id": "ffe-ch05",
@@ -63,8 +63,8 @@
    "unit": "Unit 2: 💤 Only if you have time",
    "name": "💤 11 more short notes (asked once)",
    "file": "finance-for-everyone/chapter-05.json",
-   "hash": "65848ba24265e5ca",
-   "bytes": 23706
+   "hash": "7418151979b9d12d",
+   "bytes": 27205
   },
   {
    "id": "ffe-ch06",
