@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-06T13:56:14Z",
+ "updated": "2026-12-06T22:08:37Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -18,8 +18,8 @@
    "unit": "Unit 0: Start here",
    "name": "🎯 Start here — paper, videos, plan",
    "file": "business-economics/chapter-00.json",
-   "hash": "eea672fd6c18e535",
-   "bytes": 35562
+   "hash": "800d87f9746325e3",
+   "bytes": 36205
   },
   {
    "id": "be-ch01",
@@ -54,8 +54,8 @@
    "unit": "Unit 4: Market Structure",
    "name": "📝 Unit 4 past questions — markets",
    "file": "business-economics/chapter-04.json",
-   "hash": "9c8dc43162ae3447",
-   "bytes": 52257
+   "hash": "47e78541c060a1ea",
+   "bytes": 52281
   },
   {
    "id": "be-ch05",
@@ -70,28 +70,28 @@
    "id": "be-ch06",
    "subject": "Business Economics",
    "unit": "Unit 0: Start here",
-   "name": "📖 Tonight ① — read after the Unit 1 videos",
+   "name": "📖 Unit 1 — simple notes",
    "file": "business-economics/chapter-06.json",
-   "hash": "169015a180050b84",
-   "bytes": 71665
+   "hash": "a77b0c122671c92a",
+   "bytes": 98847
   },
   {
    "id": "be-ch07",
    "subject": "Business Economics",
    "unit": "Unit 0: Start here",
-   "name": "📖 Tonight ② — read after the Unit 2 videos",
+   "name": "📖 Unit 2 — simple notes",
    "file": "business-economics/chapter-07.json",
-   "hash": "ab003a6b453df90b",
-   "bytes": 48618
+   "hash": "903b17b744aa5b1d",
+   "bytes": 87029
   },
   {
    "id": "be-ch08",
    "subject": "Business Economics",
    "unit": "Unit 0: Start here",
-   "name": "📖 Monday — read after the Unit 3, 4, 5 videos",
+   "name": "📖 Units 3, 4, 5 — simple notes",
    "file": "business-economics/chapter-08.json",
-   "hash": "d512f8a53d64665f",
-   "bytes": 82684
+   "hash": "3feb04504e9cf781",
+   "bytes": 221345
   },
   {
    "id": "ffe-ch00",
