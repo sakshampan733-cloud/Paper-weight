@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-06T13:46:17Z",
+ "updated": "2026-12-06T13:50:22Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -74,6 +74,15 @@
    "file": "business-economics/chapter-06.json",
    "hash": "169015a180050b84",
    "bytes": 71665
+  },
+  {
+   "id": "be-ch07",
+   "subject": "Business Economics",
+   "unit": "Unit 0: Start here",
+   "name": "📖 Tonight ② — read after the Unit 2 videos",
+   "file": "business-economics/chapter-07.json",
+   "hash": "ab003a6b453df90b",
+   "bytes": 48618
   },
   {
    "id": "ffe-ch00",
