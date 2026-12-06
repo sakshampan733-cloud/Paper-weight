@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-04T17:18:59Z",
+ "updated": "2026-12-06T11:47:02Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -12,6 +12,60 @@
   }
  },
  "chapters": [
+  {
+   "id": "be-ch00",
+   "subject": "Business Economics",
+   "unit": "Unit 0: Start here",
+   "name": "🎯 Start here — paper, videos, plan",
+   "file": "business-economics/chapter-00.json",
+   "hash": "355699721cebcb67",
+   "bytes": 35439
+  },
+  {
+   "id": "be-ch01",
+   "subject": "Business Economics",
+   "unit": "Unit 1: Introduction to Business Economics",
+   "name": "📝 Unit 1 past questions — demand, supply, elasticity",
+   "file": "business-economics/chapter-01.json",
+   "hash": "da1e998a02b1aa22",
+   "bytes": 34215
+  },
+  {
+   "id": "be-ch02",
+   "subject": "Business Economics",
+   "unit": "Unit 2: Consumer Behaviour",
+   "name": "📝 Unit 2 past questions — indifference curves",
+   "file": "business-economics/chapter-02.json",
+   "hash": "cb8ec6326b92ca52",
+   "bytes": 33086
+  },
+  {
+   "id": "be-ch03",
+   "subject": "Business Economics",
+   "unit": "Unit 3: Production and Cost",
+   "name": "📝 Unit 3 past questions — production & cost",
+   "file": "business-economics/chapter-03.json",
+   "hash": "0c66031db8cf796c",
+   "bytes": 32992
+  },
+  {
+   "id": "be-ch04",
+   "subject": "Business Economics",
+   "unit": "Unit 4: Market Structure",
+   "name": "📝 Unit 4 past questions — markets",
+   "file": "business-economics/chapter-04.json",
+   "hash": "9c8dc43162ae3447",
+   "bytes": 52257
+  },
+  {
+   "id": "be-ch05",
+   "subject": "Business Economics",
+   "unit": "Unit 5: Contemporary Issues and Applications",
+   "name": "📝 Unit 5 past questions — applications",
+   "file": "business-economics/chapter-05.json",
+   "hash": "c4d2b6a2b02b3525",
+   "bytes": 20192
+  },
   {
    "id": "ffe-ch00",
    "subject": "Finance for Everyone",
