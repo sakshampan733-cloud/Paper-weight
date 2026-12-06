@@ -751,6 +751,30 @@ test('1.13 — plan tick boxes remember their state; Claude\'s additions can be 
   assert(h.hidden && h.flag, 'Hide should hide the plain-words box');
 });
 
+test('1.15 — after a link, Back (pill or browser) returns to the same spot, tap-to-open answers still open', async ()=>{
+  const cw=await loadApp();
+  const wait=ms=>new Promise(r=>setTimeout(r,ms));
+  const tall='<p>'+'long text '.repeat(900)+'</p>';
+  ev(cw, `sessionStorage.removeItem('pw-back'); backStack.length=0;
+    applyImportPayload(${JSON.stringify(chFile('bk1',[{type:'note',title:'Other',html:tall},{type:'note',title:'Target',html:tall}]))});
+    applyImportPayload(${JSON.stringify(chFile('bk2',[{type:'note',title:'First',html:tall},{type:'note',title:'From here',html:'<details><summary>Answer</summary>'+tall+'<p><a data-goto="bk1-l0-1">go</a></p></details>'},{type:'note',title:'Last',html:tall}]))});
+    const c=findChapter('bk2'); cur.sub=c.sub; openChapter(c,'notes',true);`);
+  for(const how of ['pill','browser']){
+    const was=evJSON(cw, `const a=document.querySelector('#main a[data-goto="bk1-l0-1"]'); a.closest('details').open=true; a.scrollIntoView({block:'center',behavior:'instant'});
+      const top=Math.round(a.getBoundingClientRect().top); a.click(); return {top};`);
+    await wait(200);
+    const at=evJSON(cw, `const t=document.querySelector('[data-cid="bk1-l0-1"]').getBoundingClientRect().top, b=document.getElementById('goBack');
+      return {ch:cur.ch.id, top:t, vh:innerHeight, pill:b.classList.contains('show'), txt:b.textContent};`);
+    assertEq(at.ch,'bk1','link opens the target'); assert(at.top>=0&&at.top<at.vh/2,'a long card should start at its title, got '+at.top);
+    assert(at.pill&&at.txt.includes('From here'),'Back pill should name the card: '+at.txt);
+    ev(cw, how==='pill' ? `document.getElementById('goBack').click();` : `history.back();`);
+    await wait(400);
+    const b=evJSON(cw, `const a=document.querySelector('#main a[data-goto="bk1-l0-1"]'); return {ch:cur.ch.id, open:!!a&&a.closest('details').open, top:a?Math.round(a.getBoundingClientRect().top):-1, pill:document.getElementById('goBack').classList.contains('show'), left:backStack.length};`);
+    assertEq(b.ch,'bk2',how+': back to the chapter'); assert(b.open,how+': the answer should still be open');
+    assert(Math.abs(b.top-was.top)<=3,how+': same spot, was '+was.top+' now '+b.top); assert(!b.pill&&b.left===0,how+': pill gone');
+  }
+});
+
 /* ─────────────────────────── 1.14: notes outgrow localStorage (Safari's 5 MB) ─────────────────────────── */
 test('1.14 — when localStorage is full, chapters move to IndexedDB and come back after a reload', async ()=>{
   let cw=await loadApp();

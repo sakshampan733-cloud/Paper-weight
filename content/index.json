@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-06T22:29:03Z",
+ "updated": "2026-12-06T22:48:12Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -18,8 +18,8 @@
    "unit": "Unit 0: Start here",
    "name": "🎯 About the paper",
    "file": "business-economics/chapter-00.json",
-   "hash": "4e68ae4d4e1ceaff",
-   "bytes": 32818
+   "hash": "b94259d9993b49e3",
+   "bytes": 33155
   },
   {
    "id": "be-ch01",
@@ -27,8 +27,8 @@
    "unit": "Unit 1: Introduction to Business Economics",
    "name": "📝 Unit 1 past questions + answers — demand, supply, elasticity",
    "file": "business-economics/chapter-01.json",
-   "hash": "b9e893bc8b9d2705",
-   "bytes": 101693
+   "hash": "b1df0ee8a1a3c972",
+   "bytes": 105270
   },
   {
    "id": "be-ch02",
@@ -36,8 +36,8 @@
    "unit": "Unit 2: Consumer Behaviour",
    "name": "📝 Unit 2 past questions + answers — indifference curves",
    "file": "business-economics/chapter-02.json",
-   "hash": "2d5e0285331a5cb6",
-   "bytes": 107064
+   "hash": "0e50d1d1715e7e56",
+   "bytes": 110335
   },
   {
    "id": "be-ch03",
@@ -45,8 +45,8 @@
    "unit": "Unit 3: Production and Cost",
    "name": "📝 Unit 3 past questions + answers — production & cost",
    "file": "business-economics/chapter-03.json",
-   "hash": "603c780217644ecb",
-   "bytes": 103675
+   "hash": "913dd9538cc7d643",
+   "bytes": 106310
   },
   {
    "id": "be-ch04",
@@ -54,8 +54,8 @@
    "unit": "Unit 4: Market Structure",
    "name": "📝 Unit 4 past questions + answers — markets",
    "file": "business-economics/chapter-04.json",
-   "hash": "8b27c7dc25842c25",
-   "bytes": 138811
+   "hash": "ad481a81c2b473a0",
+   "bytes": 141790
   },
   {
    "id": "be-ch05",
@@ -63,8 +63,8 @@
    "unit": "Unit 5: Contemporary Issues and Applications",
    "name": "📝 Unit 5 past questions + answers — applications",
    "file": "business-economics/chapter-05.json",
-   "hash": "04d21428ce4253e4",
-   "bytes": 47208
+   "hash": "f66b1117fdd51676",
+   "bytes": 48721
   },
   {
    "id": "be-ch06",
@@ -72,8 +72,8 @@
    "unit": "Unit 0: Start here",
    "name": "📖 Unit 1 — simple notes",
    "file": "business-economics/chapter-06.json",
-   "hash": "cacd0f5652bedd64",
-   "bytes": 80995
+   "hash": "6741751096f34f23",
+   "bytes": 81332
   },
   {
    "id": "be-ch07",
@@ -81,8 +81,8 @@
    "unit": "Unit 0: Start here",
    "name": "📖 Unit 2 — simple notes",
    "file": "business-economics/chapter-07.json",
-   "hash": "a036ccac3c4eb18d",
-   "bytes": 71096
+   "hash": "a0afa67af40292b1",
+   "bytes": 71433
   },
   {
    "id": "be-ch08",
@@ -90,8 +90,8 @@
    "unit": "Unit 0: Start here",
    "name": "📖 Units 3, 4, 5 — simple notes",
    "file": "business-economics/chapter-08.json",
-   "hash": "25f35ba0ce2ef466",
-   "bytes": 181789
+   "hash": "b671405337309bf8",
+   "bytes": 182126
   },
   {
    "id": "be-ch09",
@@ -99,8 +99,8 @@
    "unit": "Unit 0: Start here",
    "name": "✅ PYQ answers to memorise",
    "file": "business-economics/chapter-09.json",
-   "hash": "aed5d7251dd6599d",
-   "bytes": 337675
+   "hash": "07b8506170b47fe1",
+   "bytes": 350302
   },
   {
    "id": "ffe-ch00",

@@ -476,7 +476,13 @@ h1.chTitle{font-family:var(--disp); font-size:34px; font-weight:600; letter-spac
   .lecNav::-webkit-scrollbar{display:none}
   .lecJump{max-width:220px; flex-shrink:0}
 }
-@media print{ .lecNav,.lecQs,.lecQonly,#toTop{display:none!important} }
+/* 1.15: "← Back" after following a link in the notes; sits between ↑ and the paper stack */
+#goBack{position:fixed; left:50%; transform:translateX(-50%); bottom:calc(18px + env(safe-area-inset-bottom)); z-index:45; display:none; align-items:center; gap:8px;
+  max-width:min(440px, calc(100vw - 166px)); height:44px; padding:0 16px; border-radius:99px; background:var(--teal); color:var(--bg); font-size:14.5px; font-weight:700; white-space:nowrap; box-shadow:0 8px 26px rgba(0,0,0,.35)}
+#goBack.show{display:flex}
+#goBack span{min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-weight:500}
+body.hlmode #goBack{bottom:calc(84px + env(safe-area-inset-bottom))}
+@media print{ .lecNav,.lecQs,.lecQonly,#toTop,#goBack{display:none!important} }
 
 /* ── phones & touch: thumb-sized targets, nothing on top of the reading ── */
 @media (pointer:coarse){
@@ -1168,6 +1174,7 @@ const DATA = { subjects: [
 .crumb{animation:fadeIn .45s ease backwards}
 h1.chTitle{animation:riseIn .5s cubic-bezier(.22,1,.36,1) backwards; animation-delay:.03s}
 .card{animation:riseIn .52s cubic-bezier(.22,1,.36,1) backwards}
+body.jumped #main *{animation:none!important}   /* following a link or going back: land on the text, no fade-in */
 .card:nth-of-type(1){animation-delay:.05s}.card:nth-of-type(2){animation-delay:.10s}
 .card:nth-of-type(3){animation-delay:.15s}.card:nth-of-type(4){animation-delay:.20s}
 .card:nth-of-type(5){animation-delay:.24s}.card:nth-of-type(6){animation-delay:.28s}
@@ -2316,10 +2323,11 @@ function questionCard(cd,i){
 
 /* ── chapter view ── */
 function openChapter(ch,tab,noSave){
+  document.body.classList.remove('jumped');
   if(ch!==cur.ch) cur.qFilter=null;            // a lecture filter belongs to one chapter
   cur.ch=ch; cur.tab=tab||'notes';
   if(!noSave){ state.view=(ch&&ch.id)?{sub:cur.sub.id,ch:ch.id,tab:cur.tab}:null; save(); }
-  renderSubjTabs(); renderSidebar(); renderMain();
+  renderSubjTabs(); renderSidebar(); renderMain(); drawBack();
 }
 function settingsHTML(){
   const chapters=(state.content||[]).map(en=>{
@@ -2692,15 +2700,21 @@ function renderMain(){
 }
 
 /* ── jump (palette / quiz review) ── */
+function topbarH(){ const t=document.querySelector('header'); return t?Math.max(0,t.getBoundingClientRect().bottom):0; }
+function scrollToY(el,y){ scrollTo({top:scrollY+el.getBoundingClientRect().top-y,behavior:'instant'}); }
+function nowAndNextFrame(fn){ document.body.classList.add('jumped'); fn(); requestAnimationFrame(fn); }      // again once charts have been fitted
 function jumpTo(cd){
   const tab=cd.type==='question'?'questions':cd.type==='formula'?'formulas':'notes';
   cur.sub=cd.lec.ch.sub;
   openChapter(cd.lec.ch,tab);
-  requestAnimationFrame(()=>{
-    const el=document.querySelector(`[data-cid="${cd.id}"]`);
-    if(el){ el.scrollIntoView({block:'center'}); if(cd.type==='question') el.classList.add('open');
-      el.classList.add('hl'); setTimeout(()=>el.classList.remove('hl'),1800); }
+  const el=document.querySelector(`#main [data-cid="${cd.id}"]`);
+  if(!el) return;
+  if(cd.type==='question') el.classList.add('open');
+  nowAndNextFrame(()=>{
+    if(el.offsetHeight>innerHeight*.6) scrollToY(el,topbarH()+20);      // a long card starts at its title
+    else el.scrollIntoView({block:'center',behavior:'instant'});
   });
+  el.classList.add('hl'); setTimeout(()=>el.classList.remove('hl'),1800);
 }
 
 /* ── command palette ── */
@@ -2904,9 +2918,67 @@ document.addEventListener('click',e=>{
   e.preventDefault(); e.stopPropagation();
   const cd=CARDS[a.dataset.goto];
   if(!cd){ toast('That part of the notes isn’t on this device yet — it arrives with the next notes update.'); return; }
-  if(typeof mapCur!=='undefined'&&mapCur) closeMap();
+  rememberSpot(a,cd);
   jumpTo(cd);
 },true);
+
+/* ── 1.15: back to where you were after following a link ──
+   Each link remembers its spot and adds one browser-history step, so the ← Back pill, the browser's
+   back button and the phone's back swipe all return to the same place instead of leaving the app.
+   Kept in sessionStorage so a reload doesn't lose the way back. */
+let backStack=(function(){ try{ return JSON.parse(sessionStorage.getItem('pw-back'))||[]; }catch(e){ return []; } })();
+function saveBack(){ try{ sessionStorage.setItem('pw-back',JSON.stringify(backStack)); }catch(e){} drawBack(); }
+function rememberSpot(a,cd){
+  const sp={sub:cur.sub&&cur.sub.id, ch:cur.ch&&cur.ch.id?cur.ch.id:cur.ch, tab:cur.tab, to:cd.lec.ch.id, y:scrollY, name:(cur.ch&&cur.ch.name)||''};
+  if(typeof mapCur!=='undefined'&&mapCur){ sp.map=mapCur.sub.id; sp.name='the map'; closeMap(); }
+  else{
+    const card=a.closest('[data-cid]');
+    if(card){
+      const from=CARDS[card.dataset.cid];
+      sp.cid=card.dataset.cid; sp.name=(from&&(from.title||from.q))||sp.name;
+      sp.link=[...card.querySelectorAll('a[data-goto]')].indexOf(a); sp.top=a.getBoundingClientRect().top;
+      sp.open=[...card.querySelectorAll('details')].map((d,i)=>d.open?i:-1).filter(i=>i>=0);
+      sp.q=card.classList.contains('open');
+    }
+  }
+  backStack.push(sp);
+  try{ history.scrollRestoration='manual'; history.pushState({pwBack:backStack.length},''); }catch(e){}
+  saveBack();
+}
+function restoreSpot(n){
+  const sp=backStack[n]; if(!sp) return;
+  backStack.length=n; saveBack();
+  if(typeof mapCur!=='undefined'&&mapCur) closeMap();
+  const sub=DATA.subjects.find(s=>s.id===sp.sub); if(sub) cur.sub=sub;
+  openChapter(findChapter(sp.ch)||(typeof sp.ch==='string'&&['weak','settings'].includes(sp.ch)?sp.ch:null), sp.tab);
+  if(sp.map){ const ms=DATA.subjects.find(s=>s.id===sp.map); if(ms){ openMap(ms); return; } }
+  const card=sp.cid&&document.querySelector(`#main [data-cid="${CSS.escape(sp.cid)}"]`);
+  if(card){
+    if(sp.q) card.classList.add('open');
+    const ds=card.querySelectorAll('details'); (sp.open||[]).forEach(i=>{ if(ds[i]) ds[i].open=true; });
+    card.classList.add('hl'); setTimeout(()=>card.classList.remove('hl'),1800);
+  }
+  const a=card&&card.querySelectorAll('a[data-goto]')[sp.link];
+  nowAndNextFrame(()=>{
+    if(a) scrollToY(a,sp.top); else if(card) scrollToY(card,topbarH()+20); else scrollTo({top:sp.y,behavior:'instant'});
+  });
+  try{ if(!backStack.length) history.scrollRestoration='auto'; }catch(e){}
+}
+function drawBack(){
+  let b=document.getElementById('goBack'); const sp=backStack[backStack.length-1];
+  const on=!!(sp&&cur.ch&&cur.ch.id===sp.to);          // only while you're in the chapter the link opened
+  if(!b){
+    if(!on) return;
+    b=document.createElement('button'); b.id='goBack'; b.type='button'; document.body.appendChild(b);
+    b.onclick=()=>{ const n=backStack.length; if(history.state&&history.state.pwBack===n) history.back(); else restoreSpot(n-1); };
+  }
+  b.classList.toggle('show',on);
+  if(on){ b.innerHTML=`← Back<span>${esc(sp.name)}</span>`; b.setAttribute('aria-label','Back to '+sp.name); }
+}
+window.addEventListener('popstate',e=>{
+  const n=(e.state&&e.state.pwBack)||0;
+  if(n<backStack.length) restoreSpot(n);                // going forward again does nothing
+});
 function setTheme(t){
   state.theme=(t==='light'||t==='dark')?t:'auto';
   save(); applyTheme();
@@ -3259,7 +3331,7 @@ const GUIDE=[
    h:'<b>Settings</b> (the ⋯ menu, or the sidebar) has your theme, export a full backup, load a demo chapter to look around, and manage subjects. That corner stack? One sheet per chapter you add.',
    k:'Do a quick <b>Export backup</b> now and then — it\'s your notes and progress in one file.'}
 ];
-const APP_VERSION='1.14';
+const APP_VERSION='1.15';
 /* The "What's new" sheet is gone (user, 30 Nov 2026: too long, and on a phone its button
    was off the screen). Updates just arrive; nothing pops up. */
 function showGuide(force){
@@ -3599,14 +3671,14 @@ function openMap(sub){
   $('#mapWrap').classList.add('show'); document.body.style.overflow='hidden';
   mapClosePanel(); mapPrintToggle(false);
   mapRender(); mapFit('start');
-  try{ if(location.hash!=='#map') history.replaceState(null,'','#map'); }catch(e){}
+  try{ if(location.hash!=='#map') history.replaceState(history.state,'','#map'); }catch(e){}
 }
 function closeMap(){
   if(!mapCur) return;
   mapClosePanel(); mapPrintToggle(false);
   $('#mapWrap').classList.remove('show'); document.body.style.overflow='';
   mapCur=null;
-  try{ if(location.hash==='#map') history.replaceState(null,'',location.pathname+location.search); }catch(e){}
+  try{ if(location.hash==='#map') history.replaceState(history.state,'',location.pathname+location.search); }catch(e){}
   const d=document; if(d.fullscreenElement||d.webkitFullscreenElement){ try{ (d.exitFullscreen||d.webkitExitFullscreen).call(d); }catch(e){} }
 }
 function mapOpenPanel(n,box){
