@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-06T11:47:02Z",
+ "updated": "2026-12-06T11:48:24Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -36,8 +36,8 @@
    "unit": "Unit 2: Consumer Behaviour",
    "name": "📝 Unit 2 past questions — indifference curves",
    "file": "business-economics/chapter-02.json",
-   "hash": "cb8ec6326b92ca52",
-   "bytes": 33086
+   "hash": "5e34c27f6e53832d",
+   "bytes": 33083
   },
   {
    "id": "be-ch03",
