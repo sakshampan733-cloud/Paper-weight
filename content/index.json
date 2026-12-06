@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-06T11:48:24Z",
+ "updated": "2026-12-06T13:46:17Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -18,8 +18,8 @@
    "unit": "Unit 0: Start here",
    "name": "🎯 Start here — paper, videos, plan",
    "file": "business-economics/chapter-00.json",
-   "hash": "355699721cebcb67",
-   "bytes": 35439
+   "hash": "eea672fd6c18e535",
+   "bytes": 35562
   },
   {
    "id": "be-ch01",
@@ -27,8 +27,8 @@
    "unit": "Unit 1: Introduction to Business Economics",
    "name": "📝 Unit 1 past questions — demand, supply, elasticity",
    "file": "business-economics/chapter-01.json",
-   "hash": "da1e998a02b1aa22",
-   "bytes": 34215
+   "hash": "82601c9acbdd3285",
+   "bytes": 34200
   },
   {
    "id": "be-ch02",
@@ -65,6 +65,15 @@
    "file": "business-economics/chapter-05.json",
    "hash": "c4d2b6a2b02b3525",
    "bytes": 20192
+  },
+  {
+   "id": "be-ch06",
+   "subject": "Business Economics",
+   "unit": "Unit 0: Start here",
+   "name": "📖 Tonight ① — read after the Unit 1 videos",
+   "file": "business-economics/chapter-06.json",
+   "hash": "169015a180050b84",
+   "bytes": 71665
   },
   {
    "id": "ffe-ch00",
