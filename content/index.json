@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-10T09:06:23Z",
+ "updated": "2026-12-10T09:10:41Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -351,8 +351,8 @@
    "unit": "Unit 4",
    "name": "Decision Making — Special Orders, Make or Buy, Key Factor & Product Mix",
    "file": "management-accounting/chapter-06.json",
-   "hash": "175613b9f53f51eb",
-   "bytes": 62564
+   "hash": "2ebebd7eeffc2790",
+   "bytes": 62931
   }
  ],
  "maps": [
