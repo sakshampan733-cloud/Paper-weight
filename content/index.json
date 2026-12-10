@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-10T08:20:40Z",
+ "updated": "2026-12-10T08:58:29Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -315,8 +315,8 @@
    "unit": "Unit 1",
    "name": "CVP Analysis — Contribution, P/V Ratio, Break-even Point & Margin of Safety",
    "file": "management-accounting/chapter-01.json",
-   "hash": "12ebaa42a5532073",
-   "bytes": 70559
+   "hash": "f48881687c3e8431",
+   "bytes": 55231
   },
   {
    "id": "ma-ch02",
@@ -326,6 +326,15 @@
    "file": "management-accounting/chapter-02.json",
    "hash": "4607038a69bcd92a",
    "bytes": 51061
+  },
+  {
+   "id": "ma-ch03",
+   "subject": "Management Accounting",
+   "unit": "Unit 2",
+   "name": "Standard Costing — Material, Labour, Overhead & Sales Variances",
+   "file": "management-accounting/chapter-03.json",
+   "hash": "589bd645866993e7",
+   "bytes": 129629
   },
   {
    "id": "ma-ch04",
