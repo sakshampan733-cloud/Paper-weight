@@ -212,16 +212,6 @@
               "Numerical",
               "Important"
             ]
-          },
-          {
-            "type": "question",
-            "q": "What is break-even analysis? State its assumptions.",
-            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>Break-even analysis finds the sales that just cover all costs, and shows how profit changes as sales move. It only works on a few simplifying assumptions.</p></div><ul><li><b>Meaning:</b> the study of cost, volume and profit to find the level of sales with no profit and no loss, and the profit or loss at other levels.</li><li><b>Assumptions:</b> every cost splits cleanly into fixed and variable; fixed cost stays the same at every level; selling price and variable cost per unit stay the same; one product or a constant sales mix; production equals sales (no change in stock); efficiency and prices don't change in the period.</li><li><b>Limitations:</b> these assumptions rarely hold for long, so it is a rough guide for short-term planning.</li></ul>",
-            "src": "✍️ Theory",
-            "tags": [
-              "Theory",
-              "Important"
-            ]
           }
         ]
       },
@@ -257,7 +247,7 @@
           {
             "type": "note",
             "title": "★ Chapter map — how everything connects",
-            "html": "<style>@container (max-width:850px){.pwf.w850 .t{width:auto;align-items:flex-start}.pwf.w850 .b0{text-align:left}.pwf.w850 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w850 .h::before{left:0;top:-4px;height:4px}.pwf.w850 .h>li{display:block;padding:6px 0 0 22px}.pwf.w850 .h>li::before,.pwf.w850 .h>li:first-child::before,.pwf.w850 .h>li:last-child::before,.pwf.w850 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w850 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w850 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w850 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w850 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>One picture for revision: every topic in this chapter is contribution measured against something.</p></div><div class=\"pwf w850\"><div class=\"t\"><div class=\"b b0\">Contribution<i>what sales leave after variable cost</i></div><ul class=\"h\"><li><div class=\"b b1\">Per ₹1 of sales<i>P/V ratio</i></div><ul class=\"h\"><li><div class=\"b b2\">Covers FC exactly<i>break-even sales (₹)</i></div></li><li><div class=\"b b2\">Covers FC + target profit<i>desired sales (₹)</i></div></li><li><div class=\"b b2\">Sales above break-even<i>margin of safety (₹)</i></div></li></ul></li><li><div class=\"b b1\">Per unit<i>CPU</i></div><ul class=\"h\"><li><div class=\"b b2\">The same three, in units</div></li></ul></li></ul></div></div><p class=\"pwn\">Answer wanted in ₹ → use the P/V ratio; in units → use CPU</p>"
+            "html": "<style>@container (max-width:850px){.pwf.w850 .t{width:auto;align-items:flex-start}.pwf.w850 .b0{text-align:left}.pwf.w850 .h{display:block;padding:0;margin:4px 0 0 12px}.pwf.w850 .h::before{left:0;top:-4px;height:4px}.pwf.w850 .h>li{display:block;padding:6px 0 0 22px}.pwf.w850 .h>li::before,.pwf.w850 .h>li:first-child::before,.pwf.w850 .h>li:last-child::before,.pwf.w850 .h>li:only-child::before{display:block;left:0;right:auto;top:0;bottom:0;border-top:0;border-left:2px solid var(--teal-line)}.pwf.w850 .h>li:last-child::before{bottom:auto;height:24px}.pwf.w850 .h>li::after{left:0;top:23px;height:0;width:14px;border-left:0;border-top:2px solid var(--teal-line)}.pwf.w850 .h>li>.b{display:inline-block;text-align:left;max-width:300px}.pwf.w850 .h>li>.b::before{top:12px;left:-7px;margin-left:0;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}}</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>One picture for revision: every topic in this chapter is contribution measured against something.</p></div><div class=\"pwf w850\"><div class=\"t\"><div class=\"b b0\">Contribution<i>what sales leave after variable cost</i></div><ul class=\"h\"><li><div class=\"b b1\">Per ₹1 of sales<i>P/V ratio</i></div><ul class=\"h\"><li><div class=\"b b2\">Covers FC exactly<i>break-even sales (₹)</i></div></li><li><div class=\"b b2\">Covers FC + target profit<i>desired sales (₹)</i></div></li><li><div class=\"b b2\">Sales above break-even<i>margin of safety (₹)</i></div></li></ul></li><li><div class=\"b b1\">Per unit<i>CPU</i></div><ul class=\"h\"><li><div class=\"b b2\">The same three, in units</div></li></ul></li></ul></div></div><p class=\"pwn\">Answer wanted in ₹ → use the P/V ratio; in units → use CPU</p><p>📖 Theory: break-even analysis and its assumptions, its limitations and the P/V graph are Q12–Q14 on the Q1 Theory sheet.</p>"
           },
           {
             "type": "question",

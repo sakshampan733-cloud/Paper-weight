@@ -1,0 +1,258 @@
+{
+  "subs": [
+    {
+      "id": "cs-mgmt-acc",
+      "code": "MA",
+      "name": "Management Accounting"
+    }
+  ],
+  "subject": "Management Accounting",
+  "unit": "Q1 Theory",
+  "chapter": {
+    "id": "ma-ch07",
+    "order": 8,
+    "name": "Q1 Theory — Sir's 20 Most Important Questions",
+    "lectures": [
+      {
+        "title": "Nature and scope, cost control (Q1–Q4)",
+        "cards": [
+          {
+            "type": "note",
+            "title": "How to use this sheet",
+            "html": "<style>/*pw*/.pwf{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 16px;padding:4px 2px 10px;container-type:inline-size}.pwf ul{list-style:none;margin:0;padding:0}.pwf li{margin:0}.pwf .t{width:max-content;margin:0 auto;display:flex;flex-direction:column;align-items:center}.pwf .b{position:relative;border:1.5px solid var(--line);background:var(--panel2);border-radius:10px;padding:7px 12px;font-size:13.5px;line-height:1.45;color:var(--text);font-weight:600;max-width:240px;box-sizing:border-box}.pwf .b i{display:block;font-style:normal;font-weight:400;font-size:12.5px;color:var(--dim);margin-top:2px}.pwf .b0{border-color:var(--gold);background:var(--gold-bg);font-size:15px;padding:9px 18px;max-width:340px;text-align:center}.pwf .b1{border-color:var(--teal);background:var(--teal-bg)}.pwf .b3{background:var(--panel);font-weight:500}.pwf .h{display:flex;justify-content:center;position:relative;padding-top:14px}.pwf .h::before{content:'';position:absolute;top:0;left:50%;height:14px;border-left:2px solid var(--teal-line)}.pwf .h>li{position:relative;padding:16px 6px 0;display:flex;flex-direction:column;align-items:center}.pwf .h>li::before{content:'';position:absolute;top:0;left:0;right:0;border-top:2px solid var(--teal-line)}.pwf .h>li:first-child::before{left:50%}.pwf .h>li:last-child::before{right:50%}.pwf .h>li:only-child::before{display:none}.pwf .h>li::after{content:'';position:absolute;top:0;left:50%;height:10px;border-left:2px solid var(--teal-line)}.pwf .h>li>.b{text-align:center}.pwf .h>li>.b::before{content:'';position:absolute;top:-7px;left:50%;margin-left:-5px;border:5px solid transparent;border-top:6px solid var(--teal-line);border-bottom:0}.pwf .h>li.c>.b{align-self:stretch;max-width:none}.pwf .v{position:relative;margin:4px 0 0 12px;align-self:stretch}.pwf .v::before{content:'';position:absolute;left:0;top:-4px;height:4px;border-left:2px solid var(--teal-line)}.pwf .v>li{position:relative;padding:6px 0 0 22px}.pwf .v>li::before{content:'';position:absolute;left:0;top:0;bottom:0;border-left:2px solid var(--teal-line)}.pwf .v>li:last-child::before{bottom:auto;height:24px}.pwf .v>li::after{content:'';position:absolute;left:0;top:23px;width:14px;border-top:2px solid var(--teal-line)}.pwf .v>li>.b{display:inline-block;max-width:300px;text-align:left}.pwf .v>li>.b::before{content:'';position:absolute;left:-7px;top:12px;border:5px solid transparent;border-left:6px solid var(--teal-line);border-right:0}.pwn{font-size:12.5px;color:var(--dim);margin:-6px 0 14px;padding-left:10px;border-left:3px solid var(--gold-line)}.pwl{display:flex;flex-wrap:wrap;align-items:center;gap:8px 4px;margin:10px 0 14px}.pwl .b{border:1.5px solid var(--teal);background:var(--teal-bg);border-radius:10px;padding:6px 11px;font-size:13.5px;font-weight:600;color:var(--text);line-height:1.4}.pwl .b i{display:block;font-style:normal;font-weight:400;font-size:12px;color:var(--dim)}.pwl .g{border-color:var(--gold);background:var(--gold-bg)}.pwl .a{color:var(--teal);font-weight:700;font-size:17px;padding:0 3px}.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left;overflow-wrap:normal!important;word-break:normal!important}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 8px}.pwc td,.pwc th{padding:4px 8px 4px 0!important}.pwc table{font-size:12.5px!important}}/*/pw*/</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>These are sir's 20 most important theory questions, in his order, for Q1 of the paper. Each answer is the exam version: a one-line meaning, then headed points. Write each heading in bold and give one point per line. For a 'distinguish' question, draw the table.</p></div><p>Most asked in past papers (years printed in the Full Theory PDF): <b>Q1, Q4, Q9, Q15, Q18</b> in 4 papers each; <b>Q12, Q19</b> in 3 each.</p>"
+          },
+          {
+            "type": "question",
+            "q": "\"Management Accounting is the presentation of accounting information in such a way as to assist the management in the creation of policy and in the day to day operations of an undertaking.\" Elucidate. or \"Management Accounting is the best tool for the management to achieve higher profits and efficient operations\". Elucidate the statement. or What is meant by Management Accounting? Discuss its objectives and limitations.",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>Management accounting turns accounting data into information managers use to plan, control and decide. Explain the meaning, then the objectives, then the limitations.</p></div><ul><li><b>Meaning (CIMA):</b> the provision of information required by management for formulating policies, planning and controlling activities, decision making on alternative courses of action, disclosure to shareholders, outsiders and employees, and safeguarding assets.</li><li><b>ICWA of India:</b> a system of collection and presentation of relevant economic information about an enterprise for planning, controlling and decision making.</li></ul><p><b>Objectives</b></p><ol><li><b>Planning:</b> forecasts and plans for future activities.</li><li><b>Coordination:</b> links sales, purchase and production plans.</li><li><b>Control:</b> through standard costing and budgetary control.</li><li><b>Decision support:</b> data for decisions on exports, bulk orders, sales mix.</li><li><b>Tax policies:</b> helps frame tax policies and procedures.</li><li><b>Analysis and interpretation:</b> of financial statements, to improve business prospects.</li></ol><p><b>Features</b>: decision-oriented; for internal use only; optional (no law requires it); uses all accounting information, financial and cost; future-oriented.</p><p><b>Limitations</b></p><ol><li><b>Depends on basic records:</b> only as accurate as the financial and cost records it rearranges.</li><li><b>Costly to install:</b> needs an elaborate organisation, so only large firms can afford it.</li><li><b>Gives data, not decisions:</b> it informs but does not decide; a tool of management, not a substitute.</li><li><b>Resistance:</b> new rules and set-up changes meet opposition from staff.</li><li><b>Still developing:</b> not yet a fully developed discipline.</li></ol><p><b>Conclusion:</b> it is the best tool for higher profits and efficient operations only when managers act on the information it gives.</p>",
+            "src": "Sir's most important list · asked 2007, 2009, 2012, 2013 Nov",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Discuss the scope of management accounting",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>The scope is very wide: every kind of information management needs. List the fields it covers.</p></div><ol><li><b>Financial accounting:</b> historical data used for planning and forecasting.</li><li><b>Cost accounting:</b> marginal costing, standard costing, differential and opportunity cost analysis.</li><li><b>Budgeting and forecasting:</b> budgets, and budgetary control that compares actual with budget and fixes responsibility.</li><li><b>Cost control procedures:</b> inventory control, labour control, budgetary control, variance analysis.</li><li><b>Reporting:</b> reports to management using graphs, charts and index numbers.</li><li><b>Methods and procedures:</b> special cost studies, cost-volume-profit reports, efficient use of resources.</li><li><b>Tax accounting:</b> income statements, taxable income, returns.</li><li><b>Internal financial control:</b> internal audit, office management.</li><li><b>Interpretation:</b> explaining financial data to management and advising on decisions.</li><li><b>Office services:</b> data processing and communication in some firms.</li></ol><p><b>Conclusion:</b> it evaluates the performance of subordinates and of management itself.</p>",
+            "src": "Sir's most important list",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "How does management accounting differ from cost accounting and financial accounting?",
+            "a": "<style>.pwk{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px}.pwk table{display:table!important;border-collapse:collapse!important;width:100%!important;font-size:13.5px!important;margin:0!important}.pwk th,.pwk td{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:7px 12px 7px 0!important;vertical-align:top;text-align:left!important;background:none!important;overflow-wrap:normal!important;word-break:normal!important;line-height:1.5}.pwk th{font-weight:700;border-bottom:2px solid var(--line)!important}.pwk td:first-child{font-weight:600;color:var(--dim)}.pwk .c1{color:var(--teal)}.pwk .c2{color:var(--gold)}.pwk .c3{color:var(--red)}@media (max-width:520px){.pwk table{font-size:12.5px!important}.pwk th,.pwk td{padding:6px 8px 6px 0!important}}</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>Financial accounting reports the year's results to outsiders. Cost accounting finds the cost of what we make. Management accounting uses both to help managers decide.</p></div><div class=\"pwk\"><table style=\"min-width:560px\"><thead><tr><th>Basis</th><th class=\"c1\">Management accounting</th><th class=\"c2\">Financial accounting</th><th class=\"c3\">Cost accounting</th></tr></thead><tbody><tr><td>Users</td><td>Managers (internal)</td><td>Outsiders: shareholders, creditors, banks, public</td><td>Management, to control cost of production</td></tr><tr><td>Aim</td><td>Help decide what and how much to produce</td><td>Find the profitability of the business</td><td>Find costs and ways to reduce them</td></tr><tr><td>Reporting</td><td>Continuous: daily, weekly, monthly</td><td>Once a year (P&amp;L, Balance Sheet)</td><td>Continuous</td></tr><tr><td>Legal need</td><td>Voluntary</td><td>Compulsory (Company Law, Income Tax Law)</td><td>Voluntary</td></tr><tr><td>System</td><td>Not based on double entry</td><td>Double entry</td><td>Based on cost data</td></tr><tr><td>Standards</td><td>No accounting standards</td><td>Accounting standards of ICAI</td><td>Its own formulas and techniques</td></tr></tbody></table></div>",
+            "src": "Sir's most important list · asked 2010",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Define the terms cost control and cost reduction. How are they different from each other? Which of the two is superior? Explain. Or Explain the distinction between cost control and cost reduction. Enumerate some of the important tools/techniques of cost reduction and cost control.",
+            "a": "<style>.pwk{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px}.pwk table{display:table!important;border-collapse:collapse!important;width:100%!important;font-size:13.5px!important;margin:0!important}.pwk th,.pwk td{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:7px 12px 7px 0!important;vertical-align:top;text-align:left!important;background:none!important;overflow-wrap:normal!important;word-break:normal!important;line-height:1.5}.pwk th{font-weight:700;border-bottom:2px solid var(--line)!important}.pwk td:first-child{font-weight:600;color:var(--dim)}.pwk .c1{color:var(--teal)}.pwk .c2{color:var(--gold)}.pwk .c3{color:var(--red)}@media (max-width:520px){.pwk table{font-size:12.5px!important}.pwk th,.pwk td{padding:6px 8px 6px 0!important}}</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>Cost control keeps cost at the planned level. Cost reduction pushes the planned level itself down, for good.</p></div><ul><li><b>Cost reduction:</b> a real and permanent reduction in the unit cost of goods made, without making them less fit for their use. A temporary fall in material prices is not cost reduction; a better product design can be.</li><li><b>Cost control:</b> fixing the cost in advance (standards, budgets), comparing actual with it and acting on the variances. Works by management by exception; main tools are standard costing and budgetary control.</li></ul><div class=\"pwk\"><table><thead><tr><th>Basis</th><th class=\"c1\">Cost reduction</th><th class=\"c2\">Cost control</th></tr></thead><tbody><tr><td>Meaning</td><td>Real and permanent cut in cost</td><td>Reaching the target set in advance</td></tr><tr><td>Standards</td><td>Challenges them: assumes they can be lowered</td><td>Accepts them as given</td></tr><tr><td>Nature</td><td>Corrective</td><td>Preventive</td></tr><tr><td>Order</td><td>Does not set standards in advance</td><td>Sets standards first, then compares actual</td></tr></tbody></table></div><p><b>Tools for both:</b> budgetary control, standard costing, quality control, value analysis, inventory control, standardisation, operations research.</p><p><b>Which is superior:</b> cost reduction. It is wider: it uses every cost control technique and more. Both are parts of cost management.</p>",
+            "src": "Sir's most important list · asked 2007, 2010, 2012, 2013 Nov",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Budgets and standard costing (Q5–Q10)",
+        "cards": [
+          {
+            "type": "note",
+            "title": "Budget and standard costing theory — the map",
+            "html": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>Six questions: how to make budgetary control work (Q5), the budget manual (Q6), fixed vs flexible (Q7), the master budget (Q8), how standard costing differs from budgetary control (Q9) and the three control ratios (Q10).</p></div><p>The numericals for these are in Budgetary Control and Standard Costing.</p>"
+          },
+          {
+            "type": "question",
+            "q": "Briefly explain the essentials of an effective budgetary control system.",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>Budgets work only with backing from the top, clear and realistic targets, managers who took part in setting them, and regular comparison with actual results.</p></div><ol><li><b>Support of top management</b> (board, managing director).</li><li><b>Clear objectives</b> for the budgets.</li><li><b>Participation</b> of the managers who carry out the budgets.</li><li><b>Realistic goals</b> that can reasonably be reached.</li><li><b>Budget education</b> of staff, continuously.</li><li><b>Cost below benefit:</b> the system should not cost more than it saves.</li><li><b>Profit maximisation</b> as the aim.</li><li><b>Clear organisation structure</b> with defined responsibilities.</li><li><b>Regular reporting</b> of actual against budget, with variances.</li><li><b>Coordination with standard costing</b> where both are used.</li></ol>",
+            "src": "Sir's most important list · asked 2007",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "What is a Budget Manual? What matters are included in it?",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>The rule book of budgeting: who does what, on which forms, by when.</p></div><ul><li><b>Meaning (CIMA):</b> a document which sets out the responsibilities of the persons engaged in the routine of, and the forms and records required for, budgetary control.</li></ul><p><b>Contents</b></p><ol><li>Objectives of the budgets.</li><li>Forms and procedures for preparing and controlling budgets.</li><li>Duties and responsibilities of each staff member.</li><li>Time schedule of budget activities and reporting dates.</li><li>Accounting methods to be used.</li><li>Feedback and follow-up procedures.</li></ol>",
+            "src": "Sir's most important list · asked 2014",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Distinguish between fixed and flexible budgets. Or \"Flexible budgets are more realistic and useful than fixed budgets.\" Do you agree? Explain.",
+            "a": "<style>.pwk{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px}.pwk table{display:table!important;border-collapse:collapse!important;width:100%!important;font-size:13.5px!important;margin:0!important}.pwk th,.pwk td{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:7px 12px 7px 0!important;vertical-align:top;text-align:left!important;background:none!important;overflow-wrap:normal!important;word-break:normal!important;line-height:1.5}.pwk th{font-weight:700;border-bottom:2px solid var(--line)!important}.pwk td:first-child{font-weight:600;color:var(--dim)}.pwk .c1{color:var(--teal)}.pwk .c2{color:var(--gold)}.pwk .c3{color:var(--red)}@media (max-width:520px){.pwk table{font-size:12.5px!important}.pwk th,.pwk td{padding:6px 8px 6px 0!important}}</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>A fixed budget is made for one level of output and never changes. A flexible budget shows cost at several levels, so actual cost is compared with the budget for the output actually reached.</p></div><div class=\"pwk\"><table><thead><tr><th>Basis</th><th class=\"c1\">Fixed budget</th><th class=\"c2\">Flexible budget</th></tr></thead><tbody><tr><td>Levels</td><td>One planned level of activity</td><td>A range of levels (60%, 80%, 100%)</td></tr><tr><td>Costs</td><td>Not split by behaviour</td><td>Split into fixed, variable and semi-variable</td></tr><tr><td>Change</td><td>Stays the same when output differs</td><td>Re-worked for the output actually reached</td></tr><tr><td>Comparison</td><td>Misleading when output changes</td><td>Realistic, so better for control</td></tr><tr><td>Suits</td><td>Stable businesses</td><td>Businesses where output or demand varies</td></tr></tbody></table></div><p><b>Preparation of a flexible budget:</b> classify costs into fixed and variable (split semi-variable costs); budget for the main level; for the actual level, fixed costs stay the same and variable costs move in proportion.</p><p><b>Do you agree?</b> Yes. Actual output rarely equals the planned output, and a fixed budget then compares two different levels of activity. A flexible budget compares like with like, so its variances mean something.</p>",
+            "src": "Sir's most important list · asked 2007, 2010",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Write short notes on Master Budget.",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>The summary of all the other budgets, approved as the final plan.</p></div><ul><li><b>Meaning:</b> a summary budget combining all the functional budgets (sales, purchase, production, production cost, cash) that is finally approved and adopted.</li><li><b>Prepared after</b> every departmental budget is ready.</li><li><b>Content:</b> the main figures of each budget, not the details.</li><li><b>Approval:</b> by the budget committee, after which it is put into operation.</li></ul>",
+            "src": "Sir's most important list · asked 2013 Nov",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "\"Standard Costing and Budgetary Control system vary in scope, despite the similarity in the basic principles\". Comment.",
+            "a": "<style>.pwk{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px}.pwk table{display:table!important;border-collapse:collapse!important;width:100%!important;font-size:13.5px!important;margin:0!important}.pwk th,.pwk td{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:7px 12px 7px 0!important;vertical-align:top;text-align:left!important;background:none!important;overflow-wrap:normal!important;word-break:normal!important;line-height:1.5}.pwk th{font-weight:700;border-bottom:2px solid var(--line)!important}.pwk td:first-child{font-weight:600;color:var(--dim)}.pwk .c1{color:var(--teal)}.pwk .c2{color:var(--gold)}.pwk .c3{color:var(--red)}@media (max-width:520px){.pwk table{font-size:12.5px!important}.pwk th,.pwk td{padding:6px 8px 6px 0!important}}</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>Both set targets in advance and compare actual with them, so the principle is the same. Budgets do it for whole functions; standard costing does it for the cost of each unit.</p></div><p><b>Similar principles</b>: set targets in advance; measure actual performance; compare; analyse the difference; take remedial action.</p><div class=\"pwk\"><table><thead><tr><th>Basis</th><th class=\"c1\">Budgetary control</th><th class=\"c2\">Standard costing</th></tr></thead><tbody><tr><td>Scope</td><td>Every function: sales, purchases, production, cash</td><td>Cost of production, per unit</td></tr><tr><td>Projection of</td><td>Financial accounts</td><td>Cost accounts</td></tr><tr><td>Shows</td><td>What costs are expected to be; used for forecasting</td><td>What costs should be if targets are met; not for forecasting</td></tr><tr><td>Variances</td><td>Outside the accounts, as statistics</td><td>Recorded through the accounts</td></tr><tr><td>Analysis</td><td>Totals by department</td><td>By cause: price, usage, mix, yield, rate, efficiency</td></tr></tbody></table></div><p><b>Conclusion:</b> the two work best together: standards give the unit costs, budgets give the totals.</p>",
+            "src": "Sir's most important list · asked 2009, 2011, 2014, 2015",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Write notes on Control ratios as used in budgetary control system. Or, Briefly describe the following control ratios: (i) Activity ratios; (ii) Capacity ratio; (iii) Efficiency ratio.",
+            "a": "<style>/*pw*/.pwc{background:var(--bg2);border:1px solid var(--line-soft);border-radius:10px;padding:10px 14px;margin:10px 0 14px;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.7;color:var(--text)}.pwc .ln{white-space:pre-wrap}.pwc .gap{height:10px}.pwc .tw{overflow-x:auto;-webkit-overflow-scrolling:touch}.pwc table{display:table!important;width:auto!important;border-collapse:collapse!important;margin:2px 0!important;font-size:13.5px!important}.pwc td,.pwc th{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:4px 16px 4px 0!important;vertical-align:top;background:none!important;text-align:left;overflow-wrap:normal!important;word-break:normal!important}.pwc th{font-weight:600;color:var(--dim)}.pwc .n{text-align:right!important;white-space:nowrap}.pwc .x{text-align:left!important;white-space:normal;min-width:7em}.pwc tr.k td{font-weight:700;border-bottom:2px solid var(--line)!important}.pwc .ok{color:var(--teal);font-weight:700}@media (max-width:520px){.pwc{padding:8px 8px}.pwc td,.pwc th{padding:4px 8px 4px 0!important}.pwc table{font-size:12.5px!important}}/*/pw*/</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>Three ratios compare hours. Standard hours for actual production measure the work done; actual hours measure time spent; budgeted hours are the plan.</p></div><div class=\"pwc\"><div class=\"tw\"><table><tr><th>Ratio</th><th class=\"n\">Formula</th><th class=\"n\">Tells you</th></tr><tr><td>Activity ratio</td><td class=\"x\">Std hours for actual production ÷ Budgeted hours × 100</td><td class=\"x\">work done against plan</td></tr><tr><td>Efficiency ratio</td><td class=\"x\">Std hours for actual production ÷ Actual hours × 100</td><td class=\"x\">work done per hour worked</td></tr><tr><td>Capacity ratio</td><td class=\"x\">Actual hours ÷ Budgeted hours × 100</td><td class=\"x\">hours worked against plan</td></tr></table></div></div><p>Check: Activity ratio = Efficiency ratio × Capacity ratio ÷ 100. Above 100% is favourable for each.</p>",
+            "src": "Sir's most important list · asked 2007, 2010",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Marginal costing, break-even, relevant costs (Q11–Q17)",
+        "cards": [
+          {
+            "type": "note",
+            "title": "Marginal costing and decision theory — the map",
+            "html": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>Seven questions: marginal vs absorption (Q11), break-even analysis, its limits and the P/V graph (Q12–Q14), relevant costs and cost concepts (Q15–Q16), and why marginal costing helps decisions (Q17).</p></div><p>The numericals are in CVP Analysis, Marginal vs Absorption and Decision Making.</p>"
+          },
+          {
+            "type": "question",
+            "q": "Define marginal costing. Also, distinguish between Absorption costing and Variable costing.",
+            "a": "<style>.pwk{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px}.pwk table{display:table!important;border-collapse:collapse!important;width:100%!important;font-size:13.5px!important;margin:0!important}.pwk th,.pwk td{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:7px 12px 7px 0!important;vertical-align:top;text-align:left!important;background:none!important;overflow-wrap:normal!important;word-break:normal!important;line-height:1.5}.pwk th{font-weight:700;border-bottom:2px solid var(--line)!important}.pwk td:first-child{font-weight:600;color:var(--dim)}.pwk .c1{color:var(--teal)}.pwk .c2{color:var(--gold)}.pwk .c3{color:var(--red)}@media (max-width:520px){.pwk table{font-size:12.5px!important}.pwk th,.pwk td{padding:6px 8px 6px 0!important}}</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>Marginal (variable) costing treats only variable cost as product cost; fixed cost is written off for the period. Absorption costing loads fixed factory cost onto each unit too.</p></div><ul><li><b>Marginal costing (CIMA):</b> the ascertainment of marginal cost and of the effect on profit of changes in volume or type of output by differentiating between fixed costs and variable costs. It is a technique, not a method of costing like job or contract costing.</li><li><b>Absorption (full) costing:</b> all manufacturing costs, direct material, direct labour, variable and fixed manufacturing overheads, are absorbed by the units produced.</li></ul><div class=\"pwk\"><table><thead><tr><th>Basis</th><th class=\"c1\">Absorption costing</th><th class=\"c2\">Marginal (variable) costing</th></tr></thead><tbody><tr><td>Product cost</td><td>Total cost, fixed + variable</td><td>Variable cost only</td></tr><tr><td>Fixed cost</td><td>Included in product cost</td><td>Period cost, charged to Costing P&amp;L</td></tr><tr><td>Stock valued at</td><td>Total cost: higher</td><td>Variable cost: lower</td></tr><tr><td>Profitability judged by</td><td>Profit</td><td>Contribution</td></tr><tr><td>Profit when stock changes</td><td>Higher if stock rises</td><td>Higher if stock falls</td></tr><tr><td>Over/under-absorption</td><td>Arises</td><td>Does not arise</td></tr><tr><td>Use</td><td>External reporting</td><td>Decision making</td></tr></tbody></table></div><p>Note: variable costing and marginal costing are the same thing.</p>",
+            "src": "Sir's most important list · PYQ Prog Dec 2024 Q4(d)",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "What is meant by Break-even analysis? Write the assumptions of Break-even Chart. Or, \"Construction of break-even chart depends on certain assumptions.\" What are those assumptions?",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>Break-even analysis finds the sales at which revenue just equals cost: no profit, no loss. The chart draws sales and cost lines; where they cross is the BEP.</p></div><ul><li><b>Meaning:</b> an analysis to find the point at which revenue equals the cost of earning it. It also shows the margin of safety: how far sales are above the break-even point.</li></ul><svg viewBox=\"0 0 390 270\" role=\"img\" aria-label=\"Break-even chart\" style=\"width:100%;max-width:400px;height:auto;display:block;margin:12px auto\">\n<path d=\"M34 150 V220 L167.8 121.5 Z\" style=\"fill:var(--red-bg);stroke:none\"/>\n<path d=\"M167.8 121.5 L292 30 V95 Z\" style=\"fill:var(--teal-bg);stroke:none\"/>\n<path d=\"M34 12 V220 H300\" style=\"fill:none;stroke:var(--dim);stroke-width:1.5\"/>\n<line x1=\"34\" y1=\"150\" x2=\"292\" y2=\"150\" style=\"stroke:var(--gold);stroke-width:2;stroke-dasharray:6 4\"/>\n<line x1=\"34\" y1=\"150\" x2=\"292\" y2=\"95\" style=\"stroke:var(--red);stroke-width:2.5\"/>\n<line x1=\"34\" y1=\"220\" x2=\"292\" y2=\"30\" style=\"stroke:var(--teal);stroke-width:2.5\"/>\n<line x1=\"167.8\" y1=\"121.5\" x2=\"167.8\" y2=\"220\" style=\"stroke:var(--dim);stroke-width:1;stroke-dasharray:3 3\"/>\n<line x1=\"292\" y1=\"30\" x2=\"292\" y2=\"220\" style=\"stroke:var(--dim);stroke-width:1;stroke-dasharray:3 3\"/>\n<path d=\"M167.8 232 V244 M167.8 238 H292 M292 232 V244\" style=\"fill:none;stroke:var(--teal);stroke-width:1.5\"/>\n<circle cx=\"167.8\" cy=\"121.5\" r=\"5\" style=\"fill:var(--text)\"/>\n<text x=\"159\" y=\"114\" text-anchor=\"end\" style=\"font-size:15px;fill:var(--text);font-weight:700\">BEP</text>\n<text x=\"298\" y=\"35\" style=\"font-size:15px;fill:var(--teal);font-weight:700\">Sales</text>\n<text x=\"298\" y=\"100\" style=\"font-size:15px;fill:var(--red);font-weight:700\">Total cost</text>\n<text x=\"298\" y=\"155\" style=\"font-size:15px;fill:var(--gold);font-weight:700\">Fixed cost</text>\n<text x=\"260\" y=\"88\" text-anchor=\"middle\" style=\"font-size:15px;fill:var(--teal)\">Profit</text>\n<text x=\"66\" y=\"172\" text-anchor=\"middle\" style=\"font-size:15px;fill:var(--red)\">Loss</text>\n<text x=\"229.9\" y=\"262\" text-anchor=\"middle\" style=\"font-size:15px;fill:var(--teal)\">Margin of safety</text>\n<text x=\"26\" y=\"24\" text-anchor=\"end\" style=\"font-size:15px;fill:var(--dim)\">₹</text>\n<text x=\"304\" y=\"225\" style=\"font-size:15px;fill:var(--dim)\">Output →</text>\n</svg><p><b>Assumptions of the break-even chart</b></p><ol><li>All costs can be split into fixed and variable.</li><li>Fixed costs stay the same in total.</li><li>Variable costs change in direct proportion to output.</li><li>Selling price does not change.</li><li>The general price level does not change.</li><li>Labour productivity does not change.</li><li>Whatever is produced is sold: no stocks.</li><li>One product, or a constant sales mix.</li></ol>",
+            "src": "Sir's most important list · asked 2010, 2013, 2015",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "What are the limitations of break-even analysis?",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>Each limitation is an assumption from Q12 that fails in real life.</p></div><ol><li>Costs cannot always be split into fixed and variable.</li><li>Fixed costs do not always stay fixed; they step up.</li><li>Variable costs do not always move in proportion (discounts, overtime).</li><li>Selling price changes with market forces.</li><li>The general price level keeps changing.</li><li>Labour productivity keeps changing.</li><li>Multi-product firms' sales mix keeps changing.</li><li>Sales and production are rarely equal: there are opening and closing stocks.</li></ol>",
+            "src": "Sir's most important list · asked 2007, 2011",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "What is profit-volume graph? How is it drawn?",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>A shorter break-even chart: one line shows profit or loss at every level of sales.</p></div><ul><li><b>Meaning:</b> an alternative presentation of the break-even chart that shows the profit or loss at each sales level directly.</li></ul><p><b>How it is drawn</b></p><ol><li>Draw a horizontal line for sales. It splits the graph into two parts: profit above, loss below.</li><li>On the left vertical, mark fixed cost below the sales line (the loss at zero sales); on the right vertical, mark profit above it.</li><li>Plot the fixed-cost point and the profit at actual sales, and join them with a straight line. Where it crosses the sales line is the break-even point.</li></ol><svg viewBox=\"0 0 390 250\" role=\"img\" aria-label=\"Profit-volume graph\" style=\"width:100%;max-width:400px;height:auto;display:block;margin:12px auto\">\n<path d=\"M56 125 V200 L170.4 125 Z\" style=\"fill:var(--red-bg);stroke:none\"/>\n<path d=\"M170.4 125 L300 40 V125 Z\" style=\"fill:var(--teal-bg);stroke:none\"/>\n<path d=\"M56 12 V238 M56 125 H320\" style=\"fill:none;stroke:var(--dim);stroke-width:1.5\"/>\n<line x1=\"56\" y1=\"200\" x2=\"300\" y2=\"40\" style=\"stroke:var(--teal);stroke-width:2.5\"/>\n<line x1=\"300\" y1=\"40\" x2=\"300\" y2=\"125\" style=\"stroke:var(--dim);stroke-width:1;stroke-dasharray:3 3\"/>\n<circle cx=\"56\" cy=\"200\" r=\"5\" style=\"fill:var(--red)\"/>\n<circle cx=\"170.4\" cy=\"125\" r=\"5\" style=\"fill:var(--text)\"/>\n<circle cx=\"300\" cy=\"40\" r=\"5\" style=\"fill:var(--teal)\"/>\n<text x=\"50\" y=\"24\" text-anchor=\"end\" style=\"font-size:15px;fill:var(--teal);font-weight:700\">Profit</text>\n<text x=\"50\" y=\"236\" text-anchor=\"end\" style=\"font-size:15px;fill:var(--red);font-weight:700\">Loss</text>\n<text x=\"326\" y=\"130\" style=\"font-size:15px;fill:var(--dim)\">Sales →</text>\n<text x=\"178\" y=\"146\" style=\"font-size:15px;fill:var(--text);font-weight:700\">BEP</text>\n<text x=\"66\" y=\"218\" style=\"font-size:15px;fill:var(--red)\">Fixed cost = loss at zero sales</text>\n<text x=\"292\" y=\"30\" text-anchor=\"end\" style=\"font-size:15px;fill:var(--teal)\">Profit at actual sales</text>\n</svg><p>The steeper the line, the higher the P/V ratio: profit grows faster with each rupee of sales.</p>",
+            "src": "Sir's most important list · asked 2014",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Write short note on Relevant Costs. Or What is the difference between relevant costs and irrelevant costs? Explain. Or, Examine the importance of relevant costs in decision making. Why the irrelevant cost be ignored? Or, Explain the meaning of relevant cost. What are the characteristics of such cost?",
+            "a": "<style>.pwk{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px}.pwk table{display:table!important;border-collapse:collapse!important;width:100%!important;font-size:13.5px!important;margin:0!important}.pwk th,.pwk td{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:7px 12px 7px 0!important;vertical-align:top;text-align:left!important;background:none!important;overflow-wrap:normal!important;word-break:normal!important;line-height:1.5}.pwk th{font-weight:700;border-bottom:2px solid var(--line)!important}.pwk td:first-child{font-weight:600;color:var(--dim)}.pwk .c1{color:var(--teal)}.pwk .c2{color:var(--gold)}.pwk .c3{color:var(--red)}@media (max-width:520px){.pwk table{font-size:12.5px!important}.pwk th,.pwk td{padding:6px 8px 6px 0!important}}</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>A cost matters for a decision only if it is in the future and changes with the choice. Anything already spent, or the same whichever way you choose, cannot change the answer, so ignore it.</p></div><ul><li><b>Meaning:</b> relevant costs are future costs that differ between the alternatives; they are also called decision-making costs.</li><li><b>Two conditions:</b> (i) it is a future cost; (ii) it changes with the alternative chosen.</li></ul><div class=\"pwk\"><table><thead><tr><th>Basis</th><th class=\"c1\">Relevant cost</th><th class=\"c2\">Irrelevant cost</th></tr></thead><tbody><tr><td>Time</td><td>Future</td><td>Past (sunk)</td></tr><tr><td>Between alternatives</td><td>Differs</td><td>Same under every alternative</td></tr><tr><td>In the decision</td><td>Considered</td><td>Ignored</td></tr><tr><td>Example</td><td>Extra material for a special order</td><td>Fixed rent paid anyway; WDV of an old machine</td></tr></tbody></table></div><p><b>Why ignore irrelevant costs:</b> they have been incurred already or will be incurred whatever you choose, so they cannot change which alternative is better.</p><p><b>Costs used in decisions:</b> out-of-pocket (cash) cost; differential cost (incremental or decremental); replacement cost (today's market price); opportunity cost (benefit given up); imputed cost (notional, e.g. rent of an owned building); marginal cost (cost of one more unit = variable cost); conversion cost (direct wages + factory overheads). <b>Sunk cost</b> (a past cost, e.g. the WDV of old plant when buying a new one) is irrelevant.</p>",
+            "src": "Sir's most important list · asked 2010, 2012, 2013 Nov, 2014",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "The word Cost appears different under different settings and applications. In this context explain and illustrate the uses of the following cost concepts: (i) Incremental cost (ii) Direct cost (iii) Opportunity cost and (iv) Relevant cost. Or Explain 'Relevant Cost' and 'Opportunity Cost with examples.",
+            "a": "<style>.pwk{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px}.pwk table{display:table!important;border-collapse:collapse!important;width:100%!important;font-size:13.5px!important;margin:0!important}.pwk th,.pwk td{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:7px 12px 7px 0!important;vertical-align:top;text-align:left!important;background:none!important;overflow-wrap:normal!important;word-break:normal!important;line-height:1.5}.pwk th{font-weight:700;border-bottom:2px solid var(--line)!important}.pwk td:first-child{font-weight:600;color:var(--dim)}.pwk .c1{color:var(--teal)}.pwk .c2{color:var(--gold)}.pwk .c3{color:var(--red)}@media (max-width:520px){.pwk table{font-size:12.5px!important}.pwk th,.pwk td{padding:6px 8px 6px 0!important}}</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>Four cost words, each with a meaning, an example and a use.</p></div><div class=\"pwk\"><table style=\"min-width:560px\"><thead><tr><th>Concept</th><th class=\"c1\">Meaning</th><th class=\"c2\">Example</th><th class=\"c3\">Use</th></tr></thead><tbody><tr><td>Incremental cost</td><td>The increase in total cost from choosing an alternative</td><td>1,000 units cost ₹25,000 and 1,200 units ₹29,000: incremental cost of 200 units = ₹4,000</td><td>Extra output, special orders</td></tr><tr><td>Direct cost</td><td>Cost easily identified with a cost unit; total = prime cost</td><td>Cloth in a shirt, leather in shoes, a machine operator's wages</td><td>Product costing and pricing</td></tr><tr><td>Opportunity cost</td><td>The advantage given up by choosing one alternative</td><td>FD interest given up when the money is put into debentures</td><td>Choosing between alternatives</td></tr><tr><td>Relevant cost</td><td>Future cost that differs between alternatives (Q15)</td><td>Extra material for a special order</td><td>Every decision</td></tr></tbody></table></div>",
+            "src": "Sir's most important list · asked 2014 Nov",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "State the importance of the technique of marginal costing in decision making. Or, \"The technique of Variable Costing is more used to provide a reasonable and sound basis for managerial decision than to arrive at product cost.\" Elucidate the statement with reference to the various types of decisions in which variable costing is useful.",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>Marginal costing separates fixed and variable cost, so it shows contribution, and contribution is what changes when you decide something. That is why it is used more for decisions than for product cost.</p></div><ol><li><b>Selling price in special conditions:</b> export prices below the home price; cut-throat competition, when price may fall below total cost but never below variable cost; special orders with spare capacity.</li><li><b>Priority of products (product mix):</b> make more of the products with the higher contribution per unit, or per unit of the key factor when a resource is short; weigh non-cost factors too.</li><li><b>Make or buy:</b> buy if the supplier's price is below the variable cost of making; otherwise make.</li><li><b>Exploring new markets:</b> the minimum price for foreign or new home markets, to use idle capacity.</li><li><b>Level of activity, dropping a product, shut-down:</b> compare the contribution of each option.</li></ol><p><b>Conclusion:</b> product cost for stock values needs absorption costing, but for decisions the variable cost and contribution matter, so the statement is right.</p>",
+            "src": "Sir's most important list · asked 2014, 2014 Nov",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Responsibility accounting (Q18–Q20)",
+        "cards": [
+          {
+            "type": "note",
+            "title": "Responsibility accounting theory — the map",
+            "html": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>Three questions: the kinds of responsibility centre (Q18), how a division's performance is measured (Q19), and what responsibility accounting is for (Q20).</p></div><p>The ROI and residual income numericals are in Responsibility Accounting.</p>"
+          },
+          {
+            "type": "question",
+            "q": "Explain various responsibility centres that are necessary ingredients for the success of the system of responsibility accounting. Or, What is responsibility centre? Discuss briefly the nature of various type of responsibility centres. Or, Write short note on profit centre and investment centre.",
+            "a": "<style>.pwk{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 14px}.pwk table{display:table!important;border-collapse:collapse!important;width:100%!important;font-size:13.5px!important;margin:0!important}.pwk th,.pwk td{border:0!important;border-bottom:1px solid var(--line-soft)!important;padding:7px 12px 7px 0!important;vertical-align:top;text-align:left!important;background:none!important;overflow-wrap:normal!important;word-break:normal!important;line-height:1.5}.pwk th{font-weight:700;border-bottom:2px solid var(--line)!important}.pwk td:first-child{font-weight:600;color:var(--dim)}.pwk .c1{color:var(--teal)}.pwk .c2{color:var(--gold)}.pwk .c3{color:var(--red)}@media (max-width:520px){.pwk table{font-size:12.5px!important}.pwk th,.pwk td{padding:6px 8px 6px 0!important}}</style><div class=\"pwx pwx-plain\"><b>In plain words</b><p>A responsibility centre is a part of the firm with one manager answerable for it. The more the manager controls, the wider the centre: cost, then profit, then investment.</p></div><ul><li><b>Meaning:</b> a part of the organisation headed by a manager who is responsible for it.</li></ul><div class=\"pwk\"><table><thead><tr><th>Centre</th><th class=\"c1\">Manager answers for</th><th class=\"c2\">Judged on</th></tr></thead><tbody><tr><td>Cost centre</td><td>Costs only: a location, person or equipment whose cost is found and controlled</td><td>Actual cost against budget or standard</td></tr><tr><td>Profit centre</td><td>Sales and costs, so profit</td><td>Profit</td></tr><tr><td>Investment centre</td><td>Profit and the capital invested</td><td>ROI, residual income</td></tr></tbody></table></div>",
+            "src": "Sir's most important list · asked 2010, 2012, 2013 Nov, 2014",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "Discuss any two financial measures of divisional performance measurement. Or, What are the different methods of measurement of divisional performance?",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>A division is judged on its profit, its variances, and above all on how well it uses its capital: ROI and residual income.</p></div><ol><li><b>Profit:</b> the absolute amount; higher is better; ratios on it allow comparison.</li><li><b>Variance analysis:</b> actual against standard or budget shows efficiency or inefficiency.</li><li><b>Return on investment (ROI)</b> = profit of the division ÷ investment in it × 100 = net profit ratio × asset turnover. Easy to understand, uses accounting figures, allows inter-firm comparison. Weak spot: a manager may refuse a project that beats the cost of capital but not the current ROI.</li><li><b>Residual income (RI)</b> = profit of the division − (capital employed × rate of return). The capital charge is the opportunity cost of the funds. Any project earning above the cost of capital raises RI; but as a rupee figure it favours big divisions.</li></ol><p><b>Non-financial measures:</b> units produced, machine hours, labour and material productivity.</p>",
+            "src": "Sir's most important list · asked 2011, 2014, 2014 Nov",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          },
+          {
+            "type": "question",
+            "q": "\"The aim of responsibility accounting is not to place blame. Instead, it is to evaluate performance and provide feedback so that future operations can be improved.\" Discuss. Or, Explain the concept of responsibility accounting. What are the pre-requisites of responsibility accounting? Also explain the varying responsibility centres in this regard.",
+            "a": "<div class=\"pwx pwx-plain\"><b>In plain words</b><p>Each manager is answerable only for what they control. Reports compare their actual results with the budget so they can see what went wrong and fix it next time. That is feedback, not blame.</p></div><ul><li><b>Meaning:</b> a control system in which costs and revenues are collected for each responsibility centre and each manager is held responsible only for items they can control. The managing director delegates authority to departmental managers, and so on down.</li><li><b>How it works:</b> frequent performance reports compare actual with budgeted results for each centre.</li><li><b>Controllability:</b> a manager is rewarded or penalised only for what they control; decisions are judged by their full effect on the company's profit.</li></ul><p><b>Benefits</b>: identifies each manager's responsibility; motivates managers to work harder; stricter control of costs and income; raises managers' morale.</p><p><b>Prerequisites</b></p><ol><li>A big company with a divisional structure.</li><li>Clearly defined areas of responsibility.</li><li>Managers take part in preparing budgets and setting standards.</li><li>Clear goals and targets.</li><li>Managers try to reach those goals.</li><li>An accounting system that gives reliable information for each part of the business.</li></ol><p><b>Responsibility centres</b>: cost, profit and investment centres (the table in Q18).</p><p><b>Conclusion:</b> responsibility accounting is a tool of management, not a substitute for it. Used as feedback, it improves future operations; used to place blame, it only makes managers defensive.</p>",
+            "src": "Sir's most important list · asked 2011, 2013",
+            "tags": [
+              "Theory",
+              "Important"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

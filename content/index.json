@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-10T09:10:41Z",
+ "updated": "2026-12-10T09:29:06Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -315,8 +315,8 @@
    "unit": "Unit 1",
    "name": "CVP Analysis — Contribution, P/V Ratio, Break-even Point & Margin of Safety",
    "file": "management-accounting/chapter-01.json",
-   "hash": "f48881687c3e8431",
-   "bytes": 55231
+   "hash": "6a1431bf3d1f5d8a",
+   "bytes": 54283
   },
   {
    "id": "ma-ch02",
@@ -324,8 +324,8 @@
    "unit": "Unit 3",
    "name": "Marginal vs Absorption Costing",
    "file": "management-accounting/chapter-02.json",
-   "hash": "c3ff8273eb288bc2",
-   "bytes": 53939
+   "hash": "73507432955671c4",
+   "bytes": 52763
   },
   {
    "id": "ma-ch03",
@@ -333,8 +333,8 @@
    "unit": "Unit 2",
    "name": "Standard Costing — Material, Labour, Overhead & Sales Variances",
    "file": "management-accounting/chapter-03.json",
-   "hash": "589bd645866993e7",
-   "bytes": 129629
+   "hash": "3d9b7fa6dd08cb44",
+   "bytes": 128620
   },
   {
    "id": "ma-ch04",
@@ -342,8 +342,17 @@
    "unit": "Unit 2",
    "name": "Budgetary Control — Cash Budget & Flexible Budget",
    "file": "management-accounting/chapter-04.json",
-   "hash": "81ebad60940569db",
-   "bytes": 99986
+   "hash": "5067cfa646096efd",
+   "bytes": 98958
+  },
+  {
+   "id": "ma-ch05",
+   "subject": "Management Accounting",
+   "unit": "Unit 5",
+   "name": "Responsibility Accounting — ROI & Residual Income",
+   "file": "management-accounting/chapter-05.json",
+   "hash": "7fcc0b2a42e4dc29",
+   "bytes": 17561
   },
   {
    "id": "ma-ch06",
@@ -351,8 +360,17 @@
    "unit": "Unit 4",
    "name": "Decision Making — Special Orders, Make or Buy, Key Factor & Product Mix",
    "file": "management-accounting/chapter-06.json",
-   "hash": "2ebebd7eeffc2790",
-   "bytes": 62931
+   "hash": "12ead8eada6c5784",
+   "bytes": 63058
+  },
+  {
+   "id": "ma-ch07",
+   "subject": "Management Accounting",
+   "unit": "Q1 Theory",
+   "name": "Q1 Theory — Sir's 20 Most Important Questions",
+   "file": "management-accounting/chapter-07.json",
+   "hash": "bc4e1af6874c054b",
+   "bytes": 49760
   }
  ],
  "maps": [
