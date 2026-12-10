@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-10T08:01:23Z",
+ "updated": "2026-12-10T08:20:40Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -326,6 +326,15 @@
    "file": "management-accounting/chapter-02.json",
    "hash": "4607038a69bcd92a",
    "bytes": 51061
+  },
+  {
+   "id": "ma-ch04",
+   "subject": "Management Accounting",
+   "unit": "Unit 2",
+   "name": "Budgetary Control — Cash Budget & Flexible Budget",
+   "file": "management-accounting/chapter-04.json",
+   "hash": "3617c7323ce1dfec",
+   "bytes": 100271
   },
   {
    "id": "ma-ch06",
