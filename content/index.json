@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-10T08:58:29Z",
+ "updated": "2026-12-10T09:06:23Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -324,8 +324,8 @@
    "unit": "Unit 3",
    "name": "Marginal vs Absorption Costing",
    "file": "management-accounting/chapter-02.json",
-   "hash": "4607038a69bcd92a",
-   "bytes": 51061
+   "hash": "c3ff8273eb288bc2",
+   "bytes": 53939
   },
   {
    "id": "ma-ch03",
@@ -342,8 +342,8 @@
    "unit": "Unit 2",
    "name": "Budgetary Control — Cash Budget & Flexible Budget",
    "file": "management-accounting/chapter-04.json",
-   "hash": "3617c7323ce1dfec",
-   "bytes": 100271
+   "hash": "81ebad60940569db",
+   "bytes": 99986
   },
   {
    "id": "ma-ch06",
