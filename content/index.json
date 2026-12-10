@@ -1,6 +1,6 @@
 {
  "about": "Chapters the Paperweight app downloads when it opens. Written by tools/publish_content.py in the notes folder; don't edit by hand.",
- "updated": "2026-12-10T07:51:55Z",
+ "updated": "2026-12-10T08:01:23Z",
  "subjectNames": {
   "s1": {
    "name": "Income Tax",
@@ -324,8 +324,17 @@
    "unit": "Unit 3",
    "name": "Marginal vs Absorption Costing",
    "file": "management-accounting/chapter-02.json",
-   "hash": "42f3b797ae925f70",
-   "bytes": 48153
+   "hash": "4607038a69bcd92a",
+   "bytes": 51061
+  },
+  {
+   "id": "ma-ch06",
+   "subject": "Management Accounting",
+   "unit": "Unit 4",
+   "name": "Decision Making — Special Orders, Make or Buy, Key Factor & Product Mix",
+   "file": "management-accounting/chapter-06.json",
+   "hash": "175613b9f53f51eb",
+   "bytes": 62564
   }
  ],
  "maps": [
